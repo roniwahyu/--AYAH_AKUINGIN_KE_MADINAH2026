@@ -129,8 +129,11 @@ Pertanyaan Rozan kepada Ayah — membuka cerita idola masa SMP Ayah: Prof. Dr. E
 2. SMA Negeri/Swasta Umum - Stabil, track record jelas
 3. SMA di Pondok Lain (Established) - Kombinasi terbaik?
 4. Al Irsyad Langsung - Perlu riset
+5. **MAN 1 / MAN 2** - Disebut Ayah; perlu riset *(detail: menunggu Ayah)*
 
 **Prinsip**: **Keputusan Rozan Sendiri**, Ayah & Ibu hanya membimbing
+
+**Penjelasan Ayah** *(12 Desember 2026)*: Rozan **tidak dibiarkan memilih sendirian** — ada Ibu dan Ayah yang selalu menasehati, memberi gambaran plus-minus, dan menggambarkan bagaimana potensi Rozan bakal berkembang di tiap pilihan (MAN 1/MAN 2, SMA pondok, dan lainnya). Keputusan akhir tetap milik Rozan.
 
 ### Jalur ke Madinah (Goal Jangka Panjang)
 📋 **Detail**: [referensi/jalur-ke-madinah/al-irsyad-uim.md](../referensi/jalur-ke-madinah/al-irsyad-uim.md)

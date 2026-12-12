@@ -17,7 +17,7 @@
 ### Kepribadian
 - Sifat: 
 - Prinsip Hidup: 
-- Cara Mendidik Anak: 
+- Cara Mendidik Anak: **Tidak membiarkan anak memilih sendirian** — selalu menasehati, memberi gambaran plus-minus, dan menggambarkan bagaimana potensi anak bakal berkembang di tiap pilihan *(dari Ayah, 2026-12-12; lihat `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md`)*
 - Hubungan dengan Istri: 
 - Hubungan dengan Anak-anak: 
 

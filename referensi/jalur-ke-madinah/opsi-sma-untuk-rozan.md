@@ -4,6 +4,16 @@
 **Status**: Draft awal, perlu riset lebih lanjut  
 **Prinsip**: **Keputusan Rozan Sendiri**, Ayah & Ibu hanya membimbing
 
+> **Koreksi & tambahan dari Ayah (12 Desember 2026)** — kutipan utuh:
+>
+> "jelasnya ayah tidak membiarkan Rozan memilih sekolah pilihan dia sendirian, tentu ada Ibu, dan ada Ayah yang selalu menasehati, memberikan gambaran bagaimana plus minus, bagaiamana potensi Rozan bakal berkembang jika di MAN1/MAN2 atau bahkan jika harus kembali ke SMA pondok dia,"
+
+**Penjelasan**: prinsip "keputusan Rozan sendiri" (kata Ibu) tetap berlaku — tetapi Rozan **tidak dibiarkan memilih sendirian**. Ayah dan Ibu aktif menasehati, memberi gambaran plus-minus, dan menggambarkan potensi Rozan di tiap pilihan. Keputusan akhir tetap milik Rozan.
+
+**Opsi yang disebut Ayah** *(baru, perlu diriset)*:
+- **MAN 1 / MAN 2** — _(lokasi, jalur, kurikulum, biaya, track record: menunggu Ayah)_
+- **SMA di pondok Rozan sendiri** — tetap di atas meja, meski ada kekhawatiran "kelinci percobaan"
+
 ---
 
 ## Konteks Keputusan
