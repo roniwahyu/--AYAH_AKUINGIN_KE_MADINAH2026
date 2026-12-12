@@ -24,9 +24,75 @@ Kutipan utuh Ayah *(12 Desember 2026)*:
 - Rozan **menabung uang sakunya** untuk membeli buku, meski harganya mahal — disebut Ayah "250an" *(kemungkinan ±Rp 250.000; mohon konfirmasi Ayah)*.
 - Alternatifnya: Rozan **meminta Ayah** membeli buku.
 - Rozan **selalu membaca bukunya sampai selesai**.
+- Kebiasaan ini mulai terlihat **sejak kelas 4 SD** *(tambahan dari Ayah, 12 Desember 2026)*: "Kebiasaan Rozan membaca buku seperti itu terutama mulai kelas 4 SD"
 - Salah satu buku yang ia beli: **"Atomic Habit"** *(judul sesuai tutur Ayah; kemungkinan yang dimaksud adalah "Atomic Habits" karya James Clear — mohon konfirmasi)*.
 
-**[TERBUKA]**: kapan kebiasaan ini mulai; berapa lama Rozan menabung; buku apa saja yang sudah ia baca; apakah Rozan pernah berhenti di tengah buku.
+**[TERBUKA]**: berapa lama Rozan menabung untuk satu buku; buku apa saja yang sudah ia baca sejak kelas 4 SD; apakah Rozan pernah berhenti di tengah buku.
+
+---
+
+## Daftar Buku yang Pernah Dibeli & Dibaca
+
+Kutipan Ayah *(12 Desember 2026)*:
+
+> "Buku yang pernah dibeli dan dibaca, dan lebih bnyak lagi :"
+
+Sumber: daftar yang Ayah tulis dari **Foto 1 & 2 (rak komik sains & ensiklopedia)**. Catatan: foto-foto itu **belum disimpan di repo** — kalau Ayah berkenan, bisa diletakkan di `referensi/foto/` agar rak buku Rozan ikut terdokumentasi.
+
+**Plants vs. Zombies** — Xiao Jiangnan / Xiao Jiang Nan:
+1. Komik Dinosaurus: Pertarungan Para Pahlawan
+2. Komik Dinosaurus: Petualangan Sang Pemberani
+3. Misteri yang Belum Terpecahkan: Geografi
+4. Komik Dinosaurus: Pertempuran Ruang & Waktu
+5. Misteri yang Belum Terpecahkan: Flora dan Fauna
+6. Tanggap Bencana
+7. Eksplorasi Dunia
+8. Eksperimen Seru
+9. Geografi
+10. Keselamatan Penerbangan
+11. Hidup Sehat
+
+**Jago Fisika** — Kim Soo Kyoung & Kim Seok:
+12. Ruang dan Waktu
+13. Magnet dan Listrik
+14. Cahaya dan Bunyi
+
+**Lainnya:**
+15. Kartun Fisika — Larry Gonick & Art Huffman
+16. Why? People: Elon Musk
+17. Why? Life Science (Ilmu Pengetahuan Alam)
+18. Ensiklopedia Hiu
+19. Ensiklopedia Sains
+
+**Buku yang disebut pada catatan sebelumnya:** "Atomic Habit"
+
+**Buku yang disebut Ayah terpisah dari foto** *(12 Desember 2026)*:
+28. **"Habit is Power"** — judul sesuai tutur Ayah; penulis/penerbit tidak dicatat *(mohon konfirmasi)*
+
+**Rak kedua — Komik Sejarah Islam & Islami** *(Foto 3, dari Ayah 12 Desember 2026)*:
+
+**Seri Nur Wahidin** *(nomor seri sesuai yang ditulis Ayah; #1 dan #2 tidak ada dalam daftar)*:
+20. #4 Hijrah dan Perang di Jalan Allah
+21. #3 Para Pelopor & Isra Miraj
+22. #5 Seruan Masuk Islam dan Pembebasan Kota Makkah
+23. #6 Haji Perpisahan dan Wafatnya Nabi
+
+**Lainnya:**
+24. Liqomik: Antologi Komik Islami
+25. Shalahuddin Al-Ayyubi 01: Rahim Sang Pembebas — Handri Satria & Sayf Muhammad Isa
+26. Shalahuddin Al-Ayyubi 02: Sebuah Langkah — Handri Satria & Sayf Muhammad Isa
+27. Al-Fatih vs Vlad Dracula #3: Cahaya — Handri Satria & Sayf Muhammad Isa
+
+**Catatan penting**: total tercatat **28 judul** — 27 dari dua rak (Foto 1 & 2: komik sains & ensiklopedia; Foto 3: komik sejarah Islam & islami) ditambah "Habit is Power" yang disebut Ayah terpisah dari foto. Ayah menyebut *"dan lebih banyak lagi"* — daftar ini **belum lengkap**; masih ada buku lain yang belum tercatat. Penulis/penerbit tidak dicatat kecuali yang disebut Ayah.
+
+**[TERBUKA]**: buku mana yang paling Rozan sukai; apakah ada buku yang dibaca berulang; siapa yang memilih judulnya (Rozan sendiri, atau Ayah/Ibu); foto rak buku.
+
+**Pengamatan AI** *(bukan suara Ayah — mohon dikoreksi)*: dari dua rak itu, minat Rozan terlihat pada **dua kutub yang sama-sama kuat** — (1) **sains & fisika** (seri *Jago Fisika*, *Kartun Fisika*, komik sains, ensiklopedia) dan (2) **sejarah Islam** (Hijrah, Isra Miraj, Pembebasan Makkah, Haji Perpisahan, Shalahuddin, Al-Fatih).
+
+Dua catatan yang menurut saya penting:
+- Kutub pertama menjadi cermin bagi pengakuan Ayah di masa SMK — merasa *"tidak mampu mengikuti mata pelajaran Fisika, Matematika"* — sementara Rozan membaca buku fisika karena suka, bukan karena tugas.
+- Kutub kedua memberi konteks baru pada kalimat *"Ayah, aku ingin ke Madinah"*: Rozan membaca tentang **hijrah** dan kota Makkah, tentang perjalanan dan perpisahan. Minat ke Madinah tidak muncul dari ruang kosong — ia tumbuh dari bacaan. *(Ini pengamatan, bukan kesimpulan Ayah.)*
+- **Temuan ketiga** *(observasi AI)*: dari 28 buku itu, **dua di antaranya adalah buku tentang kebiasaan** — *"Atomic Habit"* dan *"Habit is Power"*. Rozan membeli dan membaca buku tentang cara membangun kebiasaan, di usia ketika Ayah justru merasa *"tidak punya kebiasaan luar biasa"*. Ini bukan sekadar kebetulan bacaan; anak ini sedang belajar hal yang ayahnya akui belum ia miliki.
 
 ---
 
