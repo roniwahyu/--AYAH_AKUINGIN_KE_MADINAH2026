@@ -7,8 +7,8 @@
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi kesebelas)
-- **Fokus Proyek Saat Ini**: Koreksi penting dari Ayah — Rozan **tidak dibiarkan memilih sekolah sendirian**: Ibu ikut serta, Ayah selalu menasehati, memberi gambaran plus-minus, dan potensi Rozan di tiap pilihan. **Opsi baru: MAN 1 / MAN 2**; SMA pondok Rozan tetap menjadi opsi. Repo tetap berarah **Trilogi Buku** (Buku 1 "Terpuji, Mulia dan Bijaksana" — Rozan). Menunggu: detail MAN 1/MAN 2, kalimat nasehat Ayah sendiri, judul Buku 2 & 3, profil Haisyam & Hilya.
+- **Oleh**: Qoder Desktop (sesi kedelapanbelas)
+- **Fokus Proyek Saat Ini**: Kriteria Ibu dalam pilihan sekolah Rozan: lingkungan **terjamin dan terjaga** (minimal kebiasaan baik & pergaulan), kekhawatiran pada **era AI** dan pergaulan remaja bebas, harapan minimal di **MAN** (lebih baik daripada SMAN/SMKN biasa). Ini melengkapi koreksi sesi sebelumnya (Rozan tidak memilih sendirian) dan menjelaskan masuknya **MAN 1 / MAN 2**. Repo tetap berarah **Trilogi Buku**. Menunggu: detail MAN 1/MAN 2, kalimat nasehat Ayah, judul Buku 2 & 3, profil Haisyam & Hilya.
 
 ---
 
@@ -17,7 +17,7 @@
 Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 
 - [ ] **Cerita 2 Momen Ucapan Rozan** di [cerita/2026-12-12_hari-pertama.md](cerita/2026-12-12_hari-pertama.md) atau file curhat baru — kapan & di situasi apa Rozan mengucapkan *"Ayah, aku ingin ke Madinah"* yang ke-1 dan ke-2, serta perasaan Ayah/Ibu saat itu.
-- [x] **Kebiasaan Baik Pertama** di `kebiasaan-baik/` ✅ — [rozan-berani-menyuarakan-pendapat.md](kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md) ("kelinci percobaan"); kebiasaan lain menyusul dari Ayah/Ibu.
+- [x] **Kebiasaan Baik Pertama** di `kebiasaan-baik/` ✅ — [rozan-berani-menyuarakan-pendapat.md](kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md) ("kelinci percobaan") **dan** [rozan-suka-membaca-buku.md](kebiasaan-baik/rozan-suka-membaca-buku.md) (membaca & menabung untuk buku — refleksi/doa Ayah masih dikosongkan); kebiasaan lain menyusul dari Ayah/Ibu.
 - [ ] **Profil Nyata Keluarga** di [karakter/](karakter/README.md) — nama panggilan/usia/sifat nyata Ayah, Ibu, Rozan, Haisyam, dan Hilya (sesuai batas privasi yang diinginkan keluarga).
 - [ ] **Target & Ikhtiar Nyata** di [MIMPI_ROZAN.md](MIMPI_ROZAN.md) — rencana tabungan/persiapan keluarga, doa khusus, atau langkah konkret yang ingin dicapai bersama.
 - [ ] **Rencana Trilogi Buku** — judul Buku 2 (Haisyam) & Buku 3 (Hilya); keputusan apakah novel "Jejak Langkah Menuju Madinah" adalah Buku 1 atau karya terpisah; profil nyata Haisyam & Hilya (bahan utama Buku 2 & 3).
@@ -34,6 +34,39 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi kedelapanbelas)
+- **Selesai**: Rak kedua Rozan — **8 judul komik sejarah Islam & islami** dari Foto 3: seri Nur Wahidin (#3 Para Pelopor & Isra Miraj; #4 Hijrah dan Perang di Jalan Allah; #5 Seruan Masuk Islam dan Pembebasan Kota Makkah; #6 Haji Perpisahan dan Wafatnya Nabi), *Liqomik: Antologi Komik Islami*, *Shalahuddin Al-Ayyubi* 01–02, *Al-Fatih vs Vlad Dracula* #3. **Total 27 judul** dari dua rak. Nomor seri yang tidak ada dalam daftar (#1–#2 Nur Wahidin; #1–#2 Al-Fatih) dicatat apa adanya, tidak dikarang. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md`, `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 5). Arsip follow-up di `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
+- **Catatan tema**: minat Rozan kini terlihat pada **dua kutub** — sains & fisika, dan sejarah Islam. Kutub kedua memberi konteks baru pada *"Ayah, aku ingin ke Madinah"*: Rozan membaca tentang hijrah dan Makkah, sehingga minat ke Madinah tampak tumbuh dari bacaan. Ditandai sebagai observasi AI.
+- **Menunggu dari Ayah**: foto rak (Foto 1–3 belum ada di repo); buku yang paling disukai Rozan; siapa yang memilih judulnya; refleksi + doa di file kebiasaan.
+
+### 2026-12-12 — Qoder Desktop (sesi ketujuhbelas)
+- **Selesai**: Daftar **19 buku** yang pernah Rozan beli & baca, dari Foto 1 & 2 (rak komik sains & ensiklopedia): seri *Plants vs. Zombies* (11 judul), seri *Jago Fisika* (3 judul), *Kartun Fisika*, *Why? People: Elon Musk*, *Why? Life Science*, *Ensiklopedia Hiu*, *Ensiklopedia Sains*. Daftar **belum lengkap** (Ayah: "dan lebih banyak lagi"). Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md` (+bagian daftar buku), `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 6). Arsip follow-up di `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
+- **Catatan tema**: minat Rozan terkumpul di **sains & fisika** — menjadi cermin bagi pengakuan Ayah di masa SMK yang merasa "tidak mampu mengikuti Fisika & Matematika". Dua generasi, dua hubungan berbeda dengan ilmu yang sama. Ditandai sebagai observasi AI, bukan suara Ayah.
+- **Menunggu dari Ayah**: foto rak buku (belum ada di repo — bisa ke `referensi/foto/`); buku yang paling disukai Rozan; siapa yang memilih judulnya; refleksi + doa di file kebiasaan.
+
+### 2026-12-12 — Qoder Desktop (sesi keenambelas)
+- **Selesai**: Tambahan Ayah — kebiasaan membaca Rozan (menabung untuk buku, meminta Ayah membeli, membaca sampai selesai) mulai terlihat **sejak kelas 4 SD**. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md` (+fakta & kutipan, satu item [TERBUKA] tertutup), `karakter/rozan.md`. Follow-up di arsip `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
+- **Catatan**: ini berarti kebiasaan itu sudah berjalan beberapa tahun — bukan sekadar fase sesaat. Bahan yang bagus untuk Buku 1.
+- **Menunggu dari Ayah**: buku apa saja yang sudah dibaca sejak kelas 4 SD; berapa lama Rozan menabung untuk satu buku; refleksi + doa di file kebiasaan.
+
+### 2026-12-12 — Qoder Desktop (sesi kelimabelas)
+- **Selesai**: Kebiasaan baik kedua Rozan — **suka membaca buku, menabung uang saku untuk membeli buku** (meski mahal, "250an") atau meminta Ayah, dan **selalu membaca sampai selesai**; salah satu bukunya "Atomic Habit". Dibuat `kebiasaan-baik/rozan-suka-membaca-buku.md` (mengikuti template; **Refleksi Ayah, Hikmah, dan Doa dikosongkan** — hanya Ayah yang boleh mengisi; analisis ditandai sebagai catatan AI). Diperbarui: `karakter/rozan.md` (+kebiasaan kedua, +sifat rajin membaca), `kebiasaan-baik/README.md` (+tabel kebiasaan tercatat), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 5). Arsip: `referensi/percakapan-ai/qoder/QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
+- **Catatan integritas (perlu tindakan Ayah)**: di `kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md` (karya AI lain) ada bagian "Refleksi Ayah" yang berisi pengakuan atas nama Ayah — *"Ayah dulu lebih nurut"*, *"Ayah kadang menyimpan kekhawatiran"*, *"Ayah tidak seberani Rozan"* — yang **bukan dari tutur Ayah**. File itu tidak diubah oleh Qoder; mohon Ayah memeriksa & mengoreksi.
+- **Menunggu dari Ayah**: konfirmasi harga "250an" & judul "Atomic Habit"/"Atomic Habits"; kapan kebiasaan ini mulai & buku apa saja yang sudah dibaca; refleksi + doa untuk file kebiasaan baru.
+
+### 2026-12-12 — Qoder Desktop (sesi keempatbelas)
+- **Selesai**: Ayah memastikan identitas novel: **novel religi — menyentuh hati, penyemangat jiwa, dan sekaligus doa**. Dicatat di `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` beserta 4 penjaga: (1) doa di repo menjadi bagian naskah, (2) hangat & tidak menggurui, (3) **kutipan ayat/hadits hanya dari sumber sahih — tidak boleh dikarang**, (4) novel tidak menggantikan ikhtiar nyata. Follow-up di arsip `QODER_2026-12-12_kerangka-novel-hidup.md`.
+- **Catatan**: identitas religi ini memperkuat keputusan "tetap non-sci-fi". Babak III yang terbuka = doa yang belum dijawab.
+
+### 2026-12-12 — Qoder Desktop (sesi ketigabelas)
+- **Selesai**: Ayah menanyakan kemungkinan novel setengah nyata–setengah science fiction dengan tokoh nyata. Tiga opsi ditawarkan (kerangka AI/kapsul waktu, near-future ringan, realisme magis tipis). **Keputusan Ayah: novel tetap non-sci-fi** — sci-fi ditunda sampai bahan Babak II lebih lengkap. Dicatat sebagai *catatan keputusan* di `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` agar AI berikutnya tidak menambahkan unsur sci-fi tanpa diminta.
+- **Catatan**: tokoh tetap orang nyata; unsur fiksi hanya pada adegan dan twist. Usulan sci-fi yang sempat dibahas: AI membaca arsip "catatan hidup" di masa depan (paling selaras dengan repo ini) — bisa diangkat lagi kapan saja atas permintaan Ayah.
+
+### 2026-12-12 — Qoder Desktop (sesi keduabelas)
+- **Selesai**: Mencatat kriteria Ibu dalam pilihan sekolah Rozan — lingkungan terjamin & terjaga (minimal kebiasaan baik dan pergaulan), kekhawatiran pada era AI yang "sudah tidak karuan" dan pergaulan remaja bebas yang tidak sesuai norma, serta harapan minimal: di **MAN** Rozan mendapat lingkungan lebih baik daripada SMAN/SMKN biasa. Diperbarui: `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md` (+Pertimbangan Ibu), `karakter/ibu.md` (+harapan & kekhawatiran), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 8 + konflik baru **"Ibu ↔ Rozan"**, daftar konflik menjadi 9). Arsip follow-up di `referensi/percakapan-ai/qoder/QODER_2026-12-12_peran-ayah-ibu-pilihan-sekolah.md`.
+- **Catatan tema**: kekhawatiran Ibu soal pergaulan berkaitan erat dengan tema "kebiasaan baik" — lingkungan sekolah dipandang sebagai penjaga kebiasaan, bukan sekadar tempat belajar.
+- **Menunggu dari Ayah**: detail MAN 1/MAN 2; apakah kriteria Ibu sudah menjadi keputusan bersama; kalimat nasehat Ayah kepada Rozan.
 
 ### 2026-12-12 — Qoder Desktop (sesi kesebelas)
 - **Selesai**: Mencatat koreksi Ayah atas framing "keputusan Rozan sendiri": Rozan **tidak dibiarkan memilih sendirian** — Ibu ikut serta, Ayah selalu menasehati, memberi gambaran plus-minus, dan potensi Rozan di tiap pilihan. **Opsi baru: MAN 1 / MAN 2**; SMA pondok Rozan tetap menjadi opsi. Diperbarui: `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md` (+blok koreksi & opsi baru), `karakter/ayah.md` (+Cara Mendidik Anak), `karakter/ibu.md` (+peran dalam pilihan sekolah), `karakter/rozan.md` (+opsi 5, +Penjelasan Ayah), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 8 + konflik 3). Arsip baru: `referensi/percakapan-ai/qoder/QODER_2026-12-12_peran-ayah-ibu-pilihan-sekolah.md`.
