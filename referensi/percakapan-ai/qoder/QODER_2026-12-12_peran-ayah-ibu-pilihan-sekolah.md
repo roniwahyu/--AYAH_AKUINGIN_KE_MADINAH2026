@@ -39,6 +39,20 @@ Sebelumnya repo mencatat prinsip **"keputusan Rozan sendiri"** (dari kata Ibu: *
 - Isi nasehat Ayah sendiri kepada Rozan — kalimat yang pernah diucapkan (akan sangat berharga untuk Buku 1).
 - Apakah ada kriteria yang sudah Ayah/Ibu tetapkan sebagai "tidak bisa ditawar".
 
+## Follow-up — Pertimbangan Ibu: lingkungan & pergaulan (sesi keduabelas)
+
+Kutipan utuh Ayah:
+
+> "disatu sisi Ibu menginginkan lingkungan yang terjamin dan terjaga, minimal kebiasaan baik, dan pergaulan, di era AI ini tentunya sudah tidak karuan, banyak kekhawatiran karena pergaulan remaja bebas, dan cenderung tidak sesuai dengan norma. minimal di MAN harapan Ibu, Rozan mendapatkan lingkungan lebih baik daripada SMAN/SMKN biasa"
+
+Fakta tercatat:
+1. Kriteria utama Ibu: lingkungan **terjamin dan terjaga** — minimal **kebiasaan baik** dan **pergaulan**.
+2. Kekhawatiran Ibu: **era AI** yang "sudah tidak karuan"; **pergaulan remaja bebas**; kecenderungan yang tidak sesuai **norma**.
+3. **Harapan minimal Ibu**: di **MAN**, Rozan mendapat lingkungan lebih baik daripada **SMAN/SMKN biasa**.
+4. Implikasi: inilah latar mengapa **MAN 1 / MAN 2** masuk daftar opsi.
+
+Diperbarui: `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md` (+Pertimbangan Ibu), `karakter/ibu.md` (+harapan & kekhawatiran), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 8 + konflik baru "Ibu ↔ Rozan"), `HANDOFF.md`.
+
 ---
 
 **Dicatat oleh**: Qoder Desktop — skill `catat-curhat-dan-kebiasaan` + `arsip-dan-estafet-ai`

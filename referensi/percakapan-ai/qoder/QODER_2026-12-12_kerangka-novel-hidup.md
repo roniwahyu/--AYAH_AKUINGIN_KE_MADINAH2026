@@ -55,6 +55,26 @@ Fakta tercatat:
 
 Diperbarui: `MIMPI_ROZAN.md` (+bagian *Rencana Karya: Trilogi Buku*), `README.md` (+Tujuan & Rencana Karya), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+catatan hubungan dengan trilogi), `.qoder/rules/madina-universe.md` (+Rencana karya), `HANDOFF.md`.
 
+## Follow-up — Keputusan: tetap non-sci-fi (sesi ketigabelas)
+
+Ayah menanyakan kemungkinan novel **setengah nyata, setengah science fiction, dengan tokoh nyata**. Tiga opsi ditawarkan (kerangka AI/kapsul waktu, near-future ringan, realisme magis tipis) beserta risiko masing-masing.
+
+**Keputusan Ayah**: **belum — novel tetap non-sci-fi**. Sci-fi ditunda sampai bahan Babak II lebih lengkap.
+
+Dicatat di `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (catatan keputusan) dan `HANDOFF.md`. Tokoh tetap orang nyata; unsur fiksi hanya pada adegan dan twist.
+
+## Follow-up — Genre: novel religi & doa (sesi keempatbelas)
+
+Ayah memastikan arah novel: **"novel religi, menyentuh hati, penyemangat jiwa, dan sekaligus doa"**.
+
+Dicatat di `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` sebagai identitas novel, dengan penjaga:
+1. Doa yang sudah ada di repo menjadi bagian naskah, bukan lampiran.
+2. Hangat, jujur, tidak menggurui (AGENTS.md §5).
+3. Kutipan ayat & hadits hanya dari sumber sahih — tidak boleh dikarang.
+4. Novel tidak menggantikan ikhtiar nyata; Babak III yang terbuka adalah doa yang belum dijawab.
+
+Catatan: identitas ini memperkuat keputusan "tetap non-sci-fi" (sesi ketigabelas).
+
 ---
 
 **Dicatat oleh**: Qoder Desktop — skill `arsip-dan-estafet-ai`
