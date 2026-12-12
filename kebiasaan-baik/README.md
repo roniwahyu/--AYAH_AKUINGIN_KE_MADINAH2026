@@ -12,6 +12,15 @@ Dan inilah akarnya, dalam pengakuan jujur Ayah *(12 Desember 2026, mengenang ido
 
 ---
 
+## Kebiasaan yang Sudah Tercatat
+
+| Anak | Kebiasaan | File |
+|------|-----------|------|
+| Rozan | Berani menyuarakan pendapat | [rozan-berani-menyuarakan-pendapat.md](rozan-berani-menyuarakan-pendapat.md) |
+| Rozan | Suka membaca buku & menabung untuk buku | [rozan-suka-membaca-buku.md](rozan-suka-membaca-buku.md) |
+
+---
+
 ## Kategori Kebiasaan Baik
 
 ### 🕌 Spiritual & Ibadah
