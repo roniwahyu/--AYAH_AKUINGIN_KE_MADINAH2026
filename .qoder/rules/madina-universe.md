@@ -17,6 +17,7 @@
 - **Basis**: Kisah nyata keluarga sederhana + inspirasi kisah lainnya
 - **Inti tema**: Kebiasaan baik anak-anak yang jujur sulit dicontoh oleh Ayah sendiri
 - **Tujuan**: Mengingat, menyemangati, dan mewujudkan mimpi — bukan sekadar fiksi
+- **Rencana karya** *(dari Ayah, 2026-12-12)*: **Trilogi Buku** — Buku 1 **"Terpuji, Mulia dan Bijaksana"** (Rozan), Buku 2 (Haisyam), Buku 3 (Hilya). Repo = catatan hidup Ayah + perjalanan keluarga + catatan hidup ketiga anak.
 
 ## Karakter Kanonik
 
