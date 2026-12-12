@@ -26,6 +26,7 @@
 - Pekerjaan (jika ada): 
 - Rutinitas: 
 - Tantangan: 
+- **Fakta tercatat** *(dari Ayah, 2026-12-12)*: Tergabung di **grup Wali Santri** pondok Rozan; menerima kabar prestasi Rozan (masuk Kelas A — kelas khusus berprestasi) saat **Rapat Pengambilan Raport oleh orangtua**. Jembatan informasi antara pondok dan keluarga.
 
 ---
 
