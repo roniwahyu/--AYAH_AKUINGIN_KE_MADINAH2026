@@ -7,8 +7,8 @@
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi kesembilanbelas)
-- **Fokus Proyek Saat Ini**: Kriteria Ibu dalam pilihan sekolah Rozan: lingkungan **terjamin dan terjaga** (minimal kebiasaan baik & pergaulan), kekhawatiran pada **era AI** dan pergaulan remaja bebas, harapan minimal di **MAN** (lebih baik daripada SMAN/SMKN biasa). Ini melengkapi koreksi sesi sebelumnya (Rozan tidak memilih sendirian) dan menjelaskan masuknya **MAN 1 / MAN 2**. Repo tetap berarah **Trilogi Buku**. Menunggu: detail MAN 1/MAN 2, kalimat nasehat Ayah, judul Buku 2 & 3, profil Haisyam & Hilya.
+- **Oleh**: Qoder Desktop (sesi keduapuluh)
+- **Fokus Proyek Saat Ini**: Buku-buku Rozan ternyata tidak semuanya ia beli sendiri — banyak **buku sumbangan** dari **Budhe Vivin, Mas Alip, dan Mbak Cacha**, termasuk komik **Smurf** dan **Lucky Luke** "asli". Ini melengkapi daftar 28 judul dari dua rak dan memunculkan **tiga tokoh pendukung baru** yang profilnya menunggu Ayah. Repo tetap berarah **Trilogi Buku**. Menunggu: profil ketiga penyumbang, jumlah & judul buku sumbangan, detail MAN 1/MAN 2, kalimat nasehat Ayah, judul Buku 2 & 3, profil Haisyam & Hilya.
 
 ---
 
@@ -34,6 +34,12 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi keduapuluh)
+- **Selesai**: Mencatat **buku sumbangan** Rozan — kutipan Ayah: *"masih banyak Komik sumbangan Budhe Vivin, Mas Alip dan Mbak Cacha menyumbangkan banyak buku bacaan berkualitas, dan komik serti Smurf asli dan LuckyLuke asli"*. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md` (+bagian *Buku Sumbangan*, +1 pertanyaan pancingan), `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 5), `referensi/percakapan-ai/qoder/INDEX.md`. Follow-up di arsip `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
+- **Catatan penting**: total 28 judul hanya menghitung buku yang dibeli/tercatat dari foto; buku sumbangan **belum didata**. Jumlah, judul, waktu sumbangan, dan hubungan ketiga penyumbang dengan keluarga **tidak dikarang** — ditandai [TERBUKA].
+- **Catatan tema**: **Budhe Vivin, Mas Alip, dan Mbak Cacha** adalah tokoh pendukung baru dalam universe. Kebiasaan membaca Rozan ternyata ditopang juga oleh orang-orang di sekitar keluarga — bahan yang baik untuk Buku 1.
+- **Menunggu dari Ayah**: siapa ketiga penyumbang (hubungan & latar); berapa banyak & apa saja buku sumbangannya; apa arti "asli" (edisi/bahasa/bukan bajakan); apakah buku sumbangan itu yang pertama menyalakan kebiasaan membaca Rozan sejak kelas 4 SD.
 
 ### 2026-12-12 — Qoder Desktop (sesi kesembilanbelas)
 - **Selesai**: Tambahan buku **"Habit is Power"** (judul sesuai tutur Ayah; penulis/penerbit menunggu konfirmasi) → total **28 judul**. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md`, `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 6 — *Cermin kedua*). Arsip follow-up di `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
