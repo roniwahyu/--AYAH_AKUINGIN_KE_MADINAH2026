@@ -39,6 +39,24 @@
 
 ---
 
+### Sikap terhadap Prestasi Anak *(dari Ayah langsung, 2026-12-12)*
+
+Kutipan utuh Ayah:
+
+> "alhamdulillah itu prestasi anak yang tidak untuk dibanggakan berlebihan, dibanggakan dielu elukan, di cerita ceritakan media sosial anaknya hebat, anaknya pinter, justru itu adalah peringatan bagi Ayah dan Ibu tidak boleh sombong, harus selalu bilang Masya Allah, Alhamdulillah anak bisa meraihnya, dengan usahanya. dan harus waspada ada penyakit Ain yang jelas-jelas nyata"
+
+**Prinsip yang tercatat:**
+- Prestasi anak **tidak untuk dibanggakan berlebihan**, tidak dielu-elukan, dan tidak diceritakan ke media sosial dengan klaim *"anaknya hebat"*, *"anaknya pinter"*.
+- Prestasi itu justru menjadi **peringatan bagi Ayah dan Ibu**: **tidak boleh sombong**.
+- Yang harus selalu diucapkan: **"Masya Allah"** dan **"Alhamdulillah"** — anak bisa meraihnya **dengan usahanya sendiri**.
+- Harus **waspada terhadap penyakit Ain**, yang menurut Ayah **jelas-jelas nyata**.
+
+**Implikasi untuk repo ini** *(catatan AI, bukan suara Ayah)*: prestasi Rozan dicatat sebagai **fakta dan rasa syukur**, bukan bahan pujian, perbandingan, atau pamer. Penulisan Buku 1 dan dokumentasi lain tidak boleh memamerkan anak.
+
+**[TERBUKA]**: apakah Ayah ingin menambahkan doa atau penjelasan tentang Ain; apakah ada adab tertentu yang ingin dijaga saat mengunggah kabar tentang anak.
+
+---
+
 ## Peran dalam Cerita
 
 Sebagai ayah dari Rozan yang berkata "Ayah, Aku Ingin ke Madinah", bagaimana respons dan perjalanan emosional sang ayah?
