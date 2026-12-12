@@ -34,12 +34,23 @@ Rozan menabung uang sakunya untuk membeli buku — meski harganya mahal — atau
 
 **Sumber**: tutur langsung Ayah. Refleksi Ayah: menunggu.
 
+**Buku sumbangan** *(12 Des 2026)*: **Budhe Vivin**, **Mas Alip**, dan **Mbak Cacha** menyumbangkan banyak buku bacaan berkualitas — termasuk komik **Smurf** dan **Lucky Luke** yang disebut Ayah "asli". Jumlah & judul: menunggu Ayah. Profil ketiga penyumbang: menunggu Ayah.
+
 **Buku yang pernah dibeli & dibaca** *(12 Des 2026)*: **28 judul** — (1) komik sains & ensiklopedia: seri *Plants vs. Zombies*, seri *Jago Fisika*, *Kartun Fisika*, *Why? People: Elon Musk*, *Ensiklopedia Hiu*, *Ensiklopedia Sains*; (2) komik sejarah Islam & islami: seri Nur Wahidin (#3–#6), *Liqomik*, *Shalahuddin Al-Ayyubi* 01–02, *Al-Fatih vs Vlad Dracula* #3; (3) buku tentang kebiasaan: *"Atomic Habit"* dan *"Habit is Power"*. Daftar **belum lengkap** (Ayah: "dan lebih banyak lagi"). Minat yang terlihat: sains & fisika, sejarah Islam, tokoh, dan **kebiasaan**.
 
 ---
 
+### 3. Hafalan Al-Quran — Tasmi' 8 Juzz ⭐
+📝 **Detail**: [kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md](../kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md)
+
+**Quote Ayah** *(12 Des 2026)*:
+> "Alhamdulillah Semester ini dia peringkat 3 di kelas A, dan memiliki hafalan tasmi' 8 Juzz."
+
+Rozan memiliki hafalan Al-Quran **8 Juzz** yang disetorkan dalam bentuk **tasmi'**. Detail (sejak kapan, pembimbing, mekanisme, target): menunggu Ayah.
+
 ### Kebiasaan Spiritual
-_[Tuliskan kebiasaan ibadah, doa, mengaji...]_
+- **Hafalan Al-Quran 8 Juzz** (tasmi') — lihat kebiasaan baik ketiga di atas.
+_[Tuliskan kebiasaan ibadah, doa, mengaji lainnya...]_
 
 ### Kebiasaan Sehari-hari
 _[Tuliskan kebiasaan baik sehari-hari...]_
@@ -50,6 +61,9 @@ _[Tuliskan kebiasaan baik sehari-hari...]_
 - **Bertanggung jawab** - Memikirkan masa depannya sendiri
 - **Realistis** - Memahami bahwa keputusan punya konsekuensi
 - **Rajin membaca** - Menabung uang saku demi buku, dan selalu membaca sampai selesai *(dari Ayah, 2026-12-12)*
+- **Suka science** - Sangat suka science; beberapa kali mengikuti Lomba OSN, tingkat daerah sampai nasional, belum pernah juara *(dari Ayah, 2026-12-12)*
+- **Mulai suka koding** - Karena ada pelajaran di sekolah SMP-nya *(dari Ayah, 2026-12-12)*
+- **Lemah Matematika** - Kelemahan yang diakui Ayah, meski ia tetap ikut OSN *(dari Ayah, 2026-12-12)*
 _[Tuliskan sifat-sifat mulia lainnya...]_
 
 ---
@@ -79,6 +93,9 @@ _[Tuliskan sifat-sifat mulia lainnya...]_
 - Masuk **Kelas A** — kelas **khusus yang berprestasi**: ngaji, hafalan, olahraga, akademik
 - Kabar diterima **Ibu** (grup Wali Santri) saat Rapat Pengambilan Raport orang tua
 - Berada di ambang transisi **SMP → SMA** (keputusan penting akan diambil)
+- **Kelas 9A terbentuk dari siswa berprestasi**: 10 besar dari kelas A, B, dan C di kelas 8 digabungkan ke kelas A pada kelas 9 *(tutur Ayah, 12 Des 2026)*
+- **Peringkat 3 di kelas A** pada semester ini *(12 Des 2026)*
+- **Hafalan tasmi' 8 Juzz** *(12 Des 2026)*
 
 **Pandangan tentang Masa Depan**:
 - Punya mimpi jelas: ke Madinah
@@ -126,6 +143,23 @@ Pertanyaan Rozan kepada Ayah — membuka cerita idola masa SMP Ayah: Prof. Dr. E
 **Potensi**: Ilmu agama yang kuat (dari Madinah) + Skill entrepreneur = **Entrepreneur Muslim yang beretika, jujur, dan membawa berkah**
 
 📝 **Detail**: [cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md](../cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md)
+
+---
+
+## Minat & Prestasi
+
+*(Tutur langsung Ayah, 12 Desember 2026)*
+
+| Aspek | Catatan |
+|-------|---------|
+| **Science** | Sangat suka science |
+| **OSN** | Beberapa kali mengikuti Lomba OSN — tingkat daerah sampai nasional — **belum pernah juara** |
+| **Matematika** | **Lemah** (kekurangan yang diakui Ayah) |
+| **Koding** | **Mulai suka koding** karena ada pelajaran di sekolah SMP-nya |
+| **Akademik** | Semester ini **peringkat 3 di kelas A** (kelas 9A — kumpulan 10 besar dari kelas A, B, C di kelas 8) |
+| **Hafalan** | **Tasmi' 8 Juzz** |
+
+**[TERBUKA]**: bidang OSN yang diikuti & kapan; siapa yang mengajar koding di SMP; apakah koding dipelajari sendiri di rumah; sejak kapan hafalan 8 Juzz; apa yang membuat Rozan suka science.
 
 ---
 
