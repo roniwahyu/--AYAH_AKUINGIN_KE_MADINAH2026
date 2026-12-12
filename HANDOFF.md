@@ -7,7 +7,7 @@
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi kedelapanbelas)
+- **Oleh**: Qoder Desktop (sesi kesembilanbelas)
 - **Fokus Proyek Saat Ini**: Kriteria Ibu dalam pilihan sekolah Rozan: lingkungan **terjamin dan terjaga** (minimal kebiasaan baik & pergaulan), kekhawatiran pada **era AI** dan pergaulan remaja bebas, harapan minimal di **MAN** (lebih baik daripada SMAN/SMKN biasa). Ini melengkapi koreksi sesi sebelumnya (Rozan tidak memilih sendirian) dan menjelaskan masuknya **MAN 1 / MAN 2**. Repo tetap berarah **Trilogi Buku**. Menunggu: detail MAN 1/MAN 2, kalimat nasehat Ayah, judul Buku 2 & 3, profil Haisyam & Hilya.
 
 ---
@@ -34,6 +34,11 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi kesembilanbelas)
+- **Selesai**: Tambahan buku **"Habit is Power"** (judul sesuai tutur Ayah; penulis/penerbit menunggu konfirmasi) → total **28 judul**. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md`, `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 6 — *Cermin kedua*). Arsip follow-up di `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
+- **Catatan tema**: dari 28 buku, **dua adalah buku tentang kebiasaan** — *"Atomic Habit"* dan *"Habit is Power"*. Rozan membeli buku tentang cara membangun kebiasaan, sementara Ayah merasa "tidak punya kebiasaan luar biasa". Tema inti universe ternyata sedang dipelajari Rozan sendiri. Ditandai sebagai observasi AI.
+- **Menunggu dari Ayah**: penulis/penerbit "Habit is Power"; apakah Rozan pernah mengomentari isi buku kebiasaan itu (bahan emas untuk Buku 1); foto rak (Foto 1–3 belum ada di repo).
 
 ### 2026-12-12 — Qoder Desktop (sesi kedelapanbelas)
 - **Selesai**: Rak kedua Rozan — **8 judul komik sejarah Islam & islami** dari Foto 3: seri Nur Wahidin (#3 Para Pelopor & Isra Miraj; #4 Hijrah dan Perang di Jalan Allah; #5 Seruan Masuk Islam dan Pembebasan Kota Makkah; #6 Haji Perpisahan dan Wafatnya Nabi), *Liqomik: Antologi Komik Islami*, *Shalahuddin Al-Ayyubi* 01–02, *Al-Fatih vs Vlad Dracula* #3. **Total 27 judul** dari dua rak. Nomor seri yang tidak ada dalam daftar (#1–#2 Nur Wahidin; #1–#2 Al-Fatih) dicatat apa adanya, tidak dikarang. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md`, `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 5). Arsip follow-up di `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.
