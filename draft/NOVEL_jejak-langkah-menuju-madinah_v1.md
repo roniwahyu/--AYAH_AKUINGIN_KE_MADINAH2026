@@ -109,6 +109,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 - **Isi**: dialog *"Cita-cita ayah dulu, apa yah?"* → idola B.J. Habibie → refleksi "mimpi tidak mudah dicapai hanya dengan mimic" → pengakuan jujur masa SMK: lingkungan, kurang niat, Fisika & Matematika "nilai jeblok", merasa tidak punya kebiasaan luar biasa.
 - **Fungsi plot**: **twist kedua** ditanam di sini — anak yang merasa "tidak punya kebiasaan" kini dosen & developer.
 - **Cermin yang tak terduga** *(observasi AI, mohon dikoreksi Ayah)*: Rozan membaca buku fisika karena suka — seri *Jago Fisika*, *Kartun Fisika* — sementara Ayah di masa SMK merasa "tidak mampu mengikuti Fisika & Matematika". Dua generasi, dua hubungan berbeda dengan ilmu yang sama.
+- **Cermin kedua** *(observasi AI)*: di antara buku-buku Rozan ada **dua buku tentang kebiasaan** — *"Atomic Habit"* dan *"Habit is Power"*. Anak ini membeli buku tentang cara membangun kebiasaan, sementara Ayah merasa "tidak punya kebiasaan luar biasa". Tema inti universe ("mimpi berdiri di atas kebiasaan") ternyata sedang dipelajari Rozan sendiri.
 - **[TERBUKA]**: perjalanan SMK → dosen ("cahaya di depan"); kebiasaan Habibie yang paling membekas; kapan dialog terjadi.
 
 ### BAB 7 — Jalan yang Terbuka: Al Irsyad → UIM **[GT]**

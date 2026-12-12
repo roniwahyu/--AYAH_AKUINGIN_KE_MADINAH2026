@@ -34,7 +34,7 @@ Rozan menabung uang sakunya untuk membeli buku — meski harganya mahal — atau
 
 **Sumber**: tutur langsung Ayah. Refleksi Ayah: menunggu.
 
-**Buku yang pernah dibeli & dibaca** *(12 Des 2026)*: **27 judul** dari dua rak — (1) komik sains & ensiklopedia: seri *Plants vs. Zombies*, seri *Jago Fisika*, *Kartun Fisika*, *Why? People: Elon Musk*, *Ensiklopedia Hiu*, *Ensiklopedia Sains*; (2) komik sejarah Islam & islami: seri Nur Wahidin (#3–#6), *Liqomik*, *Shalahuddin Al-Ayyubi* 01–02, *Al-Fatih vs Vlad Dracula* #3 — plus "Atomic Habit". Daftar **belum lengkap** (Ayah: "dan lebih banyak lagi"). Minat yang terlihat: sains & fisika, sejarah Islam, tokoh.
+**Buku yang pernah dibeli & dibaca** *(12 Des 2026)*: **28 judul** — (1) komik sains & ensiklopedia: seri *Plants vs. Zombies*, seri *Jago Fisika*, *Kartun Fisika*, *Why? People: Elon Musk*, *Ensiklopedia Hiu*, *Ensiklopedia Sains*; (2) komik sejarah Islam & islami: seri Nur Wahidin (#3–#6), *Liqomik*, *Shalahuddin Al-Ayyubi* 01–02, *Al-Fatih vs Vlad Dracula* #3; (3) buku tentang kebiasaan: *"Atomic Habit"* dan *"Habit is Power"*. Daftar **belum lengkap** (Ayah: "dan lebih banyak lagi"). Minat yang terlihat: sains & fisika, sejarah Islam, tokoh, dan **kebiasaan**.
 
 ---
 
