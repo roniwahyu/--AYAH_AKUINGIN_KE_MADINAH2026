@@ -7,12 +7,18 @@ Folder ini berisi dokumentasi percakapan dengan berbagai AI Agentic yang membant
 ## File Percakapan
 
 ### Gemini
-- **000_AyahAku ingin ke Madinah_12122026_1212.pdf** - Percakapan awal, hari pertama
+- **gemini/000_AyahAku ingin ke Madinah_12122026_1212.pdf** - Percakapan awal, hari pertama
+
+### Antigravity (Gemini 4 Hydrogen)
+- **antigravity/ANTIGRAVITY_2026-12-12_setup-kolaborasi-multi-ai-manusia.md** - Setup kolaborasi lintas Agentic AI & manusia (`AGENTS.md`, `HANDOFF.md`, `MIMPI_ROZAN.md`)
+
+### Kiro.dev (Claude Sonnet 4.5)
+- **kiro/KIRO_2026-12-12_setup-project-structure.md** - Setup struktur awal repository dan dokumentasi keluarga
+
+### Qoder
+- **qoder/QODER_2026-12-12_setup-kebutuhan.md** - Setup rules `.qoder/` dan struktur `timeline/` serta `draft/`
 
 ### ChatGPT
-_[File percakapan akan ditambahkan]_
-
-### Claude Sonnet (via Kiro)
 _[File percakapan akan ditambahkan]_
 
 ---
