@@ -1,17 +1,38 @@
-# Kolaborasi dengan AI Agentic
+# Kolaborasi dengan AI Agentic & Manusia
 
 ## Visi Project
 
-Project ini melibatkan kolaborasi dengan berbagai AI Agentic untuk membangun "Universe" cerita **"Ayah, Aku Ingin ke Madinah"**.
+Project ini melibatkan kolaborasi **manusia** (Ayah, Ibu, keluarga, serta kontributor lain) bersama **berbagai AI Agentic** untuk mewujudkan mimpi Rozan dan membangun "Universe" cerita **"Ayah, Aku Ingin ke Madinah"**.
 
 ---
 
-## AI yang Terlibat
+## Peta Koordinasi Lintas Platform & Manusia
+
+- **[AGENTS.md](AGENTS.md)** — Konstitusi dan aturan kerja universal untuk semua Agentic AI & manusia.
+- **[HANDOFF.md](HANDOFF.md)** — Papan estafet hidup (*status terkini*, *menunggu input manusia*, *antrean tugas*, *log estafet*).
+- **[MIMPI_ROZAN.md](MIMPI_ROZAN.md)** — Peta jalan & ikhtiar 4 pilar untuk mewujudkan mimpi Rozan ke Madinah.
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** — Panduan peran kontributor manusia dan prosedur 4 langkah Agentic AI.
+
+---
+
+## Pihak yang Terlibat
+
+### 👨‍👩‍👧‍👦 Manusia (Penjaga Ground Truth & Pengarah)
+- **Ayah**: Penulis utama, sumber *ground truth*, pengambil keputusan arah cerita & ikhtiar nyata.
+- **Ibu & Keluarga**: Sudut pandang keluarga, pengingat doa, dan dokumentasi kebiasaan baik anak-anak.
+- **Kontributor Lain** (opsional: editor/ilustrator/sahabat): Review, ilustrasi, atau catatan pendukung tanpa mengubah keaslian suara Ayah.
+
+### 🚀 Antigravity (Gemini 4 Hydrogen)
+- **Peran**: Orkestrator kolaborasi lintas-AI & manusia (`AGENTS.md`, `HANDOFF.md`, `MIMPI_ROZAN.md`, `CONTRIBUTING.md`, `.agents/skills/`), penjaga estafet, serta pendamping dokumentasi & riset.
+- **Konfigurasi**: `AGENTS.md` & `.agents/skills/`
+- **Arsip**: `referensi/percakapan-ai/antigravity/`
+- **Status**: ✅ Aktif (sejak 2026-12-12)
 
 ### 🤖 Gemini (Google)
-- **File Percakapan Awal**: `000_AyahAku ingin ke Madinah_12122026_1212.pdf`
-- **Peran**: _[Tuliskan kontribusi Gemini...]_
+- **File Percakapan Awal**: `referensi/percakapan-ai/gemini/000_AyahAku ingin ke Madinah_12122026_1212.pdf`
+- **Peran**: Percakapan awal (*ground zero*), curhat dan brainstorming mimpi Rozan
 - **Link**: https://gemini.google.com/
+- **Status**: ✅ Aktif (sejak 2026-12-12)
 
 ### 💬 ChatGPT (OpenAI)
 - **Peran**: _[Tuliskan kontribusi ChatGPT...]_
@@ -19,7 +40,8 @@ Project ini melibatkan kolaborasi dengan berbagai AI Agentic untuk membangun "Un
 
 ### 🎭 Claude Sonnet (Anthropic)
 - **Peran**: Membantu struktur project, dokumentasi, dan pengembangan cerita
-- **Link**: Via Kiro IDE
+- **Link**: Via Kiro IDE (`CLAUDE.md` & `.kiro/`)
+- **Status**: ✅ Aktif (sejak 2026-12-12)
 
 ### 🖥️ Qoder
 - **Peran**: Agentic coding AI — project rules (`.qoder/rules/`), struktur workspace, pengembangan draft novel/komik/skenario, arsip percakapan di `referensi/percakapan-ai/qoder/`
@@ -41,17 +63,17 @@ Project ini melibatkan kolaborasi dengan berbagai AI Agentic untuk membangun "Un
 ## Workflow Kolaborasi
 
 ```
-Ayah (Penulis) 
+Ayah / Ibu / Keluarga (Manusia)
     ↓
-Curhatan & Cerita Harian
+Curhat, Doa, Ikhtiar & Fakta Nyata (Ground Truth)
     ↓
-AI Agentic (Gemini, ChatGPT, Claude)
+Berbagai Agentic AI (Antigravity/Gemini 4 Hydrogen, Claude/Kiro, Qoder, OpenCode, Trae, ChatGPT, dll.)
+    ↕  (Koordinasi via AGENTS.md & HANDOFF.md)
+Strukturisasi, Riset, Estafet & Draf Terlabel
     ↓
-Strukturisasi, Pengembangan, Dokumentasi
+Repository Digital (GitHub & Google Drive)
     ↓
-Repository Digital (GitHub, Google Drive)
-    ↓
-Arsip Keluarga & Inspirasi
+Ikhtiar Mewujudkan Mimpi Rozan & Warisan Keluarga
 ```
 
 ---
@@ -68,7 +90,7 @@ Arsip Keluarga & Inspirasi
 ## Catatan Teknis
 
 ### File dari Gemini
-- `000_AyahAku ingin ke Madinah_12122026_1212.pdf` - Percakapan awal tentang mimpi Rozan
+- `referensi/percakapan-ai/gemini/000_AyahAku ingin ke Madinah_12122026_1212.pdf` - Percakapan awal tentang mimpi Rozan
 
 ### Format Dokumentasi
 - Markdown (.md) untuk teks
@@ -79,4 +101,4 @@ Arsip Keluarga & Inspirasi
 ---
 
 **Dimulai**: 12 Desember 2026
-**Update Terakhir**: _[otomatis diupdate]_
+**Update Terakhir**: 12 Desember 2026 (oleh Antigravity — Gemini 4 Hydrogen)
