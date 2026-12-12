@@ -140,8 +140,12 @@ Disampaikan 12 Desember 2026 - mimpi duniawi yang sinergi dengan mimpi spiritual
 
 ### 12 Desember 2026
 - 📝 [Diskusi dengan Ibu tentang Masa Depan Rozan](../cerita/2026-12-12_diskusi-dengan-ibu-tentang-rozan.md)
-- Rozan menyatakan kekhawatirannya tentang "kelinci percobaan"
-- Ibu bersikap bijak: "Pastikan keputusan itu adalah keputusan Rozan sendiri"
+  - Rozan menyatakan kekhawatirannya tentang "kelinci percobaan"
+  - Ibu bersikap bijak: "Pastikan keputusan itu adalah keputusan Rozan sendiri"
+- 📝 [Rozan Ingin Jadi Entrepreneur](../cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md)
+  - Rozan menyampaikan mimpi: "Aku ingin jadi Entrepreneur"
+  - Ibu bercerita tentang Amran Sulaiman (Wakil Presiden, dilantik 11 Des 2026)
+  - Ayah refleksi: Mimpi spiritual (Madinah) + Mimpi duniawi (Entrepreneur) = Sinergi!
 
 ---
 
