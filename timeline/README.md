@@ -13,6 +13,7 @@ YYYY-MM-DD_peristiwa-penting.md
 ## Peristiwa
 
 - **Sebelum / hingga 2026-12-12** — Rozan ternyata sudah **2 kali** mengucapkan *"Ayah, aku ingin ke Madinah"* kepada Ayah *(detail waktu & situasi masing-masing ucapan menunggu catatan Ayah)*.
+- **Sebelum / hingga 2026-12-12** — Rozan pernah bertanya kepada Ayah: *"Cita-cita ayah dulu, apa yah?"* Ayah menjawab bercerita tentang **Prof. Dr. Eng. B.J. Habibie** — idola Ayah masa SMP, teknokrat pembuat pesawat yang dihargai di Jerman — dan cita-cita muda Ayah: menjadi **Professor & Teknokrat** seperti beliau. *(Waktu percakapan: belum dicatat. Detail: `cerita/2026-12-12_rozan-tanya-cita-cita-ayah.md`)*
 - **2026-12-12** — Hari pertama dokumentasi dan repository dimulai. (Lihat `cerita/2026-12-12_hari-pertama.md`)
 - **2026-12-12** — Hari pertama liburan sekolah semester. Saat **Rapat Pengambilan Raport oleh orangtua**, via **grup Wali Santri**, **Ibu** menerima kabar: di pondoknya, Rozan masuk **Kelas A** dari tiga kelas (A, B, C); **Kelas 9** adalah kelas **khusus yang berprestasi** — ngaji, hafalan, olahraga, akademik. Kelas 9 = tahun akhir SMP, tepat di ambang pertanyaan Rozan: *"Ayah, setelah ini SMA-ku di mana?"* *(Detail: `cerita/2026-12-12_hari-pertama-liburan-kelas-a-pondok.md`)*
 - **2026-12-12 (malam)** — Kalimat Rozan terus terngiang; Ayah bersimpuh di atas sajadah dan menangis terisak hampir 30 menit — bercampur takut keterbatasan biaya, ingatan dosa masa lalu, dan kerinduan spiritual. *[Sumber: arsip Gemini `referensi/percakapan-ai/gemini/000_AyahAku ingin ke Madinah_12122026_1212.pdf`]*
