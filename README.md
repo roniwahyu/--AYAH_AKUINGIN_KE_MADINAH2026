@@ -37,13 +37,16 @@ Saya ingin melibatkan AI Agentic (Gemini, ChatGPT, Claude Sonnet) dalam membangu
 ---
 
 **Repository ini akan didokumentasikan di**:
-- [ ] GitHub - [Panduan Setup](SETUP_GITHUB.md)
-- [ ] Google Drive - [Panduan Setup](SETUP_GOOGLE_DRIVE.md)
+- [ ] GitHub - [Panduan Setup](SETUP_GITHUB.md) 🔧
+- [ ] Google Drive - [Panduan Setup](SETUP_GOOGLE_DRIVE.md) ☁️
 - [ ] Platform lainnya
 
 **Kolaborasi AI**:
 - [Dokumentasi Kolaborasi AI](AI_COLLABORATION.md)
-- Melibatkan: Gemini, ChatGPT, Claude Sonnet
+- [Daftar Lengkap AI Agents](referensi/percakapan-ai/DAFTAR_AI_AGENTS.md)
+- Melibatkan: Antigravity, Kiro, Qoder, Trae, Arena AI, ZCode, OpenCode, Gemini, ChatGPT, Claude
+
+**Quick Start**: Lihat [QUICK_START.md](QUICK_START.md) untuk memulai menulis hari ini! 🚀
 
 ---
 
