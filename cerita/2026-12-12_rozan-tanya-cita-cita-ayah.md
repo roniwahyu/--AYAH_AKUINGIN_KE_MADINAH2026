@@ -36,6 +36,22 @@ Dan dengan refleksi Ayah berikutnya (di bawah), dialog ini mendapat kedalaman ba
 
 ---
 
+## Bayang-Bayang Masa SMK (kutipan utuh Ayah)
+
+> "ternyata kisah dan kehidupan Habibie mudah sangat luar biasa, kebiasaan spiritual juga sangat luar biasa..." kata ayah, butuh kebiasaan-kebiasaan luar biasa untuk menjadi orang hebat. ini yang tidak dimiliki ayah, ayah merasa jauh dari cita-cita setelah Sekolah SMK, karena ayah terpengaruh dengan lingkungan, dan memang ayah saat ini sedikit tidak niat sekolah, lebih banyak bermain dengan teman sekelas, prestasi akademik, disamping itu ayah merasa sudah tidak mampu mengikuti mata pelajaran Fisika, Matematika, yang bersifat perhitungan, nilai jeblok, dll"
+
+*(Catatan pembacaan: ungkapan "saat ini" dipahami sebagai kenangan masa SMK — mohon dikoreksi bila keliru.)*
+
+**Fakta yang tercatat dari tutur ini:**
+- Ayah bersekolah **SMK**.
+- Masa SMK: Ayah merasa **jauh dari cita-cita** — terpengaruh lingkungan, kurang niat sekolah, lebih banyak bermain dengan teman sekelas.
+- Merasa tidak mampu mengikuti mata pelajaran berhitungan — **Fisika & Matematika** — "nilai jeblok".
+- Yang paling menyentuh dari kisah Habibie menurut Ayah: **kebiasaan luar biasa** — termasuk **kebiasaan spiritual** — sebagai syarat menjadi orang hebat; dan Ayah mengakuinya sebagai hal yang saat itu "tidak dimiliki" oleh dirinya.
+
+_(Bagian "cahaya di depan" — bagaimana perjalanan dari masa itu sampai menjadi dosen & developer — belum diceritakan oleh Ayah.)_
+
+---
+
 ## Perasaan & Refleksi Lanjutan Ayah
 
 _(Bagian ini tetap terbuka untuk Ayah.)_
