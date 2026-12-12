@@ -102,6 +102,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 - **Sumber**: `cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md`; `referensi/role-models/amran-sulaiman.md`
 - **Isi**: Rozan menyampaikan *"Aku ingin jadi Entrepreneur"*; sinergi cita-cita spiritual (Madinah) + cita-cita duniawi. Rozan menabung uang sakunya untuk membeli buku (±"250an") dan selalu membacanya sampai selesai — salah satunya **"Atomic Habit"**. Dua rak buku Rozan: komik sains & ensiklopedia, dan **komik sejarah Islam** (Hijrah, Isra Miraj, Pembebasan Makkah, Haji Perpisahan, Shalahuddin, Al-Fatih).
 - **Akar cinta Madinah** *(observasi AI, mohon dikoreksi Ayah)*: Rozan membaca tentang hijrah dan kota Makkah — minat ke Madinah tidak muncul dari ruang kosong, ia tumbuh dari bacaan.
+- **Buku sumbangan** *(dari Ayah)*: Budhe Vivin, Mas Alip, dan Mbak Cacha menyumbangkan banyak buku bacaan berkualitas — termasuk komik Smurf dan Lucky Luke "asli". **[TERBUKA]**: siapa mereka dalam keluarga; jumlah & judul buku.
 - **Fungsi plot**: memperluas cakrawala — Madinah bukan pelarian dari dunia, tapi bekal untuk dunia.
 
 ### BAB 6 — Cita-Cita Ayah & Bayang-Bayang Masa SMK **[GT]**
