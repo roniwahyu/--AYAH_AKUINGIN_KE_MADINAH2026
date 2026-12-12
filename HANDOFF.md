@@ -7,8 +7,8 @@
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi keduapuluh)
-- **Fokus Proyek Saat Ini**: Buku-buku Rozan ternyata tidak semuanya ia beli sendiri — banyak **buku sumbangan** dari **Budhe Vivin, Mas Alip, dan Mbak Cacha**, termasuk komik **Smurf** dan **Lucky Luke** "asli". Ini melengkapi daftar 28 judul dari dua rak dan memunculkan **tiga tokoh pendukung baru** yang profilnya menunggu Ayah. Repo tetap berarah **Trilogi Buku**. Menunggu: profil ketiga penyumbang, jumlah & judul buku sumbangan, detail MAN 1/MAN 2, kalimat nasehat Ayah, judul Buku 2 & 3, profil Haisyam & Hilya.
+- **Oleh**: Qoder Desktop (sesi keduapuluhdua)
+- **Fokus Proyek Saat Ini**: Ayah memberi **prinsip penting atas prestasi anak** — tidak untuk dibanggakan berlebihan, tidak dielu-elukan, tidak diceritakan ke media sosial ("anaknya hebat", "anaknya pinter"); justru menjadi **peringatan bagi Ayah dan Ibu agar tidak sombong**; yang selalu diucapkan **"Masya Allah"**, **"Alhamdulillah"** karena anak meraihnya dengan usahanya sendiri; dan harus **waspada terhadap penyakit Ain** yang nyata. Prinsip ini kini menjadi aturan kerja lintas-AI (`AGENTS.md` §5, rules Qoder, penjaga penulisan novel). Catatan AI yang terlalu memuji di file kebiasaan hafalan sudah dilunakkan.
 
 ---
 
@@ -17,7 +17,7 @@
 Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 
 - [ ] **Cerita 2 Momen Ucapan Rozan** di [cerita/2026-12-12_hari-pertama.md](cerita/2026-12-12_hari-pertama.md) atau file curhat baru — kapan & di situasi apa Rozan mengucapkan *"Ayah, aku ingin ke Madinah"* yang ke-1 dan ke-2, serta perasaan Ayah/Ibu saat itu.
-- [x] **Kebiasaan Baik Pertama** di `kebiasaan-baik/` ✅ — [rozan-berani-menyuarakan-pendapat.md](kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md) ("kelinci percobaan") **dan** [rozan-suka-membaca-buku.md](kebiasaan-baik/rozan-suka-membaca-buku.md) (membaca & menabung untuk buku — refleksi/doa Ayah masih dikosongkan); kebiasaan lain menyusul dari Ayah/Ibu.
+- [x] **Kebiasaan Baik** di `kebiasaan-baik/` ✅ — [rozan-berani-menyuarakan-pendapat.md](kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md) ("kelinci percobaan"), [rozan-suka-membaca-buku.md](kebiasaan-baik/rozan-suka-membaca-buku.md) (membaca & menabung untuk buku), dan [rozan-hafalan-alquran-8-juzz.md](kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md) (hafalan tasmi' 8 Juzz) — refleksi/hikmah/doa Ayah di dua file baru masih dikosongkan; kebiasaan lain menyusul dari Ayah/Ibu.
 - [ ] **Profil Nyata Keluarga** di [karakter/](karakter/README.md) — nama panggilan/usia/sifat nyata Ayah, Ibu, Rozan, Haisyam, dan Hilya (sesuai batas privasi yang diinginkan keluarga).
 - [ ] **Target & Ikhtiar Nyata** di [MIMPI_ROZAN.md](MIMPI_ROZAN.md) — rencana tabungan/persiapan keluarga, doa khusus, atau langkah konkret yang ingin dicapai bersama.
 - [ ] **Rencana Trilogi Buku** — judul Buku 2 (Haisyam) & Buku 3 (Hilya); keputusan apakah novel "Jejak Langkah Menuju Madinah" adalah Buku 1 atau karya terpisah; profil nyata Haisyam & Hilya (bahan utama Buku 2 & 3).
@@ -34,6 +34,17 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi keduapuluhdua)
+- **Selesai**: Mencatat **prinsip Ayah atas prestasi anak** — kutipan utuh: *"alhamdulillah itu prestasi anak yang tidak untuk dibanggakan berlebihan, dibanggakan dielu elukan, di cerita ceritakan media sosial anaknya hebat, anaknya pinter, justru itu adalah peringatan bagi Ayah dan Ibu tidak boleh sombong, harus selalu bilang Masya Allah, Alhamdulillah anak bisa meraihnya, dengan usahanya. dan harus waspada ada penyakit Ain yang jelas-jelas nyata"*. Diperbarui: `karakter/ayah.md` (+bagian *Sikap terhadap Prestasi Anak*), `karakter/ibu.md` (+pointer), `kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md` (+kutipan di Refleksi Ayah), `AGENTS.md` (§5 +prinsip rendah hati atas prestasi anak), `.qoder/rules/madina-universe.md` (+batasan JANGAN memamerkan prestasi), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+penjaga penulisan), `INDEX.md`. Follow-up di arsip `QODER_2026-12-12_minat-dan-prestasi-rozan.md`.
+- **Catatan penting**: ini berlaku untuk **semua AI dan semua dokumentasi berikutnya** — prestasi Rozan (dan anak lain) dicatat sebagai **fakta dan rasa syukur**, bukan bahan pujian, perbandingan, atau konten media sosial. Catatan AI di file kebiasaan hafalan yang bernada memuji sudah dilunakkan agar selaras.
+- **Menunggu dari Ayah**: apakah ada adab atau doa tertentu yang ingin dijaga saat menulis tentang anak; koreksi penjelasan kelas 9A; bidang OSN; guru koding; pembimbing & target hafalan.
+
+### 2026-12-12 — Qoder Desktop (sesi keduapuluhsatu)
+- **Selesai**: Mencatat minat & prestasi Rozan dari tutur Ayah — sangat suka **science**; beberapa kali mengikuti **Lomba OSN** (daerah sampai nasional) namun **belum pernah juara**; **lemah Matematika**; **mulai suka koding** karena ada pelajaran di SMP-nya; semester ini **peringkat 3 di kelas A**; **hafalan tasmi' 8 Juzz**. Dijawab juga pertanyaan Ayah tentang arti kelas 9A. Dibuat `kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md` (kebiasaan baik ketiga; Refleksi/Hikmah/Doa dikosongkan). Diperbarui: `karakter/rozan.md` (+Minat & Prestasi, +kebiasaan ketiga, +fakta kelas 9A), `cerita/2026-12-12_hari-pertama-liburan-kelas-a-pondok.md` (+kutipan utuh & penjelasan), `kebiasaan-baik/README.md`, `timeline/README.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 3, Bab 5, Bab 6 — *Cermin ketiga* & *Cermin keempat*; +2 twist, +1 konflik, +3 lubang), `INDEX.md`. Arsip baru: `referensi/percakapan-ai/qoder/QODER_2026-12-12_minat-dan-prestasi-rozan.md`.
+- **Catatan penting**: **kelas 9A adalah kelas hasil seleksi** — 10 besar dari kelas A, B, dan C di kelas 8 digabungkan ke kelas A pada kelas 9. Artinya pesaing Rozan adalah siswa-siswa terbaik dari tiga kelas, sehingga peringkat 3 bernilai besar. Penjelasan ini dicatat sebagai **catatan AI** dan menunggu koreksi Ayah.
+- **Catatan tema**: dua cermin baru — (1) Rozan mulai suka **koding**, sementara Ayah dosen Teknik Informatika & full-stack developer; (2) Rozan **lemah Matematika** dan belum pernah juara OSN, mirip Ayah di masa SMK — tetapi Rozan tetap ikut bertanding.
+- **Menunggu dari Ayah**: koreksi penjelasan kelas 9A; bidang OSN & kapan; siapa guru koding di SMP dan apakah Rozan pernah membuat program sendiri; sejak kapan hafalan 8 Juzz, pembimbing, dan target hafalan pondok.
 
 ### 2026-12-12 — Qoder Desktop (sesi keduapuluh)
 - **Selesai**: Mencatat **buku sumbangan** Rozan — kutipan Ayah: *"masih banyak Komik sumbangan Budhe Vivin, Mas Alip dan Mbak Cacha menyumbangkan banyak buku bacaan berkualitas, dan komik serti Smurf asli dan LuckyLuke asli"*. Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md` (+bagian *Buku Sumbangan*, +1 pertanyaan pancingan), `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 5), `referensi/percakapan-ai/qoder/INDEX.md`. Follow-up di arsip `QODER_2026-12-12_kebiasaan-rozan-membaca-buku.md`.

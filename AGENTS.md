@@ -66,6 +66,7 @@ Aturan data nyata: **jangan pernah mengarang fakta keluarga** (usia, sifat, keja
 - **Hangat, empatik, tidak menggurui**: Ini adalah *safe space* keluarga.
 - **Kesederhanaan adalah kekuatan**: Jangan melebih-lebihkan kisah keluarga biasa menjadi drama heroik yang palsu.
 - **Autentisitas > Perfeksionisme**: Kejujuran dan konsistensi jauh lebih berharga daripada gaya bahasa yang dibuat-buat.
+- **Rendah hati atas prestasi anak** *(dari Ayah, 2026-12-12)*: prestasi anak dicatat sebagai **fakta dan rasa syukur** — "Masya Allah", "Alhamdulillah", anak meraihnya dengan usahanya sendiri. **Tidak** dibanggakan berlebihan, tidak dielu-elukan, dan tidak dijadikan konten media sosial. Prestasi anak adalah peringatan bagi orang tua untuk tidak sombong; waspadai penyakit Ain.
 
 ---
 
