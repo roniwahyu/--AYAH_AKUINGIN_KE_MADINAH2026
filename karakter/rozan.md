@@ -50,6 +50,7 @@ _[Tuliskan sifat-sifat mulia lainnya...]_
 - Mimpi: 
   - **"Ayah, Aku Ingin ke Madinah"** (sudah diucapkan 2 kali kepada Ayah)
   - **"Aku ingin jadi Entrepreneur"** (12 Des 2026)
+- Rasa ingin tahu pada mimpi Ayah: pernah bertanya *"Cita-cita ayah dulu, apa yah?"* — Ayah menjawab dengan cerita idola masa SMP-nya, B.J. Habibie *(2026-12-12)*
 - Hubungan dengan Ayah: _[...]_
 - Hubungan dengan Ibu: Terbuka, berani menyampaikan kekhawatiran dan mimpi
 - Hubungan dengan Haisyam: _[...]_
@@ -87,6 +88,10 @@ Diucapkan ke Ibu saat membicarakan opsi SMA di pondok angkatan pertama.
 > **"Aku ingin jadi Entrepreneur"**
 
 Disampaikan 12 Desember 2026 - mimpi duniawi yang sinergi dengan mimpi spiritual ke Madinah.
+
+> **"Cita-cita ayah dulu, apa yah?"**
+
+Pertanyaan Rozan kepada Ayah — membuka cerita idola masa SMP Ayah: Prof. Dr. Eng. B.J. Habibie, dan cita-cita Ayah menjadi Professor & Teknokrat. *(Detail: `cerita/2026-12-12_rozan-tanya-cita-cita-ayah.md`)*
 
 ---
 
@@ -146,6 +151,9 @@ Disampaikan 12 Desember 2026 - mimpi duniawi yang sinergi dengan mimpi spiritual
   - Rozan menyampaikan mimpi: "Aku ingin jadi Entrepreneur"
   - Ibu bercerita tentang Amran Sulaiman (Wakil Presiden, dilantik 11 Des 2026)
   - Ayah refleksi: Mimpi spiritual (Madinah) + Mimpi duniawi (Entrepreneur) = Sinergi!
+- 📝 [Rozan Tanya: Cita-cita Ayah Dulu, Apa Yah?](../cerita/2026-12-12_rozan-tanya-cita-cita-ayah.md)
+  - Dialog dua mimpi: Rozan menanyakan mimpi Ayah
+  - Ayah bercerita: idola masa SMP = Prof. Dr. Eng. B.J. Habibie; cita-cita Ayah menjadi Professor & Teknokrat
 
 ---
 
