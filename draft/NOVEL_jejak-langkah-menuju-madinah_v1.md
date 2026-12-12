@@ -100,13 +100,15 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 
 ### BAB 5 — Dua Mimpi **[GT]**
 - **Sumber**: `cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md`; `referensi/role-models/amran-sulaiman.md`
-- **Isi**: Rozan menyampaikan *"Aku ingin jadi Entrepreneur"*; sinergi cita-cita spiritual (Madinah) + cita-cita duniawi. Rozan menabung uang sakunya untuk membeli buku (±"250an") dan selalu membacanya sampai selesai — salah satunya **"Atomic Habit"**.
+- **Isi**: Rozan menyampaikan *"Aku ingin jadi Entrepreneur"*; sinergi cita-cita spiritual (Madinah) + cita-cita duniawi. Rozan menabung uang sakunya untuk membeli buku (±"250an") dan selalu membacanya sampai selesai — salah satunya **"Atomic Habit"**. Dua rak buku Rozan: komik sains & ensiklopedia, dan **komik sejarah Islam** (Hijrah, Isra Miraj, Pembebasan Makkah, Haji Perpisahan, Shalahuddin, Al-Fatih).
+- **Akar cinta Madinah** *(observasi AI, mohon dikoreksi Ayah)*: Rozan membaca tentang hijrah dan kota Makkah — minat ke Madinah tidak muncul dari ruang kosong, ia tumbuh dari bacaan.
 - **Fungsi plot**: memperluas cakrawala — Madinah bukan pelarian dari dunia, tapi bekal untuk dunia.
 
 ### BAB 6 — Cita-Cita Ayah & Bayang-Bayang Masa SMK **[GT]**
 - **Sumber**: `cerita/2026-12-12_rozan-tanya-cita-cita-ayah.md`; `karakter/ayah.md`
 - **Isi**: dialog *"Cita-cita ayah dulu, apa yah?"* → idola B.J. Habibie → refleksi "mimpi tidak mudah dicapai hanya dengan mimic" → pengakuan jujur masa SMK: lingkungan, kurang niat, Fisika & Matematika "nilai jeblok", merasa tidak punya kebiasaan luar biasa.
 - **Fungsi plot**: **twist kedua** ditanam di sini — anak yang merasa "tidak punya kebiasaan" kini dosen & developer.
+- **Cermin yang tak terduga** *(observasi AI, mohon dikoreksi Ayah)*: Rozan membaca buku fisika karena suka — seri *Jago Fisika*, *Kartun Fisika* — sementara Ayah di masa SMK merasa "tidak mampu mengikuti Fisika & Matematika". Dua generasi, dua hubungan berbeda dengan ilmu yang sama.
 - **[TERBUKA]**: perjalanan SMK → dosen ("cahaya di depan"); kebiasaan Habibie yang paling membekas; kapan dialog terjadi.
 
 ### BAB 7 — Jalan yang Terbuka: Al Irsyad → UIM **[GT]**
