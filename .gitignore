@@ -1,0 +1,19 @@
+# File pribadi dan sensitif
+*.private.md
+*_pribadi.md
+
+# Draft yang belum siap
+/draft/wip/
+
+# Backup
+*.backup
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+~*

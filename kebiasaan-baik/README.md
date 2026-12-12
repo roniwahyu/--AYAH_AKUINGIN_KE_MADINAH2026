@@ -1,0 +1,84 @@
+# Kebiasaan Baik Anak-Anak
+
+> "Menceritakan kebiasaan-kebiasaan baik anakku, yang jujur sangat sulit bagi diriku sendiri untuk mencontohnya" - Ayah
+
+---
+
+## Tentang Folder Ini
+
+Folder ini didedikasikan untuk mendokumentasikan kebiasaan-kebiasaan baik dari Rozan, Haisyam, dan Hilya. Kebiasaan-kebiasaan yang menjadi inspirasi dan pengingat bagi Ayah dan Ibu.
+
+---
+
+## Kategori Kebiasaan Baik
+
+### 🕌 Spiritual & Ibadah
+- Shalat
+- Mengaji
+- Doa
+- Dzikir
+
+### 📚 Pendidikan & Belajar
+- Kebiasaan belajar
+- Membaca
+- Menulis
+- Berpikir kritis
+
+### 👨‍👩‍👧‍👦 Keluarga & Sosial
+- Hormat pada orang tua
+- Kasih sayang antar saudara
+- Tolong menolong
+- Berbagi
+
+### 💪 Karakter & Akhlak
+- Kejujuran
+- Tanggung jawab
+- Kedisiplinan
+- Kesabaran
+- Keikhlasan
+
+### 🌱 Kehidupan Sehari-hari
+- Kebersihan
+- Kerapian
+- Kesehatan
+- Kemandirian
+
+---
+
+## Format Dokumentasi
+
+Setiap kebiasaan baik didokumentasikan dengan format:
+
+```markdown
+# [Nama Kebiasaan]
+
+**Siapa**: Rozan / Haisyam / Hilya
+**Kategori**: [Spiritual/Pendidikan/dll]
+**Tanggal Dicatat**: [YYYY-MM-DD]
+
+## Deskripsi
+[Jelaskan kebiasaan baik ini]
+
+## Contoh Nyata
+[Ceritakan kejadian nyata yang menunjukkan kebiasaan ini]
+
+## Refleksi Ayah
+[Refleksi dan pembelajaran dari kebiasaan ini]
+
+## Hikmah
+[Hikmah yang bisa diambil]
+```
+
+---
+
+## Tujuan Dokumentasi
+
+1. **Mengingat** - Agar tidak lupa kebaikan-kebaikan anak
+2. **Menghargai** - Apresiasi atas usaha anak-anak
+3. **Belajar** - Ayah dan Ibu belajar dari anak-anak
+4. **Inspirasi** - Menjadi inspirasi untuk keluarga lain
+5. **Warisan** - Dokumentasi untuk generasi mendatang
+
+---
+
+**"Sesungguhnya anak-anak adalah amanah dan guru terbaik bagi orang tuanya"**
