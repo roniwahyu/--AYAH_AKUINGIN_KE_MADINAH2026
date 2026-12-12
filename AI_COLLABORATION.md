@@ -21,6 +21,11 @@ Project ini melibatkan kolaborasi dengan berbagai AI Agentic untuk membangun "Un
 - **Peran**: Membantu struktur project, dokumentasi, dan pengembangan cerita
 - **Link**: Via Kiro IDE
 
+### 🖥️ Qoder
+- **Peran**: Agentic coding AI — project rules (`.qoder/rules/`), struktur workspace, pengembangan draft novel/komik/skenario, arsip percakapan di `referensi/percakapan-ai/qoder/`
+- **Konfigurasi**: `.qoder/rules/madina-universe.md`
+- **Status**: ✅ Aktif (sejak 2026-12-12)
+
 ---
 
 ## Tujuan Kolaborasi AI
