@@ -24,10 +24,12 @@ Setiap percakapan dengan AI harus didokumentasikan karena di situlah letak keasl
 - **Status**: ✅ Aktif (session ini)
 
 ### 3. 💻 **Qoder**
-- **Platform**: Qoder AI
+- **Platform**: Qoder Desktop (Qoder AI)
 - **Folder**: `qoder/`
 - **Format File**: `QODER_YYYY-MM-DD_topik.pdf` atau `.md`
-- **Peran**: _[Tuliskan kontribusi Qoder]_
+- **Peran**: Agentic coding AI — project rules & struktur workspace, dokumentasi, pengembangan draft novel/komik/skenario, otomatisasi arsip
+- **Konfigurasi**: `.qoder/rules/madina-universe.md` (project rules, dimuat tiap sesi)
+- **Status**: ✅ Aktif (sejak 2026-12-12)
 
 ### 4. 🛤️ **Trae**
 - **Platform**: Trae AI
