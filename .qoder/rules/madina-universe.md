@@ -1,6 +1,12 @@
 # Rules Qoder — Universe "Ayah, Aku Ingin ke Madinah"
 
-Rules ini adalah konteks kerja Qoder di workspace ini. Muat otomatis di setiap sesi.
+> Konstitusi utama kolaborasi adalah [AGENTS.md](../../AGENTS.md). Rules ini pelengkap khusus platform Qoder dan wajib selaras dengan AGENTS.md.
+
+## Protokol Sesi Qoder (Wajib)
+
+- **Mulai sesi**: baca `AGENTS.md`, `HANDOFF.md`, dan `MIMPI_ROZAN.md` dulu — agar tidak menduplikasi kerja AI/manusia lain.
+- **Akhiri sesi**: arsipkan ringkasan ke `referensi/percakapan-ai/qoder/` + update `INDEX.md` + perbarui `HANDOFF.md` (bagian Log Estafet).
+- Gunakan skill workspace `.agents/skills/` jika tersedia: `sinkronisasi-mimpi-rozan`, `catat-curhat-dan-kebiasaan`, `arsip-dan-estafet-ai`.
 
 ---
 
@@ -37,10 +43,17 @@ Rules ini adalah konteks kerja Qoder di workspace ini. Muat otomatis di setiap s
 ## Konvensi File
 
 - Curhat harian: `cerita/YYYY-MM-DD_judul-singkat.md`
-- Arsip percakapan AI: `referensi/percakapan-ai/[PLATFORM]_YYYY-MM-DD_topik.pdf|md`
-- Qoder menyimpan arsip di: `referensi/percakapan-ai/qoder/` + update `INDEX.md`
-- Draft: `draft/`, yang belum siap publikasi di `draft/wip/` (di-ignore git)
-- Timeline: `timeline/`
+- Arsip percakapan AI: `referensi/percakapan-ai/<platform>/<PLATFORM>_YYYY-MM-DD_<topik>.md|pdf`
+- Draft fiksi: `draft/` (yang belum siap di `draft/wip/`, di-ignore git), wajib diberi label `[STATUS: DRAF FIKSI / INSPIRASI]` di bagian atas
+- Timeline: `timeline/YYYY-MM-DD_peristiwa-penting.md` (atau ringkasan di `timeline/README.md`)
+
+## Ground Truth Terkunci (sumber: arsip Gemini 2026-12-12)
+
+- Kalimat judul sudah diucapkan Rozan **2x** (dari Ayah langsung, 2026-12-12; waktu & konteks tiap ucapan belum dicatat — jangan dikarang)
+- Rozan = anak sulung, sedang di ambang transisi SMP → SMA ("Ayah, setelah ini SMA-ku di mana?")
+- Malam tangisan ~30 menit Ayah di atas sajadah setelah kalimat Rozan — titik balik spiritual
+- Ayah = dosen Teknik Informatika FSTI Universitas Widya Gama Malang & full-stack developer
+- Cetak biru novel "Jejak Langkah Menuju Madinah" (prolog + Bab 1) sudah ada di arsip Gemini — migrasi ke `draft/wip/` menunggu persetujuan Ayah
 
 ## Tugas Rutin Qoder
 
