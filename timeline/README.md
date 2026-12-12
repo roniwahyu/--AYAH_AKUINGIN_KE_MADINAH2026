@@ -12,4 +12,10 @@ YYYY-MM-DD_peristiwa-penting.md
 
 ## Peristiwa
 
-- **2026-12-12** — Rozan berkata: *"Ayah, Aku Ingin ke Madinah"*. Hari pertama dokumentasi dimulai. (Lihat `cerita/2026-12-12_hari-pertama.md`)
+- **Sebelum / hingga 2026-12-12** — Rozan ternyata sudah **2 kali** mengucapkan *"Ayah, aku ingin ke Madinah"* kepada Ayah *(detail waktu & situasi masing-masing ucapan menunggu catatan Ayah)*.
+- **2026-12-12** — Hari pertama dokumentasi dan repository dimulai. (Lihat `cerita/2026-12-12_hari-pertama.md`)
+- **2026-12-12** — Hari pertama liburan sekolah semester. Saat **Rapat Pengambilan Raport oleh orangtua**, via **grup Wali Santri**, **Ibu** menerima kabar: di pondoknya, Rozan masuk **Kelas A** dari tiga kelas (A, B, C); **Kelas 9** adalah kelas **khusus yang berprestasi** — ngaji, hafalan, olahraga, akademik. Kelas 9 = tahun akhir SMP, tepat di ambang pertanyaan Rozan: *"Ayah, setelah ini SMA-ku di mana?"* *(Detail: `cerita/2026-12-12_hari-pertama-liburan-kelas-a-pondok.md`)*
+- **2026-12-12 (malam)** — Kalimat Rozan terus terngiang; Ayah bersimpuh di atas sajadah dan menangis terisak hampir 30 menit — bercampur takut keterbatasan biaya, ingatan dosa masa lalu, dan kerinduan spiritual. *[Sumber: arsip Gemini `referensi/percakapan-ai/gemini/000_AyahAku ingin ke Madinah_12122026_1212.pdf`]*
+- **2026-12-12** — Rozan bertanya: *"Ayah, setelah ini SMA-ku di mana?"* — tanda anak sulung berada di ambang transisi SMP → SMA. *[Sumber: arsip Gemini]*
+- **2026-12-12** — Percakapan pertama dengan Gemini Web: lahir naskah "Empat Kata yang Meruntuhkan Pertahanan Seorang Ayah", cetak biru novel **"Jejak Langkah Menuju Madinah"** (prolog + Bab 1), dan paket konteks agentic AI. *[Sumber: arsip Gemini]*
+- **2026-12-12** — Repository kolaborasi multi-AI & manusia didirikan (Kiro.dev, Qoder, Antigravity/Gemini).
