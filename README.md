@@ -34,6 +34,8 @@ Hari ini sengaja saya, sebagai "Ayah", segera menulis dan membuat repo GitHub da
 
 Saya ingin melibatkan AI Agentic (Gemini, ChatGPT, Claude Sonnet) dalam membangun "Universe" ini - menceritakan kebiasaan-kebiasaan baik anak-anakku, yang jujur sangat sulit bagi diriku sendiri untuk mencontohnya.
 
+**Update Hari Ini**: Alhamdulillah, Mas Adam memberikan informasi bahwa **Al Irsyad mampu mendaftarkan dan membantu ke UIM (Universitas Islam Madinah)**. Ini adalah informasi konkret pertama untuk mewujudkan mimpi Rozan! 🌟
+
 ---
 
 **Repository ini akan didokumentasikan di**:
@@ -41,10 +43,14 @@ Saya ingin melibatkan AI Agentic (Gemini, ChatGPT, Claude Sonnet) dalam membangu
 - [ ] Google Drive - [Panduan Setup](SETUP_GOOGLE_DRIVE.md) ☁️
 - [ ] Platform lainnya
 
-**Kolaborasi AI**:
+**Kolaborasi AI & Manusia**:
+- [Konstitusi Kolaborasi (AGENTS.md)](AGENTS.md) — Aturan universal untuk semua AI & manusia
+- [Papan Estafet (HANDOFF.md)](HANDOFF.md) — Status terakhir, kebutuhan input manusia, & antrean tugas
+- [Peta Jalan Mimpi Rozan (MIMPI_ROZAN.md)](MIMPI_ROZAN.md) — 4 pilar ikhtiar mewujudkan mimpi ke Madinah
+- [Panduan Kontributor (CONTRIBUTING.md)](CONTRIBUTING.md) — Cara manusia & berbagai AI bekerja bersama
 - [Dokumentasi Kolaborasi AI](AI_COLLABORATION.md)
 - [Daftar Lengkap AI Agents](referensi/percakapan-ai/DAFTAR_AI_AGENTS.md)
-- Melibatkan: Antigravity, Kiro, Qoder, Trae, Arena AI, ZCode, OpenCode, Gemini, ChatGPT, Claude
+- Melibatkan: Antigravity (Gemini 4 Hydrogen), Kiro, Qoder, Trae, Arena AI, ZCode, OpenCode, Gemini, ChatGPT, Claude
 
 **Quick Start**: Lihat [QUICK_START.md](QUICK_START.md) untuk memulai menulis hari ini! 🚀
 
