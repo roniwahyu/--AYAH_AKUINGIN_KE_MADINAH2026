@@ -47,9 +47,11 @@ _[Tuliskan sifat-sifat mulia lainnya...]_
 
 ### Kepribadian
 - Sifat: Berpikir kritis, komunikatif, bertanggung jawab
-- Mimpi: **Ingin ke Madinah** (sudah diucapkan 2 kali kepada Ayah)
+- Mimpi: 
+  - **"Ayah, Aku Ingin ke Madinah"** (sudah diucapkan 2 kali kepada Ayah)
+  - **"Aku ingin jadi Entrepreneur"** (12 Des 2026)
 - Hubungan dengan Ayah: _[...]_
-- Hubungan dengan Ibu: Terbuka, berani menyampaikan kekhawatiran
+- Hubungan dengan Ibu: Terbuka, berani menyampaikan kekhawatiran dan mimpi
 - Hubungan dengan Haisyam: _[...]_
 - Hubungan dengan Hilya: _[...]_
 
@@ -81,6 +83,29 @@ Kalimat ini sudah diucapkan **2 kali** oleh Rozan kepada Ayah (tercatat hingga 1
 > **"Aku gak mau jadi kelinci percobaan"**
 
 Diucapkan ke Ibu saat membicarakan opsi SMA di pondok angkatan pertama.
+
+> **"Aku ingin jadi Entrepreneur"**
+
+Disampaikan 12 Desember 2026 - mimpi duniawi yang sinergi dengan mimpi spiritual ke Madinah.
+
+---
+
+## Mimpi & Visi Rozan
+
+### 1. Mimpi Spiritual: Madinah 🕌
+- Ingin belajar agama di Madinah
+- Possibly: Universitas Islam Madinah (UIM)
+- Jalur yang teridentifikasi: Al Irsyad → UIM atau Pondok Established → UIM
+
+### 2. Mimpi Duniawi: Entrepreneur 💼
+- Ingin jadi entrepreneur (bidang belum spesifik, perlu diskusi lebih lanjut)
+- Role model: Possibly Amran Sulaiman (Wakil Presiden, pelantikan 11 Des 2026)
+- Inspirasi: Nabi Muhammad ﷺ (pedagang jujur), sahabat entrepreneur (Abdurrahman bin Auf, Utsman bin Affan)
+
+### Kombinasi = Muslim Entrepreneur! 🌟
+**Potensi**: Ilmu agama yang kuat (dari Madinah) + Skill entrepreneur = **Entrepreneur Muslim yang beretika, jujur, dan membawa berkah**
+
+📝 **Detail**: [cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md](../cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md)
 
 ---
 
@@ -123,18 +148,26 @@ Diucapkan ke Ibu saat membicarakan opsi SMA di pondok angkatan pertama.
 ## Catatan Penulis (Ayah)
 
 Rozan adalah anak yang:
-- ✨ Punya **mimpi yang jelas**: "Ayah, Aku Ingin ke Madinah"
+- ✨ Punya **dua mimpi besar yang sinergi**:
+  - 🕌 Spiritual: "Ayah, Aku Ingin ke Madinah"
+  - 💼 Duniawi: "Aku ingin jadi Entrepreneur"
 - 💬 **Berani menyuarakan pendapat** dengan sopan dan jelas
 - 🧠 **Berpikir kritis** tentang masa depannya, tidak asal mengikuti
 - 📚 **Berprestasi** di pondok (Kelas A)
 - 🎯 **Bertanggung jawab** atas pilihannya sendiri
+- 🌟 **Thinking big** - tidak takut bermimpi besar
 
 **Ayah belajar banyak dari Rozan**, terutama tentang:
 - Komunikasi terbuka dan jujur
-- Keberanian menyuarakan kekhawatiran
+- Keberanian menyuarakan kekhawatiran DAN mimpi
 - Tanggung jawab atas masa depan sendiri
+- Visi yang jelas: spiritual + duniawi bisa (dan harus!) sinergi
 
 **Ayah bangga dengan Rozan.** ❤️
+
+Mimpi Rozan bukan hanya untuk Rozan.  
+Jika terwujud, dia bisa bermanfaat untuk banyak orang.  
+**Entrepreneur Muslim yang kuat agama = aset umat!**
 
 ---
 
