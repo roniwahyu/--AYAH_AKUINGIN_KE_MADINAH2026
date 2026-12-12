@@ -30,9 +30,11 @@ Rozan tidak takut untuk jujur kepada orang tua tentang kekhawatiran dan preferen
 **Quote Ayah** *(12 Desember 2026)*:
 > "Rozan suka membaca buku, menabung uang sakunya untuk membeli buku meski harganya mahal 250an, atau meminta ayah untuk membeli buku. dan Rozan selalu membacanya sampai selesai."
 
-Rozan menabung uang sakunya untuk membeli buku — meski harganya mahal — atau meminta Ayah membelikannya, lalu **selalu membacanya sampai selesai**. Salah satu buku yang ia beli: **"Atomic Habit"** *(judul sesuai tutur Ayah)*.
+Rozan menabung uang sakunya untuk membeli buku — meski harganya mahal — atau meminta Ayah membelikannya, lalu **selalu membacanya sampai selesai**. Kebiasaan ini mulai terlihat **sejak kelas 4 SD**. Salah satu buku yang ia beli: **"Atomic Habit"** *(judul sesuai tutur Ayah)*.
 
 **Sumber**: tutur langsung Ayah. Refleksi Ayah: menunggu.
+
+**Buku yang pernah dibeli & dibaca** *(12 Des 2026)*: **27 judul** dari dua rak — (1) komik sains & ensiklopedia: seri *Plants vs. Zombies*, seri *Jago Fisika*, *Kartun Fisika*, *Why? People: Elon Musk*, *Ensiklopedia Hiu*, *Ensiklopedia Sains*; (2) komik sejarah Islam & islami: seri Nur Wahidin (#3–#6), *Liqomik*, *Shalahuddin Al-Ayyubi* 01–02, *Al-Fatih vs Vlad Dracula* #3 — plus "Atomic Habit". Daftar **belum lengkap** (Ayah: "dan lebih banyak lagi"). Minat yang terlihat: sains & fisika, sejarah Islam, tokoh.
 
 ---
 
