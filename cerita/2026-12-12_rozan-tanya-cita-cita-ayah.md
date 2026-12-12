@@ -60,7 +60,7 @@ Pertanyaan pancingan, kalau berkenan:
 
 1. Kira-kira **kapan dan di mana** percakapan itu terjadi — di perjalanan, malam hari, atau saat lainnya?
 2. Dari buku biografi & film itu, **kebiasaan muda Habibie yang mana yang paling membekas** di hati Ayah?
-3. Apakah cerita "mimpi butuh kebiasaan" ini ingin menjadi **materi obrolan keluarga** bersama Rozan, Haisyam, dan Hilya?
+3. Bagaimana **perjalanan Ayah** dari masa SMK yang jauh dari cita-cita sampai menjadi dosen Teknik Informatika & full-stack developer — bagian "cahaya di depan" yang belum diceritakan?
 
 ---
 
