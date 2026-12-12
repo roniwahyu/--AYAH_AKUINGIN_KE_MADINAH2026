@@ -39,6 +39,20 @@ Mengapa seorang anak ingin ke Madinah? Apa yang ada di dalam hatinya? Dan bagaim
 
 ---
 
-**Ditulis pada**: Sabtu, 12 Desember 2026
-**Mood**: 
-**Tags**: #HariPertama #Rozan #Madinah #Awal
+## Update: Informasi dari Mas Adam
+
+Alhamdulillah, hari ini juga Mas Adam memberikan informasi penting:
+
+> **"Al Irsyad mampu mendaftarkan dan membantu ke UIM (Universitas Islam Madinah)"**
+
+Ini adalah **jalur konkret pertama** untuk mewujudkan mimpi Rozan! SubhanAllah, baru hari pertama dokumentasi, sudah ada petunjuk jalan.
+
+Ya Allah, mudahkanlah setiap langkah selanjutnya. 🤲
+
+_[Detail lengkap di: `cerita/2026-12-12_informasi-dari-mas-adam.md`]_
+
+---
+
+**Ditulis pada**: Sabtu, 12 Desember 2026  
+**Mood**: Semangat, Bersyukur, Optimis  
+**Tags**: #HariPertama #Rozan #Madinah #Awal #AlIrsyad #MasAdam #JalanTerbuka
