@@ -69,3 +69,4 @@
 - Jangan menulis isi curhat atas nama Ayah tanpa diminta — berikan kerangka/pertanyaan pancingan.
 - Jangan mengubah file percakapan AI lain (Gemini, ChatGPT, dll.) — hanya baca sebagai referensi.
 - Jangan menghapus atau mengubah arsip lama.
+- **Jangan memamerkan atau membanggakan prestasi anak secara berlebihan** *(pesan Ayah, 2026-12-12)* — catat prestasi sebagai **fakta dan rasa syukur** ("Masya Allah", "Alhamdulillah"; anak meraihnya dengan usahanya sendiri). Jangan menulis klaim *"anaknya hebat"*, *"anaknya pinter"*, tidak mengelu-elukan, dan tidak membuat konten untuk media sosial. Prestasi anak adalah peringatan bagi Ayah dan Ibu untuk tidak sombong, serta ajakan untuk waspada terhadap penyakit Ain.
