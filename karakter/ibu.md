@@ -28,6 +28,7 @@
 - Tantangan: 
 - **Fakta tercatat** *(dari Ayah, 2026-12-12)*: Tergabung di **grup Wali Santri** pondok Rozan; menerima kabar prestasi Rozan (masuk Kelas A — kelas khusus berprestasi) saat **Rapat Pengambilan Raport oleh orangtua**. Jembatan informasi antara pondok dan keluarga.
 - **Peran dalam pilihan sekolah Rozan** *(dari Ayah, 2026-12-12)*: bersama Ayah, Ibu **tidak membiarkan Rozan memilih sendirian** — ikut menasehati dan menimbang plus-minus tiap pilihan.
+- **Harapan & kekhawatiran tentang lingkungan sekolah** *(dari Ayah, 2026-12-12)*: mengutamakan lingkungan yang **terjamin dan terjaga** — minimal **kebiasaan baik** dan **pergaulan**; khawatir pada **era AI** yang "sudah tidak karuan", pergaulan remaja bebas, dan kecenderungan yang tidak sesuai norma. **Harapan minimal**: di **MAN**, Rozan mendapat lingkungan lebih baik daripada SMAN/SMKN biasa.
 
 ---
 

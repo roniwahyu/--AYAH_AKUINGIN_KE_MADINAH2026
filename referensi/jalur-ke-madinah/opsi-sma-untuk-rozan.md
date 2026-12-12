@@ -14,6 +14,12 @@
 - **MAN 1 / MAN 2** — _(lokasi, jalur, kurikulum, biaya, track record: menunggu Ayah)_
 - **SMA di pondok Rozan sendiri** — tetap di atas meja, meski ada kekhawatiran "kelinci percobaan"
 
+**Pertimbangan Ibu** *(dari Ayah, 12 Desember 2026)* — kutipan utuh:
+
+> "disatu sisi Ibu menginginkan lingkungan yang terjamin dan terjaga, minimal kebiasaan baik, dan pergaulan, di era AI ini tentunya sudah tidak karuan, banyak kekhawatiran karena pergaulan remaja bebas, dan cenderung tidak sesuai dengan norma. minimal di MAN harapan Ibu, Rozan mendapatkan lingkungan lebih baik daripada SMAN/SMKN biasa"
+
+**Kriteria Ibu**: lingkungan terjamin & terjaga — minimal **kebiasaan baik** dan **pergaulan**; kekhawatiran pada **era AI** yang "sudah tidak karuan", pergaulan remaja bebas, dan norma. **Harapan minimal**: di **MAN**, Rozan mendapat lingkungan lebih baik daripada SMAN/SMKN biasa.
+
 ---
 
 ## Konteks Keputusan

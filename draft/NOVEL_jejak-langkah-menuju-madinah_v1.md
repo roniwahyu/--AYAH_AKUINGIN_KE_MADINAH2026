@@ -6,6 +6,16 @@ Kerangka novel *hidup*: disusun dari ground truth yang sudah ada, dan sengaja di
 
 > **Hubungan dengan rencana trilogi** *(dari Ayah, 12 Des 2026)*: repo ini akan menjadi **Trilogi Buku** — Buku 1 **"Terpuji, Mulia dan Bijaksana"** (Rozan), Buku 2 (Haisyam), Buku 3 (Hilya). **[TERBUKA]**: apakah novel ini adalah Buku 1 itu sendiri, atau karya terpisah yang menjadi bahan Buku 1.
 
+> **Catatan keputusan (12 Des 2026)**: novel ini **tetap non-sci-fi**. Tiga opsi lapisan sci-fi sudah dipertimbangkan — kerangka AI/kapsul waktu, near-future ringan, realisme magis tipis — dan **ditunda** sampai bahan Babak II lebih lengkap. Tokoh tetap orang nyata; fiksi hanya pada adegan dan twist, bukan pada dunia.
+
+> **Genre & jiwa novel** *(dari Ayah, 12 Des 2026)*: **novel religi** — menyentuh hati, penyemangat jiwa, dan **sekaligus doa**.
+>
+> Penjaga penulisan:
+> - Doa yang sudah ada di repo (`MIMPI_ROZAN.md`, `referensi/jalur-ke-madinah/al-irsyad-uim.md`, `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md`, `referensi/madinah-untuk-anak.md`) menjadi bagian naskah, bukan lampiran.
+> - Hangat, jujur, **tidak menggurui** (AGENTS.md §5); kesederhanaan adalah kekuatan, bukan kelemahan.
+> - **Kutipan ayat Al-Quran & hadits hanya dari sumber sahih** — tidak boleh dikarang, dipotong sembarangan, atau dilebih-lebihkan.
+> - Novel ini tidak menggantikan ikhtiar nyata (prinsip 1 `MIMPI_ROZAN.md`). **Babak III yang sengaja terbuka itu sendiri adalah doa yang belum dijawab.**
+
 ## Aturan Baca Label
 
 | Label | Arti |
@@ -90,7 +100,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 
 ### BAB 5 — Dua Mimpi **[GT]**
 - **Sumber**: `cerita/2026-12-12_rozan-ingin-jadi-entrepreneur.md`; `referensi/role-models/amran-sulaiman.md`
-- **Isi**: Rozan menyampaikan *"Aku ingin jadi Entrepreneur"*; sinergi cita-cita spiritual (Madinah) + cita-cita duniawi.
+- **Isi**: Rozan menyampaikan *"Aku ingin jadi Entrepreneur"*; sinergi cita-cita spiritual (Madinah) + cita-cita duniawi. Rozan menabung uang sakunya untuk membeli buku (±"250an") dan selalu membacanya sampai selesai — salah satunya **"Atomic Habit"**.
 - **Fungsi plot**: memperluas cakrawala — Madinah bukan pelarian dari dunia, tapi bekal untuk dunia.
 
 ### BAB 6 — Cita-Cita Ayah & Bayang-Bayang Masa SMK **[GT]**
@@ -107,7 +117,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 
 ### BAB 8 — Empat Pintu SMA **[GT + TERBUKA]**
 - **Sumber**: `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md`
-- **Isi**: empat opsi (pondok sekarang angkatan 1, SMA umum, pondok established, Al Irsyad) + **MAN 1 / MAN 2** yang disebut Ayah; proses 8 tahap termasuk doa istikharah; Ayah & Ibu aktif menasehati plus-minus dan potensi Rozan — Rozan tidak memilih sendirian, tetapi keputusan akhir di tangannya.
+- **Isi**: empat opsi (pondok sekarang angkatan 1, SMA umum, pondok established, Al Irsyad) + **MAN 1 / MAN 2** yang disebut Ayah; proses 8 tahap termasuk doa istikharah; Ayah & Ibu aktif menasehati plus-minus dan potensi Rozan — Rozan tidak memilih sendirian, tetapi keputusan akhir di tangannya. **Pertimbangan Ibu**: lingkungan yang terjamin dan terjaga (kebiasaan baik, pergaulan), kekhawatiran pada era AI dan pergaulan remaja bebas, harapan minimal di MAN.
 - **Fungsi plot**: klimaks Babak II — keputusan yang menentukan arah.
 - **[TERBUKA]**: pilihan Rozan; hasil riset; tenggat pendaftaran.
 
@@ -127,10 +137,11 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 2. **Ayah ↔ waktu** — anak tumbuh lebih cepat dari tabungan. *[GT — cetak biru Gemini]*
 3. **Ayah ↔ Rozan** — menasehati vs membiarkan; Rozan tidak memilih sendirian, tetapi keputusan akhir di tangannya. *[GT]*
 4. **Rozan ↔ sistem pendidikan** — "kelinci percobaan", stabilitas vs cita-cita. *[GT]*
-5. **Mimpi langit ↔ pijakan bumi** — Madinah vs SMA mana. *[GT]*
-6. **Ayah ↔ masa lalunya** — SMK, lingkungan, nilai jeblok. *[GT]*
-7. **Ayah ↔ Ibu** — dinamika pasangan dalam mengambil keputusan besar. **[TERBUKA]**
-8. **Haisyam & Hilya** — posisi mereka dalam cita-cita kakaknya. **[TERBUKA]**
+5. **Ibu ↔ Rozan** — Ibu mengutamakan lingkungan terjamin (kebiasaan baik, pergaulan) & berharap pada MAN; Rozan mengkhawatirkan sistem yang belum teruji. *[GT]*
+6. **Mimpi langit ↔ pijakan bumi** — Madinah vs SMA mana. *[GT]*
+7. **Ayah ↔ masa lalunya** — SMK, lingkungan, nilai jeblok. *[GT]*
+8. **Ayah ↔ Ibu** — dinamika pasangan dalam mengambil keputusan besar. **[TERBUKA]**
+9. **Haisyam & Hilya** — posisi mereka dalam cita-cita kakaknya. **[TERBUKA]**
 
 ---
 

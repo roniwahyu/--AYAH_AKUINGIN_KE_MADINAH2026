@@ -24,6 +24,18 @@ Rozan tidak takut untuk jujur kepada orang tua tentang kekhawatiran dan preferen
 
 ---
 
+### 2. Suka Membaca Buku & Menabung untuk Buku ⭐
+📝 **Detail**: [kebiasaan-baik/rozan-suka-membaca-buku.md](../kebiasaan-baik/rozan-suka-membaca-buku.md)
+
+**Quote Ayah** *(12 Desember 2026)*:
+> "Rozan suka membaca buku, menabung uang sakunya untuk membeli buku meski harganya mahal 250an, atau meminta ayah untuk membeli buku. dan Rozan selalu membacanya sampai selesai."
+
+Rozan menabung uang sakunya untuk membeli buku — meski harganya mahal — atau meminta Ayah membelikannya, lalu **selalu membacanya sampai selesai**. Salah satu buku yang ia beli: **"Atomic Habit"** *(judul sesuai tutur Ayah)*.
+
+**Sumber**: tutur langsung Ayah. Refleksi Ayah: menunggu.
+
+---
+
 ### Kebiasaan Spiritual
 _[Tuliskan kebiasaan ibadah, doa, mengaji...]_
 
@@ -35,6 +47,7 @@ _[Tuliskan kebiasaan baik sehari-hari...]_
 - **Komunikatif** - Berani menyuarakan pendapat dengan sopan
 - **Bertanggung jawab** - Memikirkan masa depannya sendiri
 - **Realistis** - Memahami bahwa keputusan punya konsekuensi
+- **Rajin membaca** - Menabung uang saku demi buku, dan selalu membaca sampai selesai *(dari Ayah, 2026-12-12)*
 _[Tuliskan sifat-sifat mulia lainnya...]_
 
 ---
