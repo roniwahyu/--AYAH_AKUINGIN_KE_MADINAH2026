@@ -15,6 +15,7 @@ Kerangka novel *hidup*: disusun dari ground truth yang sudah ada, dan sengaja di
 > - Hangat, jujur, **tidak menggurui** (AGENTS.md §5); kesederhanaan adalah kekuatan, bukan kelemahan.
 > - **Kutipan ayat Al-Quran & hadits hanya dari sumber sahih** — tidak boleh dikarang, dipotong sembarangan, atau dilebih-lebihkan.
 > - Novel ini tidak menggantikan ikhtiar nyata (prinsip 1 `MIMPI_ROZAN.md`). **Babak III yang sengaja terbuka itu sendiri adalah doa yang belum dijawab.**
+> - **Prestasi anak diceritakan sebagai fakta dan rasa syukur, bukan bahan pujian atau pamer** *(dari Ayah, 12 Des 2026)*: tidak dibanggakan berlebihan, tidak dielu-elukan, tidak untuk media sosial. Yang diucapkan: **"Masya Allah"**, **"Alhamdulillah"** — anak meraihnya dengan usahanya sendiri. Prestasi anak adalah peringatan bagi Ayah dan Ibu untuk tidak sombong, dan harus waspada terhadap penyakit Ain.
 
 ## Aturan Baca Label
 
@@ -89,7 +90,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 
 ### BAB 3 — Kabar dari Grup Wali Santri **[GT]**
 - **Sumber**: `cerita/2026-12-12_hari-pertama-liburan-kelas-a-pondok.md`; `karakter/ibu.md`
-- **Isi**: hari pertama liburan; rapat pengambilan raport; Ibu menerima kabar Rozan masuk **Kelas A** (kelas berprestasi: ngaji, hafalan, olahraga, akademik) dari grup Wali Santri.
+- **Isi**: hari pertama liburan; rapat pengambilan raport; Ibu menerima kabar Rozan masuk **Kelas A** (kelas berprestasi: ngaji, hafalan, olahraga, akademik) dari grup Wali Santri. **Kelas 9A ternyata kelas hasil seleksi**: 10 besar dari kelas A, B, dan C di kelas 8 digabungkan ke kelas A pada kelas 9 — dan Rozan **peringkat 3** di kelas itu pada semester ini. Ia juga memiliki **hafalan tasmi' 8 Juzz**.
 - **Fungsi plot**: pembuka harapan — anak yang bercita-cita besar ternyata juga berprestasi.
 - **[TERBUKA]**: reaksi Rozan saat kabar tiba; perasaan Ayah.
 
@@ -103,6 +104,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 - **Isi**: Rozan menyampaikan *"Aku ingin jadi Entrepreneur"*; sinergi cita-cita spiritual (Madinah) + cita-cita duniawi. Rozan menabung uang sakunya untuk membeli buku (±"250an") dan selalu membacanya sampai selesai — salah satunya **"Atomic Habit"**. Dua rak buku Rozan: komik sains & ensiklopedia, dan **komik sejarah Islam** (Hijrah, Isra Miraj, Pembebasan Makkah, Haji Perpisahan, Shalahuddin, Al-Fatih).
 - **Akar cinta Madinah** *(observasi AI, mohon dikoreksi Ayah)*: Rozan membaca tentang hijrah dan kota Makkah — minat ke Madinah tidak muncul dari ruang kosong, ia tumbuh dari bacaan.
 - **Buku sumbangan** *(dari Ayah)*: Budhe Vivin, Mas Alip, dan Mbak Cacha menyumbangkan banyak buku bacaan berkualitas — termasuk komik Smurf dan Lucky Luke "asli". **[TERBUKA]**: siapa mereka dalam keluarga; jumlah & judul buku.
+- **Minat & prestasi** *(dari Ayah)*: Rozan **sangat suka science**; beberapa kali mengikuti **Lomba OSN** (daerah sampai nasional) namun **belum pernah juara**; **lemah Matematika**; **mulai suka koding** karena ada pelajaran di sekolah SMP-nya. **[TERBUKA]**: bidang OSN, kapan, dan apa yang ia ceritakan setelah berlomba.
 - **Fungsi plot**: memperluas cakrawala — Madinah bukan pelarian dari dunia, tapi bekal untuk dunia.
 
 ### BAB 6 — Cita-Cita Ayah & Bayang-Bayang Masa SMK **[GT]**
@@ -111,6 +113,8 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 - **Fungsi plot**: **twist kedua** ditanam di sini — anak yang merasa "tidak punya kebiasaan" kini dosen & developer.
 - **Cermin yang tak terduga** *(observasi AI, mohon dikoreksi Ayah)*: Rozan membaca buku fisika karena suka — seri *Jago Fisika*, *Kartun Fisika* — sementara Ayah di masa SMK merasa "tidak mampu mengikuti Fisika & Matematika". Dua generasi, dua hubungan berbeda dengan ilmu yang sama.
 - **Cermin kedua** *(observasi AI)*: di antara buku-buku Rozan ada **dua buku tentang kebiasaan** — *"Atomic Habit"* dan *"Habit is Power"*. Anak ini membeli buku tentang cara membangun kebiasaan, sementara Ayah merasa "tidak punya kebiasaan luar biasa". Tema inti universe ("mimpi berdiri di atas kebiasaan") ternyata sedang dipelajari Rozan sendiri.
+- **Cermin ketiga — koding** *(observasi AI, mohon dikoreksi Ayah)*: Rozan **mulai suka koding karena ada pelajaran di sekolah SMP-nya** — sedangkan Ayah adalah **dosen Teknik Informatika dan full-stack developer**. Anak sulung mulai melangkah ke dunia yang justru menjadi pekerjaan ayahnya. Ini bahan twist yang kuat: apakah Rozan akan mengikuti jejak Ayah, atau justru menemukan jalannya sendiri?
+- **Cermin keempat — Matematika & OSN** *(observasi AI)*: Rozan **sangat suka science** dan beberapa kali mengikuti **OSN** (daerah sampai nasional) meski **belum pernah juara**, dan ia **lemah Matematika** — sama seperti Ayah di masa SMK yang merasa "tidak mampu mengikuti Fisika & Matematika". Bedanya: Rozan tetap ikut berlomba. Ini potret **ketekunan tanpa kemenangan**, yang justru bisa menjadi kebalikan dari masa SMK Ayah (menyerah sebelum bertanding).
 - **[TERBUKA]**: perjalanan SMK → dosen ("cahaya di depan"); kebiasaan Habibie yang paling membekas; kapan dialog terjadi.
 
 ### BAB 7 — Jalan yang Terbuka: Al Irsyad → UIM **[GT]**
@@ -146,6 +150,7 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 7. **Ayah ↔ masa lalunya** — SMK, lingkungan, nilai jeblok. *[GT]*
 8. **Ayah ↔ Ibu** — dinamika pasangan dalam mengambil keputusan besar. **[TERBUKA]**
 9. **Haisyam & Hilya** — posisi mereka dalam cita-cita kakaknya. **[TERBUKA]**
+10. **Rozan ↔ dirinya sendiri** — sangat suka science dan terus ikut OSN, tetapi lemah Matematika dan belum pernah juara. *[GT]*
 
 ---
 
@@ -158,6 +163,8 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 | 3 | **Dua ucapan, dua makna**: ucapan ke-1 dan ke-2 *"Ayah, aku ingin ke Madinah"* berbeda konteks | Prolog | Babak III | **[TERBUKA]** — jangan dikarang |
 | 4 | **Arah tak terduga / cita-cita berubah**: Rozan berubah pikiran, atau jalan ke Madinah datang dari arah yang tidak diperkirakan | Bab 7–8 | Babak III | [GT] sebagai risiko (`al-irsyad-uim.md`); **[TERBUKA]** hasilnya |
 | 5 | **Suara adik-adik**: Haisyam & Hilya yang justru menyuarakan hal serupa lebih dulu | Bab 3–5 | Babak III | **[TERBUKA]** |
+| 6 | **Jejak ayah**: Rozan mulai suka koding — dunia yang justru menjadi pekerjaan Ayah (dosen TI & full-stack developer) | Bab 5–6 | Babak III | [GT] bahan ada; **[TERBUKA]** arahnya |
+| 7 | **Belum pernah juara**: Rozan ikut OSN berkali-kali tanpa menang — apakah ketekunan itu akhirnya berbuah, atau ia berganti arah? | Bab 5 | Babak III | [GT] bahan ada; **[TERBUKA]** hasilnya |
 
 ---
 
@@ -172,6 +179,9 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 7. Siapa Mas Adam; detail Al Irsyad; biaya & persyaratan.
 8. Profil & suara Haisyam dan Hilya.
 9. Dinamika Ayah–Ibu dalam mengambil keputusan besar.
+10. Bidang OSN yang Rozan ikuti, kapan, dan apa yang ia ceritakan setelah berlomba; apakah ia kecewa atau tetap semangat.
+11. Siapa yang mengajar koding di SMP Rozan; apakah ia pernah mencoba membuat program sendiri; apakah Ayah pernah ikut mengajarinya.
+12. Sejak kapan hafalan 8 Juzz berjalan, siapa pembimbingnya, dan apa target hafalan pondok.
 
 ---
 
