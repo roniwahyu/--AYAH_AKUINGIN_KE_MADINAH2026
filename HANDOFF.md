@@ -7,8 +7,8 @@
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi ketujuh)
-- **Fokus Proyek Saat Ini**: Refleksi jujur Ayah melengkapi dialog dua mimpi — *"semua mimpi ayah ternyata tidak mudah dicapai hanya dengan mimpi"*; kebiasaan luar biasa Habibie muda baru dipahami Ayah setelah membaca buku biografi & menonton film Habibie & Ainun 1–2. Tema inti universe kian terkunci: **mimpi berdiri di atas kebiasaan**. Menunggu: kebiasaan Habibie yang paling membekas bagi Ayah, konteks dialog, cerita 2 momen Madinah, refleksi lanjutan.
+- **Oleh**: Qoder Desktop (sesi kedelapan)
+- **Fokus Proyek Saat Ini**: Pengakuan jujur Ayah tentang masa **SMK** — jauh dari cita-cita Habibie (terpengaruh lingkungan, kurang niat, Fisika & Matematika "nilai jeblok") — melengkapi busur refleksi: idola puncak (SMP) → drift dari kebiasaan (SMK) → kesadaran via biografi & film → belajar kebiasaan dari anak-anak sendiri. Tema inti terkunci: **mimpi berdiri di atas kebiasaan**. Menunggu: perjalanan "cahaya di depan" (SMK→dosen), kebiasaan Habibie yang paling membekas, konteks dialog, cerita 2 momen Madinah.
 
 ---
 
@@ -17,7 +17,7 @@
 Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 
 - [ ] **Cerita 2 Momen Ucapan Rozan** di [cerita/2026-12-12_hari-pertama.md](cerita/2026-12-12_hari-pertama.md) atau file curhat baru — kapan & di situasi apa Rozan mengucapkan *"Ayah, aku ingin ke Madinah"* yang ke-1 dan ke-2, serta perasaan Ayah/Ibu saat itu.
-- [ ] **Kebiasaan Baik Pertama** di `kebiasaan-baik/` — satu kebiasaan nyata Rozan, Haisyam, atau Hilya yang sulit dicontoh Ayah.
+- [x] **Kebiasaan Baik Pertama** di `kebiasaan-baik/` ✅ — [rozan-berani-menyuarakan-pendapat.md](kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md) ("kelinci percobaan"); kebiasaan lain menyusul dari Ayah/Ibu.
 - [ ] **Profil Nyata Keluarga** di [karakter/](karakter/README.md) — nama panggilan/usia/sifat nyata Ayah, Ibu, Rozan, Haisyam, dan Hilya (sesuai batas privasi yang diinginkan keluarga).
 - [ ] **Target & Ikhtiar Nyata** di [MIMPI_ROZAN.md](MIMPI_ROZAN.md) — rencana tabungan/persiapan keluarga, doa khusus, atau langkah konkret yang ingin dicapai bersama.
 
@@ -33,6 +33,11 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi kedelapan)
+- **Selesai**: Mendokumentasikan pengakuan jujur Ayah masa SMK — merasa jauh dari cita-cita Habibie: terpengaruh lingkungan, kurang niat sekolah, lebih banyak bermain dengan teman sekelas, Fisika & Matematika "nilai jeblok" — plus kesimpulan Ayah: menjadi orang hebat butuh **kebiasaan luar biasa (termasuk kebiasaan spiritual)** yang saat itu "tidak dimiliki ayah". Diperbarui: file cerita `2026-12-12_rozan-tanya-cita-cita-ayah.md` (+bagian "Bayang-Bayang Masa SMK", +fakta jalur SMK, +pertanyaan "cahaya di depan"), `karakter/ayah.md` (+Jejak Pendidikan SMP→SMK→kini), `timeline/README.md` (+1 entri), `kebiasaan-baik/README.md` (akar folder diutip dari pengakuan Ayah). Arsip follow-up di `referensi/percakapan-ai/qoder/QODER_2026-12-12_dialog-cita-cita-ayah.md`.
+- **Catatan tema**: Busur refleksi Ayah kini utuh — idola *puncak* (SMP) → drift dari kebiasaan (SMK) → kesadaran (biografi & film) → belajar kebiasaan dari anak-anak. Bahan langsung Bab 3 "Bayang-Bayang Masa Lalu & Cahaya di Depan".
+- **Menunggu dari Ayah**: perjalanan SMK→dosen (bagian "cahaya di depan"), kebiasaan Habibie yang paling membekas, konteks waktu dialog, cerita 2 momen Madinah.
 
 ### 2026-12-12 — Qoder Desktop (sesi ketujuh)
 - **Selesai**: Menangkap refleksi lanjutan Ayah atas dialog Habibie — *"mimpi ternyata tidak mudah dicapai hanya dengan mimpi"*; sumber kesadarannya: buku biografi & film Habibie & Ainun 1–2. Diperbarui: file cerita `2026-12-12_rozan-tanya-cita-cita-ayah.md` (refleksi utuh + benang "mimpi berdiri di atas kebiasaan" + pertanyaan pancingan baru), `karakter/ayah.md` (+kesadaran, +kutipan kedua), `timeline/README.md` (entri Habibie diperkaya). Arsip follow-up di `referensi/percakapan-ai/qoder/QODER_2026-12-12_dialog-cita-cita-ayah.md`.
