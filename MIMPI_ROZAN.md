@@ -45,6 +45,29 @@ Dokumen ini bukan sekadar rencana menulis cerita, melainkan **peta ikhtiar bersa
 - [ ] Mengumpulkan curhat harian yang jujur dan autentik di `cerita/`
 - [ ] Melengkapi kronologi peristiwa di `timeline/`
 - [ ] Merangkai karya (buku keluarga / novel / komik / catatan bergambar) di `draft/` setelah bahan *ground truth* terkumpul (setiap elemen fiksi wajib ditandai jelas)
+- [ ] Menyusun rencana **Trilogi Buku** (Buku 1 Rozan, Buku 2 Haisyam, Buku 3 Hilya) — lihat bagian **Rencana Karya: Trilogi Buku** di bawah
+
+---
+
+## Rencana Karya: Trilogi Buku *(dari Ayah, 2026-12-12)*
+
+> "Ayah membuat repo ini sebagai usaha ayah untuk bercerita mencurahkan catatannya, untuk melengkapi catatan hidup ayah, dan catatan perjalanan keluarga, juga catatan hidup 3 orang anak, karena ini akan menjadi Buku 1 : Terpuji, Mulia dan Bijaksana (Rozan) dari Trilogi Buku 2: Haisyam. dan Buku 3 : Hilya"
+
+**Tujuan repo menurut Ayah:**
+1. Tempat Ayah bercerita dan mencurahkan catatan
+2. Melengkapi catatan hidup Ayah
+3. Catatan perjalanan keluarga
+4. Catatan hidup ketiga anak
+
+**Rencana trilogi:**
+
+| Buku | Judul | Tokoh | Status bahan |
+|------|-------|-------|--------------|
+| 1 | **Terpuji, Mulia dan Bijaksana** | Rozan | Babak I–II sudah punya bahan — lihat [draft/NOVEL_jejak-langkah-menuju-madinah_v1.md](draft/NOVEL_jejak-langkah-menuju-madinah_v1.md) |
+| 2 | _[judul: menunggu Ayah]_ | Haisyam | Profil masih kosong — [karakter/haisyam.md](karakter/haisyam.md) |
+| 3 | _[judul: menunggu Ayah]_ | Hilya | Profil masih kosong — [karakter/hilya.md](karakter/hilya.md) |
+
+**[TERBUKA]** — belum diputuskan: apakah novel "Jejak Langkah Menuju Madinah" adalah Buku 1 itu sendiri, atau karya terpisah yang menjadi bahan Buku 1.
 
 ---
 

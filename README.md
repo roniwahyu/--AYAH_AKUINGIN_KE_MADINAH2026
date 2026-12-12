@@ -14,6 +14,19 @@ Ini adalah kisah sebuah keluarga, berdasarkan kisah nyata dan inspirasi kisah la
 
 ---
 
+## Tujuan & Rencana Karya
+
+Repo ini adalah usaha Ayah untuk bercerita dan mencurahkan catatan — melengkapi **catatan hidup Ayah**, **catatan perjalanan keluarga**, dan **catatan hidup ketiga anak**.
+
+Rencana karya: **Trilogi Buku**
+1. **Buku 1 — "Terpuji, Mulia dan Bijaksana"** (Rozan)
+2. **Buku 2** — Haisyam *(judul: menunggu Ayah)*
+3. **Buku 3** — Hilya *(judul: menunggu Ayah)*
+
+Detail: [MIMPI_ROZAN.md](MIMPI_ROZAN.md) — bagian *Rencana Karya: Trilogi Buku*
+
+---
+
 ## Struktur Dokumentasi
 
 - `/cerita` - Catatan harian dan curhat

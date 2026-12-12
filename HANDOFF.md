@@ -7,8 +7,8 @@
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi kedelapan)
-- **Fokus Proyek Saat Ini**: Pengakuan jujur Ayah tentang masa **SMK** — jauh dari cita-cita Habibie (terpengaruh lingkungan, kurang niat, Fisika & Matematika "nilai jeblok") — melengkapi busur refleksi: idola puncak (SMP) → drift dari kebiasaan (SMK) → kesadaran via biografi & film → belajar kebiasaan dari anak-anak sendiri. Tema inti terkunci: **mimpi berdiri di atas kebiasaan**. Menunggu: perjalanan "cahaya di depan" (SMK→dosen), kebiasaan Habibie yang paling membekas, konteks dialog, cerita 2 momen Madinah.
+- **Oleh**: Qoder Desktop (sesi kesebelas)
+- **Fokus Proyek Saat Ini**: Koreksi penting dari Ayah — Rozan **tidak dibiarkan memilih sekolah sendirian**: Ibu ikut serta, Ayah selalu menasehati, memberi gambaran plus-minus, dan potensi Rozan di tiap pilihan. **Opsi baru: MAN 1 / MAN 2**; SMA pondok Rozan tetap menjadi opsi. Repo tetap berarah **Trilogi Buku** (Buku 1 "Terpuji, Mulia dan Bijaksana" — Rozan). Menunggu: detail MAN 1/MAN 2, kalimat nasehat Ayah sendiri, judul Buku 2 & 3, profil Haisyam & Hilya.
 
 ---
 
@@ -20,6 +20,7 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 - [x] **Kebiasaan Baik Pertama** di `kebiasaan-baik/` ✅ — [rozan-berani-menyuarakan-pendapat.md](kebiasaan-baik/rozan-berani-menyuarakan-pendapat.md) ("kelinci percobaan"); kebiasaan lain menyusul dari Ayah/Ibu.
 - [ ] **Profil Nyata Keluarga** di [karakter/](karakter/README.md) — nama panggilan/usia/sifat nyata Ayah, Ibu, Rozan, Haisyam, dan Hilya (sesuai batas privasi yang diinginkan keluarga).
 - [ ] **Target & Ikhtiar Nyata** di [MIMPI_ROZAN.md](MIMPI_ROZAN.md) — rencana tabungan/persiapan keluarga, doa khusus, atau langkah konkret yang ingin dicapai bersama.
+- [ ] **Rencana Trilogi Buku** — judul Buku 2 (Haisyam) & Buku 3 (Hilya); keputusan apakah novel "Jejak Langkah Menuju Madinah" adalah Buku 1 atau karya terpisah; profil nyata Haisyam & Hilya (bahan utama Buku 2 & 3).
 
 ---
 
@@ -28,11 +29,26 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 - [ ] **Isi refleksi / curhat singkat** (Manusia — bisa dibantu AI lewat tanya-jawab santai tanpa mengarang fakta).
 - [x] **Riset ringan tentang Madinah untuk anak** di `referensi/` ✅ **Selesai (Qoder)** — lihat [referensi/madinah-untuk-anak.md](referensi/madinah-untuk-anak.md): 7 fakta Masjid Nabawi, Raudhah, adab ziarah versi anak, kisah hijrah, 5 pertanyaan pancingan obrolan keluarga, dan doa.
 - [ ] **Sinkronisasi Git** untuk perubahan lokal (`referensi/percakapan-ai/gemini/` dan file kolaborasi baru) agar tersimpan rapi di GitHub & Google Drive (Manusia / AI atas persetujuan manusia).
-- [ ] **Eksplorasi draf awal cerita** di `draft/wip/` setelah *ground truth* hari pertama terisi (AI apa saja + review Manusia, wajib diberi label `[STATUS: DRAF FIKSI / INSPIRASI]`).
+- [ ] **Eksplorasi draf awal cerita** — kerangka novel hidup sudah ada di [draft/NOVEL_jejak-langkah-menuju-madinah_v1.md](draft/NOVEL_jejak-langkah-menuju-madinah_v1.md) (Qoder, sesi kesembilan). Langkah lanjut: migrasi prolog + Bab 1 dari arsip Gemini **setelah persetujuan Ayah**, lalu penulisan bab berbasis ground truth (wajib label `[STATUS: DRAF FIKSI / INSPIRASI]`).
 
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi kesebelas)
+- **Selesai**: Mencatat koreksi Ayah atas framing "keputusan Rozan sendiri": Rozan **tidak dibiarkan memilih sendirian** — Ibu ikut serta, Ayah selalu menasehati, memberi gambaran plus-minus, dan potensi Rozan di tiap pilihan. **Opsi baru: MAN 1 / MAN 2**; SMA pondok Rozan tetap menjadi opsi. Diperbarui: `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md` (+blok koreksi & opsi baru), `karakter/ayah.md` (+Cara Mendidik Anak), `karakter/ibu.md` (+peran dalam pilihan sekolah), `karakter/rozan.md` (+opsi 5, +Penjelasan Ayah), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 8 + konflik 3). Arsip baru: `referensi/percakapan-ai/qoder/QODER_2026-12-12_peran-ayah-ibu-pilihan-sekolah.md`.
+- **Catatan penting**: kata Ibu tentang otonomi Rozan tetap dicatat apa adanya — koreksi ini **melengkapi**, bukan menggantikan.
+- **Menunggu dari Ayah**: detail MAN 1/MAN 2 (lokasi, jalur, biaya, track record); kalimat nasehat Ayah sendiri kepada Rozan (bahan emas untuk Buku 1); kriteria yang tidak bisa ditawar.
+
+### 2026-12-12 — Qoder Desktop (sesi kesepuluh)
+- **Selesai**: Mencatat keputusan besar Ayah — repo ini bukan sekadar novel, melainkan **catatan hidup** (catatan hidup Ayah + perjalanan keluarga + catatan hidup ketiga anak) yang akan menjadi **Trilogi Buku**: Buku 1 **"Terpuji, Mulia dan Bijaksana"** (Rozan), Buku 2 (Haisyam), Buku 3 (Hilya). Diperbarui: `MIMPI_ROZAN.md` (+bagian *Rencana Karya: Trilogi Buku* + item pilar 4), `README.md` (+Tujuan & Rencana Karya), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+catatan hubungan dengan trilogi), `.qoder/rules/madina-universe.md` (+Rencana karya), `HANDOFF.md` (+item Menunggu Input Manusia). Arsip follow-up di `referensi/percakapan-ai/qoder/QODER_2026-12-12_kerangka-novel-hidup.md`.
+- **Catatan penting**: judul Buku 2 & 3 belum ada; belum diputuskan apakah novel "Jejak Langkah Menuju Madinah" = Buku 1 atau karya terpisah. Profil Haisyam & Hilya kini menjadi prioritas karena mereka bahan utama Buku 2 & 3.
+- **Menunggu dari Ayah**: judul Buku 2 & 3, keputusan posisi novel, persetujuan migrasi prolog + Bab 1 Gemini, profil/suara Haisyam & Hilya.
+
+### 2026-12-12 — Qoder Desktop (sesi kesembilan)
+- **Selesai**: Menjawab permintaan Ayah tentang kelayakan struktur novel dari awal sampai akhir. Audit bahan: Babak I–II cukup, Babak III belum terjadi di dunia nyata → disepakati format **novel hidup** (kerangka sekarang, bab menyusul mengikuti kenyataan). Dibuat `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md`: 3 babak, Prolog + Bab 1–8 (selaras cetak biru Gemini), peta 8 konflik, 5 kandidat twist, 9 "lubang" menunggu Ayah, rencana penulisan. Arsip: `referensi/percakapan-ai/qoder/QODER_2026-12-12_kerangka-novel-hidup.md`.
+- **Catatan penting**: Naskah prolog + Bab 1 Gemini **belum** dimigrasi — menunggu persetujuan Ayah. Penamaan tokoh perlu diputuskan ("Ananda" di draf Gemini vs Rozan/Haisyam/Hilya di repo).
+- **Menunggu dari Ayah**: persetujuan migrasi, keputusan penamaan, perjalanan SMK→dosen, detail 2 momen ucapan Madinah, profil/suara Haisyam & Hilya.
 
 ### 2026-12-12 — Qoder Desktop (sesi kedelapan)
 - **Selesai**: Mendokumentasikan pengakuan jujur Ayah masa SMK — merasa jauh dari cita-cita Habibie: terpengaruh lingkungan, kurang niat sekolah, lebih banyak bermain dengan teman sekelas, Fisika & Matematika "nilai jeblok" — plus kesimpulan Ayah: menjadi orang hebat butuh **kebiasaan luar biasa (termasuk kebiasaan spiritual)** yang saat itu "tidak dimiliki ayah". Diperbarui: file cerita `2026-12-12_rozan-tanya-cita-cita-ayah.md` (+bagian "Bayang-Bayang Masa SMK", +fakta jalur SMK, +pertanyaan "cahaya di depan"), `karakter/ayah.md` (+Jejak Pendidikan SMP→SMK→kini), `timeline/README.md` (+1 entri), `kebiasaan-baik/README.md` (akar folder diutip dari pengakuan Ayah). Arsip follow-up di `referensi/percakapan-ai/qoder/QODER_2026-12-12_dialog-cita-cita-ayah.md`.
