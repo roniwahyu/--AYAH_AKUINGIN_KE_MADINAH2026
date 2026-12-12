@@ -10,11 +10,13 @@ Setiap percakapan dengan AI harus didokumentasikan karena di situlah letak keasl
 
 ## AI Agentic yang Digunakan
 
-### 1. 🌐 **Antigravity**
-- **Platform**: Antigravity AI
+### 1. 🌐 **Antigravity (Gemini 4 Hydrogen)**
+- **Platform**: Antigravity IDE / Agentic Workspace
 - **Folder**: `antigravity/`
 - **Format File**: `ANTIGRAVITY_YYYY-MM-DD_topik.pdf` atau `.md`
-- **Peran**: _[Tuliskan kontribusi Antigravity]_
+- **Peran**: Orkestrasi kolaborasi lintas-AI & manusia (`AGENTS.md`, `HANDOFF.md`, `MIMPI_ROZAN.md`, `CONTRIBUTING.md`), workspace skills (`.agents/skills/`), pendampingan dokumentasi & riset
+- **Konfigurasi**: `AGENTS.md`, `.agents/skills/`
+- **Status**: ✅ Aktif (sejak 2026-12-12)
 
 ### 2. 🏛️ **Kiro.dev**
 - **Platform**: https://kiro.dev
@@ -175,7 +177,8 @@ Setiap kali selesai percakapan dengan AI:
 - [ ] Export percakapan (PDF atau Markdown)
 - [ ] Rename dengan format yang benar
 - [ ] Simpan di folder yang sesuai
-- [ ] Tambahkan entry di index (opsional)
+- [ ] Tambahkan entry di `INDEX.md` folder platform terkait
+- [ ] Perbarui status & estafet di `HANDOFF.md`
 - [ ] Commit ke Git (jika sudah setup)
 - [ ] Backup ke Google Drive
 
