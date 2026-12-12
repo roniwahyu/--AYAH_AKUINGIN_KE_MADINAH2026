@@ -85,6 +85,21 @@ Sumber: daftar yang Ayah tulis dari **Foto 1 & 2 (rak komik sains & ensiklopedia
 
 **Catatan penting**: total tercatat **28 judul** — 27 dari dua rak (Foto 1 & 2: komik sains & ensiklopedia; Foto 3: komik sejarah Islam & islami) ditambah "Habit is Power" yang disebut Ayah terpisah dari foto. Ayah menyebut *"dan lebih banyak lagi"* — daftar ini **belum lengkap**; masih ada buku lain yang belum tercatat. Penulis/penerbit tidak dicatat kecuali yang disebut Ayah.
 
+---
+
+## Buku Sumbangan
+
+Kutipan utuh Ayah *(12 Desember 2026)*:
+
+> "masih banyak Komik sumbangan Budhe Vivin, Mas Alip dan Mbak Cacha menyumbangkan banyak buku bacaan berkualitas, dan komik serti Smurf asli dan LuckyLuke asli"
+
+**Fakta yang tercatat:**
+- **Budhe Vivin**, **Mas Alip**, dan **Mbak Cacha** menyumbangkan **banyak buku bacaan yang berkualitas** kepada Rozan.
+- Di antaranya komik **Smurf** dan **Lucky Luke** — disebut Ayah **"asli"**.
+- Jumlah buku sumbangan **belum didata**, sehingga total 28 judul di atas hanya menghitung buku yang dibeli/tercatat dari foto — bukan seluruh bacaan Rozan.
+
+**[TERBUKA]**: siapa Budhe Vivin, Mas Alip, dan Mbak Cacha dalam keluarga (hubungan & latar); berapa banyak buku yang disumbangkan; judul-judulnya; apa arti "asli" (edisi asli, bahasa asli, atau bukan bajakan); kapan sumbangan diberikan; apakah Rozan sudah membaca semuanya.
+
 **[TERBUKA]**: buku mana yang paling Rozan sukai; apakah ada buku yang dibaca berulang; siapa yang memilih judulnya (Rozan sendiri, atau Ayah/Ibu); foto rak buku.
 
 **Pengamatan AI** *(bukan suara Ayah — mohon dikoreksi)*: dari dua rak itu, minat Rozan terlihat pada **dua kutub yang sama-sama kuat** — (1) **sains & fisika** (seri *Jago Fisika*, *Kartun Fisika*, komik sains, ensiklopedia) dan (2) **sejarah Islam** (Hijrah, Isra Miraj, Pembebasan Makkah, Haji Perpisahan, Shalahuddin, Al-Fatih).
@@ -117,6 +132,7 @@ Pertanyaan pancingan:
 1. Apa yang Ayah rasakan saat melihat Rozan menabung demi sebuah buku?
 2. Apakah Ayah sendiri punya kebiasaan membaca buku sampai selesai? *(mohon dijawab jujur — ini bahan refleksi, bukan untuk menghakimi)*
 3. Buku apa yang paling berkesan bagi Rozan, dan apa yang ia ceritakan setelah membacanya?
+4. Apakah buku-buku sumbangan dari Budhe Vivin, Mas Alip, dan Mbak Cacha ikut menyalakan kebiasaan membaca Rozan sejak kelas 4 SD? *(pertanyaan — belum ada jawabannya)*
 
 ---
 

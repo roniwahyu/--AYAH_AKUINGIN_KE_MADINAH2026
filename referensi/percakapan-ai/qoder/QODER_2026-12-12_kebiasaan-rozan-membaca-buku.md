@@ -100,6 +100,23 @@ Fakta: buku lain yang pernah Rozan beli/baca — **"Habit is Power"** (judul ses
 
 Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md` (+judul 28, +temuan ketiga), `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md`.
 
+## Follow-up — Buku sumbangan: Budhe Vivin, Mas Alip, Mbak Cacha (sesi keduapuluh)
+
+Kutipan utuh Ayah:
+
+> "masih banyak Komik sumbangan Budhe Vivin, Mas Alip dan Mbak Cacha menyumbangkan banyak buku bacaan berkualitas, dan komik serti Smurf asli dan LuckyLuke asli"
+
+Fakta:
+1. Masih **banyak komik/buku sumbangan** di luar 28 judul yang tercatat dari foto.
+2. Penyumbang: **Budhe Vivin**, **Mas Alip**, dan **Mbak Cacha** — disebut Ayah menyumbangkan *banyak buku bacaan berkualitas*.
+3. Di antaranya komik **Smurf** dan **Lucky Luke** yang disebut Ayah **"asli"**.
+
+Catatan penting: ini mengubah gambaran koleksi Rozan — tidak semua bukunya ia beli dengan tabungan sendiri; ada peran orang-orang di sekitar keluarga. Jumlah, judul, waktu, dan hubungan ketiga penyumbang dengan keluarga **tidak dikarang** dan ditandai [TERBUKA].
+
+Ketiga nama ini adalah **tokoh pendukung baru** dalam universe — profilnya menunggu Ayah, dan potensinya sebagai bahan Buku 1 cukup besar (membaca Rozan ternyata ditopang oleh orang lain, bukan hanya oleh dirinya sendiri).
+
+Diperbarui: `kebiasaan-baik/rozan-suka-membaca-buku.md` (+bagian *Buku Sumbangan*, +1 pertanyaan pancingan), `karakter/rozan.md`, `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (Bab 5), `INDEX.md`.
+
 ---
 
 **Dicatat oleh**: Qoder Desktop — skill `catat-curhat-dan-kebiasaan` + `arsip-dan-estafet-ai`
