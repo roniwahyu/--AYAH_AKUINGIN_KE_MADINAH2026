@@ -24,17 +24,27 @@ _(Catatan Qoder — bukan fakta baru, hanya benang yang terlihat:)_
 
 Ini adalah **dialog dua mimpi**: anak yang bertanya tentang mimpi ayahnya, dan ayah yang menjawab dengan cerita tentang orang hebat yang membentuk cita-citanya. Rozan punya mimpi Madinah; Ayah pernah punya mimpi Habibie — Professor, Teknokrat, pembuat pesawat. Di titik ini, mimpi anak dan mimpi ayah sedang saling menyapa.
 
+Dan dengan refleksi Ayah berikutnya (di bawah), dialog ini mendapat kedalaman baru: **mimpi tidak berdiri sendiri — ia berdiri di atas kebiasaan**. Habibie muda tidak hanya bermimpi; ia berjuang dengan kebiasaan luar biasa. Inilah benang inti universe ini: *kebiasaan baik anak-anak yang jujur sulit dicontoh oleh Ayah sendiri.*
+
 ---
 
-## Perasaan & Refleksi Ayah
+## Refleksi Ayah (kutipan utuh)
 
-_(Bagian ini milik Ayah — ditulis sendiri atau ditala bersama.)_
+> "tapi semua mimpi ayah ternyata tidak mudah dicapai hanya dengan mimpi, ayah pada saat itu tidak tahu bagaimana perjuangan dan kebiasaan luar biasa BJ Habibie saat masih muda. ayah baru tahu, setelah terbit buku biografi beliau, dan ayah menonton film-film Ainun dan Habibie 1 dan 2"
+
+**Sumber kesadaran Ayah** *(dari tutur Ayah)*: buku biografi Habibie *(judul persisnya: menunggu Ayah)* dan film **Habibie & Ainun** (bagian 1 dan 2).
+
+---
+
+## Perasaan & Refleksi Lanjutan Ayah
+
+_(Bagian ini tetap terbuka untuk Ayah.)_
 
 Pertanyaan pancingan, kalau berkenan:
 
 1. Kira-kira **kapan dan di mana** percakapan itu terjadi — di perjalanan, malam hari, atau saat lainnya?
-2. Bagaimana **reaksi Rozan** setelah mendengar cerita Habibie — ada pertanyaan lanjutan, atau diam mengernyit berpikir?
-3. Saat menceritakan Habibie kepada Rozan, apa yang Ayah **rasakan** — bangga mengenang, kangen masa sekolah, atau merasa cita-cita itu sedang berjalan dengan caranya sendiri?
+2. Dari buku biografi & film itu, **kebiasaan muda Habibie yang mana yang paling membekas** di hati Ayah?
+3. Apakah cerita "mimpi butuh kebiasaan" ini ingin menjadi **materi obrolan keluarga** bersama Rozan, Haisyam, dan Hilya?
 
 ---
 
