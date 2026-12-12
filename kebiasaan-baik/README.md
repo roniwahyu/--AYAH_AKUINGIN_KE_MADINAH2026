@@ -18,6 +18,7 @@ Dan inilah akarnya, dalam pengakuan jujur Ayah *(12 Desember 2026, mengenang ido
 |------|-----------|------|
 | Rozan | Berani menyuarakan pendapat | [rozan-berani-menyuarakan-pendapat.md](rozan-berani-menyuarakan-pendapat.md) |
 | Rozan | Suka membaca buku & menabung untuk buku | [rozan-suka-membaca-buku.md](rozan-suka-membaca-buku.md) |
+| Rozan | Hafalan Al-Quran — tasmi' 8 Juzz | [rozan-hafalan-alquran-8-juzz.md](rozan-hafalan-alquran-8-juzz.md) |
 
 ---
 
