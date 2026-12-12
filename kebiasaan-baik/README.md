@@ -8,6 +8,8 @@
 
 Folder ini didedikasikan untuk mendokumentasikan kebiasaan-kebiasaan baik dari Rozan, Haisyam, dan Hilya. Kebiasaan-kebiasaan yang menjadi inspirasi dan pengingat bagi Ayah dan Ibu.
 
+Dan inilah akarnya, dalam pengakuan jujur Ayah *(12 Desember 2026, mengenang idola masa SMP-nya, B.J. Habibie)*: *"butuh kebiasaan-kebiasaan luar biasa untuk menjadi orang hebat — ini yang tidak dimiliki ayah"*. Folder ini adalah tempat Ayah dan Ibu belajar dari kebiasaan luar biasa anak-anaknya sendiri.
+
 ---
 
 ## Kategori Kebiasaan Baik
