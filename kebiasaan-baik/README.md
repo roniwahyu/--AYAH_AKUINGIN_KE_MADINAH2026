@@ -12,6 +12,16 @@ Dan inilah akarnya, dalam pengakuan jujur Ayah *(12 Desember 2026, mengenang ido
 
 ---
 
+## Adab Menulis tentang Anak *(dari Ayah, 2026-12-12)*
+
+- Tulis **faktanya apa adanya**; jangan dibanggakan berlebihan.
+- Selalu ucapkan **"Masya Allah"** untuk selalu mengingat Allah jika anak sedang dipuji atau dibanggakan.
+- **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
+
+*(Kutipan utuh & prinsip lengkap: `karakter/ayah.md` — bagian Sikap terhadap Prestasi Anak & Adab Menulis tentang Anak)*
+
+---
+
 ## Kebiasaan yang Sudah Tercatat
 
 | Anak | Kebiasaan | File |

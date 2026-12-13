@@ -110,6 +110,17 @@ Kutipan utuh Ayah:
 - **HANDOFF.md**: struktur append-only dipulihkan; entri Kiro "Hari Pertama" dilestarikan; **29 entri**.
 - **3 file cerita Kiro** (`journey-ayah-tech-terinspirasi-sabili`, `refleksi-jujur-ayah-tentang-passion`, `penyesalan-ayah-dan-harapan-untuk-rozan`): mengandung **fakta karangan** (tahun S1/S2, SMK Elektronika, PKL Surabaya, kutipan 1995), **kontradiksi prodi**, dramatisasi, dan doa/pesan atas nama Ayah → **sedang disintesis** (banner + koreksi ke ground truth Ayah, tanpa menghapus). Kutipan asli Ayah dilestarikan.
 
+### F. Kerangka novel diperbarui (sesi ketigapuluh)
+
+Atas permintaan Ayah (*"pastikan sudah dibuat konsep struktur dan bakal ceritanya"*), dipastikan `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` **sudah ada** (premis, POV Aku=Ayah, tema, tokoh & arc, 3 babak, Prolog+Bab 1–8+Babak III, 10 konflik, 8 twist, 14 lubang) dan **diperbarui** dengan ground truth sesi ini:
+- +**niat penulis Ayah** sebagai kompas rasa (pembaca mengingat & menghormati ayah mereka).
+- +tema **rantai Subuh** (Yang Kung → Ayah → Rozan) & **mortalitas/warisan**.
+- +tokoh **Yang Kung** (ayah dari Ayah, wafat); arc Ayah/Rozan diperkaya (Subuh, takut mati).
+- +motif & kedalaman **Prolog** (bingkai Subuh; rasa takut mati; uji kompas niat).
+- +konflik **#11** (Ayah↔kematian/waktu) & **#12** (Ayah↔Yang Kung); +lubang **#15** (Yang Kung) & **#16** (detail Subuh).
+- Semua tambahan berbasis **tutur Ayah 13 Des 2026**; **rincian medis tidak dimasukkan** (privasi); aib & adab dijaga; konteks 2 ucapan Madinah tetap [TERBUKA].
+- **Belum menulis prolog/Bab 1** — menunggu keputusan Ayah (prolog vs Bab 1; POV; fiksi vs memoar; draf Qoder baru vs migrasi Gemini).
+
 ---
 
 **Dicatat oleh**: Qoder Desktop — skill `catat-curhat-dan-kebiasaan` + `arsip-dan-estafet-ai`
