@@ -16,6 +16,8 @@ Kerangka novel *hidup*: disusun dari ground truth yang sudah ada, dan sengaja di
 > - **Kutipan ayat Al-Quran & hadits hanya dari sumber sahih** — tidak boleh dikarang, dipotong sembarangan, atau dilebih-lebihkan.
 > - Novel ini tidak menggantikan ikhtiar nyata (prinsip 1 `MIMPI_ROZAN.md`). **Babak III yang sengaja terbuka itu sendiri adalah doa yang belum dijawab.**
 > - **Prestasi anak diceritakan sebagai fakta dan rasa syukur, bukan bahan pujian atau pamer** *(dari Ayah, 12 Des 2026)*: tidak dibanggakan berlebihan, tidak dielu-elukan, tidak untuk media sosial. Yang diucapkan: **"Masya Allah"**, **"Alhamdulillah"** — anak meraihnya dengan usahanya sendiri. Prestasi anak adalah peringatan bagi Ayah dan Ibu untuk tidak sombong, dan harus waspada terhadap penyakit Ain.
+> - **Adab menulis tentang anak** *(dari Ayah, 12 Des 2026)*: tulis faktanya apa adanya; jangan dibanggakan berlebihan; selalu ucapkan **"Masya Allah"** untuk mengingat Allah jika anak sedang dipuji atau dibanggakan; **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
+> - **Aib Ayah dijaga** *(dari Ayah, 13 Des 2026)*: *"Banyak Mistake ayah secara pribadi tidak disampaikan ke Rozan, karena itu Aib Ayah."* Tujuan cerita: **supaya Rozan belajar memilih dengan bijak** — bukan membuka aib. Peristiwa sulit dicatat apa adanya sebagai fakta internal, tidak didramatisasi/disebar. Portofolio & identitas profesional = ground truth internal, bukan otomatis dipublikasikan dalam cerita.
 
 ## Aturan Baca Label
 
@@ -86,6 +88,7 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 ### BAB 2 — Di Balik Meja Kerja dan Ruang Kelas **[GT + TERBUKA]**
 - **Sumber**: `karakter/ayah.md` (dosen Teknik Informatika FSTI UWGM & full-stack developer)
 - **Isi**: potret keseharian Ayah — mengajar, baris kode, menghitung angka diam-diam tanpa menampakkan lelah.
+- **Jejak yang sudah tercatat** *(13 Des 2026)*: jalan Ayah berkelok — desain grafis (1995) → WordStar di rental (1998–1999) → web programming (2005) → percetakan & freelancer desain (2008–2013) → thesis & AI/NLP (2016) → dosen TI & developer. Kini lebih tertarik **AI/NLP**; aktivitas desain berkurang sejak AI text-to-image makin bagus. Sumber: `cerita/2026-12-13_jalan-ayah-yang-berbeda.md`.
 - **[TERBUKA]**: detail keseharian nyata (jam kerja, proyek, kelelahan, momen di kelas) belum diceritakan Ayah.
 
 ### BAB 3 — Kabar dari Grup Wali Santri **[GT]**
@@ -115,7 +118,12 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 - **Cermin kedua** *(observasi AI)*: di antara buku-buku Rozan ada **dua buku tentang kebiasaan** — *"Atomic Habit"* dan *"Habit is Power"*. Anak ini membeli buku tentang cara membangun kebiasaan, sementara Ayah merasa "tidak punya kebiasaan luar biasa". Tema inti universe ("mimpi berdiri di atas kebiasaan") ternyata sedang dipelajari Rozan sendiri.
 - **Cermin ketiga — koding** *(observasi AI, mohon dikoreksi Ayah)*: Rozan **mulai suka koding karena ada pelajaran di sekolah SMP-nya** — sedangkan Ayah adalah **dosen Teknik Informatika dan full-stack developer**. Anak sulung mulai melangkah ke dunia yang justru menjadi pekerjaan ayahnya. Ini bahan twist yang kuat: apakah Rozan akan mengikuti jejak Ayah, atau justru menemukan jalannya sendiri?
 - **Cermin keempat — Matematika & OSN** *(observasi AI)*: Rozan **sangat suka science** dan beberapa kali mengikuti **OSN** (daerah sampai nasional) meski **belum pernah juara**, dan ia **lemah Matematika** — sama seperti Ayah di masa SMK yang merasa "tidak mampu mengikuti Fisika & Matematika". Bedanya: Rozan tetap ikut berlomba. Ini potret **ketekunan tanpa kemenangan**, yang justru bisa menjadi kebalikan dari masa SMK Ayah (menyerah sebelum bertanding).
-- **[TERBUKA]**: perjalanan SMK → dosen ("cahaya di depan"); kebiasaan Habibie yang paling membekas; kapan dialog terjadi.
+- **Karya lama Ayah** *(dari Ayah, 12 Des 2026)*: **saat SMP (mungkin 1995), sebelum belajar komputer**, Ayah menulis **cerpen tentang perjuangan seorang hacker** dengan **mesin ketik manual** — terinspirasi cerpen **Majalah Sabili** tentang hacker Muslim yang taat (warga bekas Uni Soviet, sekitar Bosnia) yang membela rakyat Palestina. **Latar yang Ayah ingat** *(masih "mungkin")*: perang / pembantaian etnis Bosnia oleh tentara Serbia; hacker itu bercerita usahanya **melawan kekejaman**. **Tidak pernah diterbitkan; naskahnya rusak dimakan tikus.** Tiga unsur bertemu di sana: **teknologi, keimanan, perjuangan umat**. **[TERBUKA]**: judul cerpen, nama tokoh, bagian yang masih diingat Ayah. *(Konteks sejarah umum — Perang Bosnia 1992–1995, genosida Srebrenica Juli 1995 — dicatat terpisah sebagai catatan AI di file cerita, bukan sebagai ingatan Ayah.)* **Tambahan (13 Des 2026)**: Ayah menambah kemungkinan cerpennya adalah **adaptasi** (bukan sekadar terinspirasi) dari cerpen Sabili itu — masih "mungkin". Penelusuran arsip internet atas permintaan Ayah: cerpen Sabili yang dimaksud **belum ditemukan**; yang terverifikasi hanya bahwa Sabili memang menjadikan Bosnia tema utama beberapa edisi (cover Oktober 1992 "Darah dan Air Mata di Bosnia"). Judul/penulis tetap **[TERBUKA]** — jangan dikarang. **Tambahan (13 Des 2026, sesi 29)**: Ayah menambah kemungkinan hacker itu membela **rakyat Bosnia** (bukan Palestina) — masih "mungkin", keduanya disimpan. Penelusuran kisah hacker Muslim taat era perang Bosnia (1992–1995): **belum ditemukan**; yang terdokumentasi justru "perang hacker Balkan" **1998–1999** (nasionalis Serbia "The Black Hand" vs situs Kroasia/Albania; paper Drakulic, BILETA 1999) — terjadi setelah perkiraan tahun cerpen Ayah. Bahan Bab 6: benih fiksi Ayah mungkin **mendahului** peristiwa hacker nyata yang terdokumentasi.
+- **Tiga tahap teknologi** *(observasi AI)*: mesin ketik manual (SMP) → komputer → dosen TI & full-stack developer; dan kini Rozan mulai suka koding. Bahan adegan yang kuat untuk Bab 6.
+- **Cermin kelima — passion yang berbeda dari jalur formal** *(dari Ayah, 13 Des 2026; observasi AI)*: Ayah ternyata **tidak berminat** pada Jaringan Komputer/Cyber Security meskipun itu bagian dari jalur formalnya (prodi **Teknik Informatika**, bukan Sistem Komputer — koreksi Ayah); yang ia cintai **desain grafis** (sejak 1995) dan kini **AI/NLP**. Rozan **mulai suka koding** — dunia Ayah. Bahan twist: apakah Rozan mengikuti jejak Ayah, atau menemukan passion-nya sendiri seperti Ayah menemukan desain? Tema baru: **passion tidak selalu sejalur dengan pendidikan formal**. Sumber: `cerita/2026-12-13_jalan-ayah-yang-berbeda.md`.
+- **Cyber Security sebagai "kemewahan"** *(dari Ayah, 13 Des 2026)*: Ayah menyebut Cyber Security "kemewahan" karena **belum mampu mencapainya**; jika diulang ingin memilihnya untuk **pertahanan negara & kedaulatan data negara**. Bahan refleksi jujur tentang keterbatasan & kesadaran akan hal yang besar — **bukan untuk dibanggakan**, melainkan agar Rozan belajar memilih dengan bijak.
+- **Penjaga aib** *(dari Ayah, 13 Des 2026)*: *"Banyak Mistake ayah secara pribadi tidak disampaikan ke Rozan, karena itu Aib Ayah."* Novel boleh memuat **pelajaran memilih dengan bijak**, tetapi **tidak membuka aib** di luar yang Ayah pilih bagikan. Peristiwa sulit (mis. dipecat dari percetakan 2008) dicatat apa adanya sebagai fakta internal, **tidak didramatisasi atau disebar**.
+- **[TERBUKA]**: kebiasaan Habibie yang paling membekas; kapan dialog terjadi; bagian mana dari jejak pekerjaan Ayah yang ingin dimasukkan novel vs dijaga sebagai aib. *(Perjalanan SMK → dosen kini sudah sebagian diceritakan — lihat lubang #5.)*
 
 ### BAB 7 — Jalan yang Terbuka: Al Irsyad → UIM **[GT]**
 - **Sumber**: `cerita/2026-12-12_informasi-dari-mas-adam.md`; `referensi/jalur-ke-madinah/al-irsyad-uim.md`
@@ -159,12 +167,13 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 | # | Twist | Ditanam di | Dibayar di | Status |
 |---|-------|-----------|-----------|--------|
 | 1 | **Reversal utama**: Ayah mengira ia memperjuangkan cita-cita Rozan; ternyata kalimat Rozan-lah yang memulihkan Ayah | Prolog, Bab 3, Bab 6 | Babak III | [GT] — bahan sudah ada |
-| 2 | **Cahaya di depan**: anak SMK "nilai jeblok" yang merasa tak punya kebiasaan luar biasa kini dosen & developer | Bab 6 | Babak III | [GT] — **perjalanan belum diceritakan** |
+| 2 | **Cahaya di depan**: anak SMK "nilai jeblok" yang merasa tak punya kebiasaan luar biasa kini dosen & developer | Bab 6 | Babak III | [GT] — **perjalanan sudah sebagian diceritakan** (13 Des 2026) |
 | 3 | **Dua ucapan, dua makna**: ucapan ke-1 dan ke-2 *"Ayah, aku ingin ke Madinah"* berbeda konteks | Prolog | Babak III | **[TERBUKA]** — jangan dikarang |
 | 4 | **Arah tak terduga / cita-cita berubah**: Rozan berubah pikiran, atau jalan ke Madinah datang dari arah yang tidak diperkirakan | Bab 7–8 | Babak III | [GT] sebagai risiko (`al-irsyad-uim.md`); **[TERBUKA]** hasilnya |
 | 5 | **Suara adik-adik**: Haisyam & Hilya yang justru menyuarakan hal serupa lebih dulu | Bab 3–5 | Babak III | **[TERBUKA]** |
 | 6 | **Jejak ayah**: Rozan mulai suka koding — dunia yang justru menjadi pekerjaan Ayah (dosen TI & full-stack developer) | Bab 5–6 | Babak III | [GT] bahan ada; **[TERBUKA]** arahnya |
 | 7 | **Belum pernah juara**: Rozan ikut OSN berkali-kali tanpa menang — apakah ketekunan itu akhirnya berbuah, atau ia berganti arah? | Bab 5 | Babak III | [GT] bahan ada; **[TERBUKA]** hasilnya |
+| 8 | **Benih yang kembali**: cerpen hacker Muslim karya Ayah (SMP, ±1995, mesin ketik manual, naskah rusak dimakan tikus) — teknologi + iman + perjuangan umat — muncul lagi lewat Rozan yang mulai suka koding dan bermimpi ke Madinah | Bab 6 | Babak III | [GT] bahan ada; **[TERBUKA]** hasilnya |
 
 ---
 
@@ -174,7 +183,7 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 2. Reaksi Rozan saat tahu masuk Kelas A.
 3. Kapan & di mana dialog "Cita-cita ayah dulu, apa yah?" terjadi.
 4. Kebiasaan muda Habibie yang paling membekas; judul buku biografi yang dibaca.
-5. Perjalanan Ayah dari SMK sampai menjadi dosen & developer.
+5. Perjalanan Ayah dari SMK sampai menjadi dosen & developer. *(Sebagian sudah diceritakan 13 Des 2026 — lihat `cerita/2026-12-13_jalan-ayah-yang-berbeda.md`: desain grafis 1995 → WordStar rental 1998–1999 → web programming 2005 → percetakan & freelancer desain 2008–2013 → thesis & AI/NLP 2016 → dosen & developer. Masih terbuka: detail keseharian, momen di kelas, dan bagian mana yang Ayah ingin masuk novel vs dijaga sebagai aib.)*
 6. Keseharian Ayah (untuk Bab 2): jam kerja, proyek, momen di kelas.
 7. Siapa Mas Adam; detail Al Irsyad; biaya & persyaratan.
 8. Profil & suara Haisyam dan Hilya.
@@ -182,6 +191,8 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 10. Bidang OSN yang Rozan ikuti, kapan, dan apa yang ia ceritakan setelah berlomba; apakah ia kecewa atau tetap semangat.
 11. Siapa yang mengajar koding di SMP Rozan; apakah ia pernah mencoba membuat program sendiri; apakah Ayah pernah ikut mengajarinya.
 12. Sejak kapan hafalan 8 Juzz berjalan, siapa pembimbingnya, dan apa target hafalan pondok.
+13. Judul cerpen hacker Muslim karya Ayah (SMP, ±1995) dan nama tokohnya; bagian mana yang masih Ayah ingat (naskahnya sudah rusak dimakan tikus). *(Klarifikasi 13 Des: mungkin yang dibela **rakyat Bosnia**, bukan Palestina — masih "mungkin", keduanya disimpan.)*
+14. Judul & penulis cerpen Majalah Sabili yang menjadi inspirasi/adaptasi; edisi/tahunnya. *(Ditelusuri di arsip internet 13 Des 2026 — belum ditemukan; tetap terbuka, jangan dikarang. Penelusuran lanjutan sesi 29: kisah nyata hacker Muslim taat era perang Bosnia 1992–1995 juga belum ditemukan; yang terdokumentasi "perang hacker Balkan" 1998–1999, bersifat nasionalis — bukan hacker Muslim taat pembela Bosnia.)*
 
 ---
 
