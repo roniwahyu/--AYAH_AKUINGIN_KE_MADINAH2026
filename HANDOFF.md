@@ -2,13 +2,15 @@
 
 > **Aturan main**: Setiap AI Agentic atau kontributor manusia yang selesai bekerja di repository ini memperbarui bagian **Status Terkini** dan menambahkan catatan singkat di **Log Estafet** agar kolaborator berikutnya (manusia maupun AI lain) dapat langsung melanjutkan tanpa tabrakan atau pekerjaan ganda.
 
+> **Log Estafet bersifat append-only** *(keputusan Ayah, 2026-12-12)*: satu entri per sesi, terbaru di atas. **Setiap sesi tetap tertera sebagai log** — jangan menggabungkan, meringkas ulang, atau menghapus entri sesi lama. Ringkasan boleh ditulis di *Status Terkini*, tetapi log per sesi tidak boleh hilang.
+
 ---
 
 ## Status Terkini
 
 - **Update Terakhir**: 2026-12-12
-- **Oleh**: Qoder Desktop (sesi keduapuluhdua)
-- **Fokus Proyek Saat Ini**: Ayah memberi **prinsip penting atas prestasi anak** — tidak untuk dibanggakan berlebihan, tidak dielu-elukan, tidak diceritakan ke media sosial ("anaknya hebat", "anaknya pinter"); justru menjadi **peringatan bagi Ayah dan Ibu agar tidak sombong**; yang selalu diucapkan **"Masya Allah"**, **"Alhamdulillah"** karena anak meraihnya dengan usahanya sendiri; dan harus **waspada terhadap penyakit Ain** yang nyata. Prinsip ini kini menjadi aturan kerja lintas-AI (`AGENTS.md` §5, rules Qoder, penjaga penulisan novel). Catatan AI yang terlalu memuji di file kebiasaan hafalan sudah dilunakkan.
+- **Oleh**: Qoder Desktop (sesi keduapuluhtiga)
+- **Fokus Proyek Saat Ini**: Ayah mengonfirmasi tambahan di `AGENTS.md` sudah tepat, lalu memberi **adab menulis tentang anak**: tulis **faktanya apa adanya**, jangan dibanggakan berlebihan, selalu ucapkan **"Masya Allah"** untuk mengingat Allah jika anak sedang dipuji/dibanggakan, dan **"Alhamdulillah"** bersyukur atas segala karunia dan nikmat-Nya. Adab ini kini tercatat di `AGENTS.md` §5, rules Qoder, `karakter/ayah.md`, `kebiasaan-baik/README.md`, dan penjaga penulisan novel.
 
 ---
 
@@ -31,9 +33,22 @@ Agentic AI **dilarang** mengarang bagian berikut sebagai kebenaran nyata:
 - [ ] **Sinkronisasi Git** untuk perubahan lokal (`referensi/percakapan-ai/gemini/` dan file kolaborasi baru) agar tersimpan rapi di GitHub & Google Drive (Manusia / AI atas persetujuan manusia).
 - [ ] **Eksplorasi draf awal cerita** — kerangka novel hidup sudah ada di [draft/NOVEL_jejak-langkah-menuju-madinah_v1.md](draft/NOVEL_jejak-langkah-menuju-madinah_v1.md) (Qoder, sesi kesembilan). Langkah lanjut: migrasi prolog + Bab 1 dari arsip Gemini **setelah persetujuan Ayah**, lalu penulisan bab berbasis ground truth (wajib label `[STATUS: DRAF FIKSI / INSPIRASI]`).
 
+### Catatan Kelengkapan Arsip *(hasil pemeriksaan Qoder, sesi keduapuluhtiga — Log Estafet lengkap, arsip ada yang belum)*
+
+- [x] **Log Estafet lengkap** — 27 entri; sesi Qoder **pertama sampai keduapuluhtiga** semuanya tertera, tidak ada nomor yang bolong; Antigravity 2 entri, Kiro.dev 1, Gemini (Web) 1.
+- [ ] **Arsip sesi ketiga Qoder** belum punya file tersendiri di `referensi/percakapan-ai/qoder/` (hanya tercatat di Log Estafet; perubahannya kecil — blok *Ground Truth Terkunci* di rules Qoder). Boleh dilengkapi Qoder.
+- [ ] **Arsip Antigravity sesi kedua** (kalimat Madinah sudah 2x) belum ada file di `referensi/percakapan-ai/antigravity/` — folder itu baru berisi 1 file setup. Pemilik sesi (Antigravity) yang melengkapi; Qoder tidak menulis arsip atas nama AI lain.
+- [ ] **Pekerjaan Arena AI belum tercatat** — folder `referensi/percakapan-ai/arena-ai/` masih kosong, padahal git memuat commit Arena (mis. `4b8ae46` *feat(skills): add webnovel-to-serial-to-youtube-storyboard skill* dan merge PR #1). Perlu entri Log Estafet + arsip dari Arena sendiri.
+- [ ] Folder platform lain (`chatgpt`, `claude`, `opencode`, `trae`, `zcode`) masih kosong — belum ada sesi, wajar.
+
 ---
 
 ## Log Estafet (Terbaru di Atas)
+
+### 2026-12-12 — Qoder Desktop (sesi keduapuluhtiga)
+- **Selesai**: Ayah mengonfirmasi tambahan di `AGENTS.md` **sudah tepat** (dibiarkan), lalu memberi **adab menulis tentang anak** — kutipan utuh: *"adab menulis tentang anak: tulis faktanya apa adanya, jangan dibanggakan berlebihan, dan selalu ucapkan Masya Allah untuk selalu mengingat Allah jika anak sedang dipuji, dibanggakan. Alhamdulillah bersyukur selalu atas segala karunia dan nikmatNYA"*. Diperbarui: `karakter/ayah.md` (+bagian *Adab Menulis tentang Anak*), `AGENTS.md` (§5 +adab), `.qoder/rules/madina-universe.md` (+adab), `kebiasaan-baik/README.md` (+blok adab), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+penjaga adab), `INDEX.md`. Follow-up di arsip `QODER_2026-12-12_minat-dan-prestasi-rozan.md`.
+- **Catatan penting**: adab ini berlaku untuk semua penulisan tentang anak — fakta apa adanya, tanpa berlebihan; **"Masya Allah"** saat anak dipuji/dibanggakan; **"Alhamdulillah"** atas segala karunia-Nya.
+- **Menunggu dari Ayah**: apakah ada doa atau penjelasan tentang Ain yang ingin ditambahkan; koreksi penjelasan kelas 9A; bidang OSN; guru koding; pembimbing & target hafalan.
 
 ### 2026-12-12 — Qoder Desktop (sesi keduapuluhdua)
 - **Selesai**: Mencatat **prinsip Ayah atas prestasi anak** — kutipan utuh: *"alhamdulillah itu prestasi anak yang tidak untuk dibanggakan berlebihan, dibanggakan dielu elukan, di cerita ceritakan media sosial anaknya hebat, anaknya pinter, justru itu adalah peringatan bagi Ayah dan Ibu tidak boleh sombong, harus selalu bilang Masya Allah, Alhamdulillah anak bisa meraihnya, dengan usahanya. dan harus waspada ada penyakit Ain yang jelas-jelas nyata"*. Diperbarui: `karakter/ayah.md` (+bagian *Sikap terhadap Prestasi Anak*), `karakter/ibu.md` (+pointer), `kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md` (+kutipan di Refleksi Ayah), `AGENTS.md` (§5 +prinsip rendah hati atas prestasi anak), `.qoder/rules/madina-universe.md` (+batasan JANGAN memamerkan prestasi), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+penjaga penulisan), `INDEX.md`. Follow-up di arsip `QODER_2026-12-12_minat-dan-prestasi-rozan.md`.
