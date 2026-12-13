@@ -74,6 +74,20 @@ Kutipan utuh Ayah:
 
 Diperbarui: `karakter/ayah.md` (+bagian *Sikap terhadap Prestasi Anak*), `karakter/ibu.md` (+pointer), `kebiasaan-baik/rozan-hafalan-alquran-8-juzz.md` (+kutipan di Refleksi Ayah, catatan AI dilunakkan), `AGENTS.md` (§5 +prinsip rendah hati atas prestasi anak), `.qoder/rules/madina-universe.md` (+batasan JANGAN memamerkan prestasi), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+penjaga penulisan), `INDEX.md`, `HANDOFF.md`.
 
+## Follow-up — Adab Menulis tentang Anak (sesi keduapuluhtiga)
+
+Ayah mengonfirmasi bahwa tambahan di `AGENTS.md` **sudah tepat** dan dibiarkan saja, lalu memberikan adabnya:
+
+> "adab menulis tentang anak: tulis faktanya apa adanya, jangan dibanggakan berlebihan, dan selalu ucapkan Masya Allah untuk selalu mengingat Allah jika anak sedang dipuji, dibanggakan. Alhamdulillah bersyukur selalu atas segala karunia dan nikmatNYA"
+
+**Adab yang tercatat:**
+1. Tulis **faktanya apa adanya**.
+2. **Jangan dibanggakan berlebihan.**
+3. Selalu ucapkan **"Masya Allah"** untuk selalu mengingat Allah **jika anak sedang dipuji atau dibanggakan**.
+4. **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
+
+Diperbarui: `karakter/ayah.md` (+bagian *Adab Menulis tentang Anak*; item [TERBUKA] tentang adab kini tertutup), `AGENTS.md` (§5 +adab), `.qoder/rules/madina-universe.md` (+adab), `kebiasaan-baik/README.md` (+blok adab di awal folder), `draft/NOVEL_jejak-langkah-menuju-madinah_v1.md` (+penjaga adab), `INDEX.md`, `HANDOFF.md`.
+
 ---
 
 **Dicatat oleh**: Qoder Desktop — skill `catat-curhat-dan-kebiasaan` + `arsip-dan-estafet-ai`
