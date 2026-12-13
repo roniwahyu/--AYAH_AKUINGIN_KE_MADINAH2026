@@ -33,7 +33,7 @@
 - Pernah disampaikan kepada Rozan saat Rozan bertanya: *"Cita-cita ayah dulu, apa yah?"* *(lihat `cerita/2026-12-12_rozan-tanya-cita-cita-ayah.md`)*
 
 ### Jejak Pendidikan *(dari Ayah, 2026-12-12)*
-- **SMP**: masa lahirnya cita-cita — mulai mengidolakan B.J. Habibie
+- **SMP**: masa lahirnya cita-cita — mulai mengidolakan B.J. Habibie; juga masa menulis **cerpen hacker Muslim** dengan mesin ketik manual *(mungkin 1995, sebelum belajar komputer)*
 - **SMK**: masa jauh dari cita-cita — terpengaruh lingkungan, kurang niat sekolah, lebih banyak bermain dengan teman sekelas; merasa tidak mampu mengikuti Fisika & Matematika, "nilai jeblok"
 - **Kini**: Dosen Teknik Informatika FSTI UWGM & full-stack developer *(perjalanan dari masa SMK sampai ke sini: belum diceritakan)*
 
@@ -53,7 +53,35 @@ Kutipan utuh Ayah:
 
 **Implikasi untuk repo ini** *(catatan AI, bukan suara Ayah)*: prestasi Rozan dicatat sebagai **fakta dan rasa syukur**, bukan bahan pujian, perbandingan, atau pamer. Penulisan Buku 1 dan dokumentasi lain tidak boleh memamerkan anak.
 
-**[TERBUKA]**: apakah Ayah ingin menambahkan doa atau penjelasan tentang Ain; apakah ada adab tertentu yang ingin dijaga saat mengunggah kabar tentang anak.
+### Adab Menulis tentang Anak *(dari Ayah langsung, 2026-12-12)*
+
+Kutipan utuh Ayah:
+
+> "adab menulis tentang anak: tulis faktanya apa adanya, jangan dibanggakan berlebihan, dan selalu ucapkan Masya Allah untuk selalu mengingat Allah jika anak sedang dipuji, dibanggakan. Alhamdulillah bersyukur selalu atas segala karunia dan nikmatNYA"
+
+**Adab yang tercatat:**
+1. **Tulis faktanya apa adanya** — tidak ditambah-tambahi, tidak dikurangi.
+2. **Jangan dibanggakan berlebihan.**
+3. **Selalu ucapkan "Masya Allah"** untuk selalu mengingat Allah **jika anak sedang dipuji atau dibanggakan**.
+4. **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
+
+**[TERBUKA]**: apakah Ayah ingin menambahkan doa atau penjelasan tentang Ain.
+
+---
+
+### Jejak Menulis & Karya Lama *(dari Ayah langsung, 2026-12-12)*
+
+- Ayah **pernah menulis sebuah cerpen** tentang **perjuangan seorang hacker** — ditulis **saat SMP**, **mungkin 1995** *(perkiraan Ayah; semula disebut "sekitar 1998–2001", lalu dikoreksi sendiri)*, **sebelum Ayah belajar komputer**.
+- Diketik dengan **mesin ketik manual**.
+- Inspirasinya: cerpen **Majalah Sabili** tentang **hacker Muslim yang taat**, warga negara **bekas Uni Soviet**, sekitar wilayah **Bosnia**, yang berjuang **membela rakyat Palestina**.
+- **Latar yang Ayah ingat** *(masih "mungkin")*: saat **perang / pembantaian etnis Bosnia oleh tentara Serbia**; hacker di zaman itu **bercerita usahanya melawan kekejaman**.
+- **Kemungkinan adaptasi** *(dari Ayah, 2026-12-13)*: Ayah menambah kemungkinan bahwa cerpennya adalah **adaptasi** dari cerpen Sabili itu (sebelumnya disebut "terinspirasi") — masih "mungkin", belum dikunci.
+- **Penelusuran arsip internet** *(13 Desember 2026, atas permintaan Ayah)*: cerpen Sabili yang dimaksud **belum ditemukan** di arsip publik. Yang terverifikasi: Sabili memang menjadikan Bosnia tema utama beberapa edisi (mis. cover Oktober 1992 "Darah dan Air Mata di Bosnia"). Detail & sumber: [cerita/2026-12-12_cerpen-hacker-muslim-ayah.md](../cerita/2026-12-12_cerpen-hacker-muslim-ayah.md).
+- **Klarifikasi objek yang dibela** *(dari Ayah, 2026-12-13)*: Ayah menambah kemungkinan bahwa hacker dalam cerpen itu membela **rakyat Bosnia** (catatan awal menyebut "rakyat Palestina") — masih "mungkin", keduanya disimpan.
+- **Penelusuran kisah hacker Muslim taat era perang Bosnia** *(13 Desember 2026, sesi keduapuluhsembilan)*: **belum ditemukan** kisah/kabar nyata tentang hacker Muslim taat (warga bekas Uni Soviet) yang membela Bosnia/Palestina pada 1992–1995. Yang terdokumentasi justru **"perang hacker Balkan" 1998–1999** (hacker nasionalis Serbia "The Black Hand" vs situs Kroasia/Albania; paper Drakulic, BILETA 1999) — terjadi **setelah** perkiraan tahun cerpen Ayah. Detail & sumber: [cerita/2026-12-12_cerpen-hacker-muslim-ayah.md](../cerita/2026-12-12_cerpen-hacker-muslim-ayah.md).
+- **Tidak pernah dipublikasikan**, dan naskahnya **rusak — dimakan tikus**.
+- Judul cerpen dan nama tokohnya: **belum dicatat** *(menunggu Ayah)*.
+- 📝 Detail: [cerita/2026-12-12_cerpen-hacker-muslim-ayah.md](../cerita/2026-12-12_cerpen-hacker-muslim-ayah.md)
 
 ---
 
