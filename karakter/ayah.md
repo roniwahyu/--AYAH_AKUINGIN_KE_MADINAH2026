@@ -2,7 +2,7 @@
 
 ## Profil Karakter
 
-**Nama**: _[Nama Ayah]_  
+**Nama**: **Syahroni Wahyu Iriananda** *(nama profesional: Roni Wahyu / roniwahyu; sumber: tutur Ayah 13 Des 2026 — untuk penelusuran portofolio akademik)*  
 **Peran**: Ayah, Kepala Keluarga  
 **Status**: Suami Ibu, Ayah dari Rozan, Haisyam, dan Hilya
 
@@ -26,6 +26,22 @@
 - Rutinitas: 
 - Tantangan: 
 
+#### Jejak Pekerjaan & Keterampilan *(dari Ayah langsung, 13 Des 2026)*
+- **1995** — mulai belajar **Desain Grafis**: **Adobe Photoshop 1.5** & **Corel Draw** *(versi Corel saat itu belum pasti)*.
+- **~1998–1999** — sepulang sekolah **SMK**, membantu kerja **mengetik dengan WordStar** di **Pengetikan/Rental Komputer**.
+- **2005** — mulai menekuni **web programming**.
+- **2008** — bekerja di **Percetakan** bermesin **Heidelberg 7 warna**; **dipecat** karena main internet berlebihan memakai fasilitas perusahaan (perusahaan merugi ±1,5–2 juta saat itu). *(Dicatat apa adanya sebagai fakta yang Ayah tuturkan; bukan untuk didramatisasi — lihat prinsip aib di bawah.)*
+- **2008–2013** — **freelancer desain grafis**; pekerjaan terakhir **2013**, lalu berhenti dari pekerjaan teknis desain.
+- **2009–2012** — **desain website**; setelah itu desain menjadi hobi & membantu orang lain. Pernah **cetak undangan**, **desain logo** (**3 kali juara platform internasional**, hadiah maks **USD 300**). Tingkat: **Intermediate to Advance**.
+- **2016** — mulai **Thesis**, terpaksa masuk **AI/NLP** karena harus menyelesaikannya.
+- **2024–2025** — **Corel X7**, **Photoshop CS6**, **Adobe Indesign CS6** untuk membantu **Abi** membuat buku/layout (*siapa Abi: belum dicatat*), dan pekerjaan kecil. Sejak **AI Text-to-Image** makin bagus (GPT Image 2.5, Nano Banana 3), Ayah **mengurangi aktivitas desain**.
+- 📝 Detail & kutipan utuh: [cerita/2026-12-13_jalan-ayah-yang-berbeda.md](../cerita/2026-12-13_jalan-ayah-yang-berbeda.md)
+
+#### Passion & Minat yang Berbeda dari Jalur Formal *(dari Ayah, 13 Des 2026)*
+- Ayah **tidak berminat mendalami Jaringan Komputer & Cyber Security** (sampai 2026) — *"mungkin tidak bisa/tidak mampu, mungkin bukan passion, atau entahlah..."*.
+- Yang dicintai: **Desain Grafis** (sejak 1995) dan kini **AI/NLP** (2026).
+- **Cyber Security = "kemewahan"** bagi Ayah karena **belum mampu mencapainya** (bukan AI/NLP — klarifikasi Ayah). **Jika bisa diulang**, Ayah memilih **Cyber Security** karena 2026+ serius untuk **pertahanan negara & kedaulatan data negara**.
+
 ### Cita-cita & Idola Masa Muda *(dari Ayah langsung, 2026-12-12)*
 - **Idola sejak masa SMP**: Prof. Dr. Eng. **B.J. Habibie** — teknokrat Indonesia, perancang pesawat, sangat dihargai di Jerman; "Dia adalah orang hebat"
 - **Cita-cita muda Ayah**: menjadi **Professor dan Teknokrat** seperti Habibie
@@ -35,7 +51,8 @@
 ### Jejak Pendidikan *(dari Ayah, 2026-12-12)*
 - **SMP**: masa lahirnya cita-cita — mulai mengidolakan B.J. Habibie; juga masa menulis **cerpen hacker Muslim** dengan mesin ketik manual *(mungkin 1995, sebelum belajar komputer)*
 - **SMK**: masa jauh dari cita-cita — terpengaruh lingkungan, kurang niat sekolah, lebih banyak bermain dengan teman sekelas; merasa tidak mampu mengikuti Fisika & Matematika, "nilai jeblok"
-- **Kini**: Dosen Teknik Informatika FSTI UWGM & full-stack developer *(perjalanan dari masa SMK sampai ke sini: belum diceritakan)*
+- **Perguruan tinggi**: program studi **Teknik Informatika** — *(koreksi Ayah 13 Des 2026: **bukan Sistem Komputer**, seperti yang sempat disebut)*. **2016** mulai Thesis → terpaksa masuk **AI/NLP** karena harus menyelesaikannya.
+- **Kini**: Dosen Teknik Informatika FSTI UWGM & full-stack developer *(perjalanan SMK → dosen kini **sudah sebagian diceritakan** — lihat [cerita/2026-12-13_jalan-ayah-yang-berbeda.md](../cerita/2026-12-13_jalan-ayah-yang-berbeda.md): desain grafis 1995 → WordStar rental 1998–1999 → web programming 2005 → percetakan & freelancer desain 2008–2013 → thesis & AI/NLP 2016 → dosen & developer)*
 
 ---
 
@@ -66,6 +83,20 @@ Kutipan utuh Ayah:
 4. **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
 
 **[TERBUKA]**: apakah Ayah ingin menambahkan doa atau penjelasan tentang Ain.
+
+---
+
+### Prinsip: Cerita Ayah untuk Rozan & Aib yang Dijaga *(dari Ayah langsung, 13 Des 2026)*
+
+Kutipan utuh Ayah:
+
+> "Ya pastinya cerita Ayah supaya Rozan dapat belajar memilih dengan bijak, Banyak Mistake ayah secara pribadi tidak disampaikan ke Rozan, karena itu Aib Ayah"
+
+**Prinsip yang tercatat:**
+- **Tujuan cerita Ayah**: supaya **Rozan dapat belajar memilih dengan bijak**.
+- **Banyak mistake Ayah secara pribadi tidak disampaikan ke Rozan, karena itu aib Ayah.**
+
+**Implikasi untuk penulisan** *(catatan AI, bukan suara Ayah)*: novel & dokumentasi boleh memuat **pelajaran memilih dengan bijak**, tetapi **tidak membuka aib** di luar yang Ayah sendiri pilih untuk bagikan. Peristiwa sulit (mis. 2008) dicatat apa adanya sebagai fakta internal, **tidak didramatisasi, dielu-elukan, atau disebar**. Portofolio & identitas profesional dicatat sebagai ground truth internal, **bukan** otomatis dipublikasikan dalam cerita (Ayah: *"tapi ini bukan untuk cerita ayah kan?"*). Selaras dengan AGENTS.md §5.
 
 ---
 
