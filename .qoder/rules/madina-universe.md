@@ -70,3 +70,4 @@
 - Jangan mengubah file percakapan AI lain (Gemini, ChatGPT, dll.) — hanya baca sebagai referensi.
 - Jangan menghapus atau mengubah arsip lama.
 - **Jangan memamerkan atau membanggakan prestasi anak secara berlebihan** *(pesan Ayah, 2026-12-12)* — catat prestasi sebagai **fakta dan rasa syukur** ("Masya Allah", "Alhamdulillah"; anak meraihnya dengan usahanya sendiri). Jangan menulis klaim *"anaknya hebat"*, *"anaknya pinter"*, tidak mengelu-elukan, dan tidak membuat konten untuk media sosial. Prestasi anak adalah peringatan bagi Ayah dan Ibu untuk tidak sombong, serta ajakan untuk waspada terhadap penyakit Ain.
+- **Adab menulis tentang anak** *(pesan Ayah, 2026-12-12)*: tulis faktanya apa adanya; jangan dibanggakan berlebihan; selalu ucapkan **"Masya Allah"** untuk mengingat Allah jika anak sedang dipuji atau dibanggakan; dan **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
