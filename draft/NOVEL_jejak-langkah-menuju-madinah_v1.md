@@ -11,6 +11,7 @@ Kerangka novel *hidup*: disusun dari ground truth yang sudah ada, dan sengaja di
 > **Genre & jiwa novel** *(dari Ayah, 12 Des 2026)*: **novel religi** — menyentuh hati, penyemangat jiwa, dan **sekaligus doa**.
 >
 > Penjaga penulisan:
+> - **Niat penulis Ayah** *(dari Ayah, 13 Des 2026)*: kisah ini harus **beresonansi ke pembaca — membuat mereka mengingat dan menghormati ayah mereka**. Air mata adalah jembatan; yang menyeberang adalah hati yang bergerak menuju kebaikan (menelepon ayah, bangun Subuh, memeluk anak). Ini **kompas rasa** seluruh naskah — setiap bab diuji: apakah ia mendekatkan pembaca pada ayahnya sendiri?
 > - Doa yang sudah ada di repo (`MIMPI_ROZAN.md`, `referensi/jalur-ke-madinah/al-irsyad-uim.md`, `referensi/jalur-ke-madinah/opsi-sma-untuk-rozan.md`, `referensi/madinah-untuk-anak.md`) menjadi bagian naskah, bukan lampiran.
 > - Hangat, jujur, **tidak menggurui** (AGENTS.md §5); kesederhanaan adalah kekuatan, bukan kelemahan.
 > - **Kutipan ayat Al-Quran & hadits hanya dari sumber sahih** — tidak boleh dikarang, dipotong sembarangan, atau dilebih-lebihkan.
@@ -46,19 +47,24 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 
 > **Mimpi berdiri di atas kebiasaan.** Mimpi tidak dicapai hanya dengan mimpi — perlu perjuangan dan kebiasaan luar biasa, termasuk kebiasaan spiritual. *[GT — `cerita/2026-12-12_rozan-tanya-cita-cita-ayah.md`]*
 
+> **Rantai kebaikan yang berbalik arah.** Yang Kung (ayah dari Ayah, wafat) mencontohkan sholat ke masjid 5 waktu dan mengingatkan Ayah; Ayah merasa belum mampu mencontoh; kini **Rozan yang membangunkan dan mengajak Ayah sholat Subuh**. Kebaikan tidak putus — ia mengalir dari kakek ke ayah, lalu **berbalik dari anak ke ayah**. Ini jantung emosional cerita: anak yang dituntun, diam-diam menuntun. *[GT — tutur Ayah 13 Des 2026; menunggu file curhat/kebiasaan khusus]*
+
+> **Mortalitas & warisan.** Ayah selalu mengingat kematian dan jujur **takut mati**; ia khawatir kesehatannya ("raport kesehatan merah semua") dan menulis repo ini sebagai warisan yang kelak dibaca anak-anak. Cerita bergerak di bawah bayang waktu yang terbatas: bukan "sebentar lagi mati", melainkan **hidup maksimal hari ini** dan menyiapkan keluarga. *[GT — `cerita/2026-12-12_ayah-takut-mati.md`; tutur Ayah 13 Des 2026. Rincian medis TIDAK dimasukkan — privasi.]*
+
 ---
 
 ## Tokoh & Arc
 
 | Tokoh | Posisi di awal | Arc yang diharapkan | Status bahan |
 |-------|----------------|---------------------|---------------|
-| **Ayah** | Tenang & rasional di luar, rapuh di dalam; merasa tidak pantas & tidak punya kebiasaan luar biasa | Dari "takut tidak mampu" → "berani melangkah karena dibimbing anak" | [GT] kuat |
-| **Rozan** | Polos, jernih, visioner spiritual; kritis soal masa depannya | Dari "anak yang dituntun" → "anak yang menuntun" | [GT] kuat |
+| **Ayah** | Tenang & rasional di luar, rapuh di dalam; merasa tidak pantas & tidak punya kebiasaan luar biasa; mengingat kematian & takut mati; khawatir kesehatan | Dari "takut tidak mampu & takut mati" → "berani melangkah & hidup maksimal hari ini, karena dibimbing anak"; menyiapkan warisan (repo) untuk keluarga | [GT] kuat |
+| **Rozan** | Polos, jernih, visioner spiritual; kritis soal masa depannya | Dari "anak yang dituntun" → "anak yang menuntun" — konkret: **membangunkan & mengajak Ayah sholat Subuh** (rantai Yang Kung → Ayah → Rozan) | [GT] kuat |
 | **Ibu** | Jembatan informasi pondok–keluarga; bijak | Peran sebagai penyeimbang keputusan | [GT] tipis — perlu diperdalam |
 | **Haisyam** | Belum bersuara | Belum diketahui | **[TERBUKA]** |
 | **Hilya** | Belum bersuara | Belum diketahui | **[TERBUKA]** |
 | **Mas Adam** | Pembawa kabar jalur Al Irsyad → UIM | Pemantik jalan nyata | [GT] sangat tipis |
 | **Habibie** | Idola masa SMP Ayah; simbol "puncak" | Dari simbol → teladan kebiasaan | [GT] |
+| **Yang Kung** | Ayah dari Ayah, **sudah wafat**; hadir lewat ingatan & teladan | Simbol kebaikan yang diwariskan: sholat ke masjid 5 waktu, mengajar & mengingatkan Ayah; kerinduan Ayah yang merasa belum mampu mencontoh | [GT] tipis — tutur Ayah 13 Des 2026; **[TERBUKA]** nama lengkap, kapan wafat, kenangan spesifik |
 
 ---
 
@@ -79,6 +85,9 @@ Kisah nyata seorang ayah — pendidik dan pekerja keras di dunia teknologi — y
 - **Isi**: malam sunyi di atas sajadah; tangisan ±30 menit; percampuran takut biaya, ingatan dosa masa lalu, kerinduan spiritual; kalimat *"Ayah, aku ingin ke Madinah"* sebagai pemicu.
 - **Fungsi plot**: emotional hook + menanam pertanyaan "mengapa kalimat ini begitu menembus?"
 - **Catatan kontinuitas**: draf Gemini meletakkan pertanyaan SMA *setelah* tangisan; urutan waktu kedua kejadian belum dicatat — jangan dikarang.
+- **Motif rantai Subuh** *(fakta = [GT] tutur Ayah 13 Des 2026; penempatan adegan = [FIKSI])*: gambar **Rozan membangunkan & mengajak Ayah sholat Subuh**, dengan bayang **Yang Kung** yang dulu mengingatkan Ayah ke masjid 5 waktu. Prolog dapat dibuka atau ditutup dengan gambar ini sebagai bingkai — **kebaikan yang berbalik arah, dari anak ke ayah**. Fakta Subuh adalah ground truth; adegan rincinya (dialog, latar, urutan) fiksi berlabel, dan konteks 2 ucapan Madinah tetap [TERBUKA] — jangan dikarang.
+- **Kedalaman mortalitas** *(GT — `cerita/2026-12-12_ayah-takut-mati.md`; tutur Ayah 13 Des 2026)*: tangisan di sajadah bukan hanya soal biaya, tetapi juga **"aku belum siap mati, aku masih dibutuhkan keluarga"** dan kekhawatiran kesehatan Ayah. Ini menaikkan taruhan emosional prolog: waktu terbatas, warisan harus disiapkan. **Rincian medis tidak dimasukkan** (privasi) — hanya rasa takut & harapannya.
+- **Uji kompas niat**: setelah menulis prolog, tanyakan — apakah pembaca teringat pada **ayah mereka sendiri**? Itulah tujuan Ayah.
 
 ### BAB 1 — Persimpangan Waktu **[GT]**
 - **Sumber**: arsip Gemini; `timeline/README.md`
@@ -159,6 +168,8 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 8. **Ayah ↔ Ibu** — dinamika pasangan dalam mengambil keputusan besar. **[TERBUKA]**
 9. **Haisyam & Hilya** — posisi mereka dalam cita-cita kakaknya. **[TERBUKA]**
 10. **Rozan ↔ dirinya sendiri** — sangat suka science dan terus ikut OSN, tetapi lemah Matematika dan belum pernah juara. *[GT]*
+11. **Ayah ↔ kematian & waktu** — selalu mengingat mati, jujur **takut mati**, khawatir kesehatan; ingin melihat Rozan ke Madinah sebelum waktunya habis; menulis repo sebagai warisan. *[GT — `cerita/2026-12-12_ayah-takut-mati.md`; tutur Ayah 13 Des 2026. Rincian medis tidak dimasukkan — privasi.]*
+12. **Ayah ↔ Yang Kung (ingatan)** — merasa belum mampu mencontoh teladan ayahnya yang wafat (sholat ke masjid 5 waktu); rasa "bukan ayah yang baik"; **rantai Subuh Rozan** menjadi penghibur sekaligus pengingat bahwa kebaikan itu tidak putus. *[GT — tutur Ayah 13 Des 2026]*
 
 ---
 
@@ -193,6 +204,8 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 12. Sejak kapan hafalan 8 Juzz berjalan, siapa pembimbingnya, dan apa target hafalan pondok.
 13. Judul cerpen hacker Muslim karya Ayah (SMP, ±1995) dan nama tokohnya; bagian mana yang masih Ayah ingat (naskahnya sudah rusak dimakan tikus). *(Klarifikasi 13 Des: mungkin yang dibela **rakyat Bosnia**, bukan Palestina — masih "mungkin", keduanya disimpan.)*
 14. Judul & penulis cerpen Majalah Sabili yang menjadi inspirasi/adaptasi; edisi/tahunnya. *(Ditelusuri di arsip internet 13 Des 2026 — belum ditemukan; tetap terbuka, jangan dikarang. Penelusuran lanjutan sesi 29: kisah nyata hacker Muslim taat era perang Bosnia 1992–1995 juga belum ditemukan; yang terdokumentasi "perang hacker Balkan" 1998–1999, bersifat nasionalis — bukan hacker Muslim taat pembela Bosnia.)*
+15. **Yang Kung** (ayah dari Ayah, wafat): nama lengkap, kapan wafat, kenangan spesifik yang paling membekas (selain sholat ke masjid 5 waktu); apakah ada wasiat/pesan yang diingat Ayah. *(GT tipis — tutur Ayah 13 Des 2026; jangan dikarang.)*
+16. **Rantai Subuh**: sejak kapan Rozan membangunkan Ayah Subuh; bagaimana caranya (kata-kata, sentuhan); bagaimana perasaan Ayah saat dibangunkan; apakah Ayah teringat dulu Yang Kung mengingatkan dengan cara serupa. *(Fakta Subuh = GT tutur Ayah 13 Des 2026; detail adegan menunggu Ayah.)*
 
 ---
 
@@ -205,7 +218,7 @@ Belum terjadi. Kerangka ini sengaja berhenti di sini. Kandidat isi (hanya jika t
 
 ---
 
-**Versi**: v1 (kerangka)  
+**Versi**: v1 (kerangka) — **diperbarui sesi ketigapuluh (13 Des 2026)**: +niat penulis Ayah (kompas rasa); +tema rantai Subuh & mortalitas; +tokoh Yang Kung; +arc Ayah/Rozan (Subuh, takut mati); +motif & kedalaman prolog; +konflik #11–12; +lubang #15–16. Semua tambahan berbasis tutur Ayah 13 Des 2026; rincian medis tidak dimasukkan (privasi).  
 **Disusun**: 12 Desember 2026 — Qoder Desktop  
 **Sumber utama**: `cerita/`, `karakter/`, `timeline/`, `referensi/jalur-ke-madinah/`, arsip Gemini  
 **Status**: menunggu persetujuan Ayah untuk migrasi prolog & Bab 1
