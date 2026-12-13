@@ -100,6 +100,14 @@ Kutipan utuh Ayah:
 
 ---
 
+### Kesehatan & Petunjuk Lokasi Rekam Medis *(dari Ayah, 13 Des 2026)*
+
+- Ayah **sangat khawatir** dengan kondisi kesehatannya; menyebut **"raport kesehatan merah semua"** dan **gagal diet rebusan kentang, tahu, telur**. *(Rincian medis tidak dicatat di repo — privasi.)*
+- **Petunjuk lokasi**: catatan kesehatan & rekam medis terakhir Ayah ada di **akun Gemini "Syahroni Widyagama"** (`syahroni@widyagama.ac.id`). Ayah menitipkan petunjuk ini supaya kelak **Rozan, Haisyam, Hilya** tahu ke mana mencari.
+- 📝 Catatan petunjuk (bukan data medis): [cerita/2026-12-13_petunjuk-rekam-medis-ayah.md](../cerita/2026-12-13_petunjuk-rekam-medis-ayah.md)
+
+---
+
 ### Jejak Menulis & Karya Lama *(dari Ayah langsung, 2026-12-12)*
 
 - Ayah **pernah menulis sebuah cerpen** tentang **perjuangan seorang hacker** — ditulis **saat SMP**, **mungkin 1995** *(perkiraan Ayah; semula disebut "sekitar 1998–2001", lalu dikoreksi sendiri)*, **sebelum Ayah belajar komputer**.
