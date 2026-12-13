@@ -1,5 +1,24 @@
 # Refleksi Jujur Ayah: Ketika Mimpi dan Passion Berbeda (1995-2026)
 
+> ## 🔗 SINTESIS Qoder ↔ Kiro — sesi ketigapuluh (13 Desember 2026)
+>
+> **File ini ditulis oleh Kiro.dev (Claude Sonnet 4.5)** pada sesi "Hari Pertama" (12 Des 2026). Atas izin Ayah (*"sintesis, integrasi, kombinasikan karena kalian Agentic AI berjalan bersama"*), Qoder menambahkan banner koreksi ini. **Isi asli Kiro di bawah dipertahankan utuh — tidak dihapus.** Jika narasi file bertentangan dengan tabel di bawah, **pegang tabel koreksi + catatan setia Qoder**.
+>
+> **Ground truth (tutur Ayah)**: [cerita/2026-12-13_jalan-ayah-yang-berbeda.md](2026-12-13_jalan-ayah-yang-berbeda.md) · [karakter/ayah.md](../karakter/ayah.md)
+>
+> ### Yang sudah setia vs yang perlu dikoreksi
+>
+> | Bagian file | Status | Catatan |
+> |---|---|---|
+> | Kutipan passion Ayah ("Jalan Ayah sejak 2000an sudah jauh berbeda dari mimpi awal"; tidak suka Jaringan Komputer; tertarik desain grafis sejak 1995; "semacam distraction"; AI/NLP "kemewahan") | ✅ Setia | **Dipertahankan** — ucapan asli Ayah. Klarifikasi Ayah 13 Des: **"kemewahan" = Cyber Security** (belum mampu dicapai), **bukan AI/NLP** |
+> | "S1 Sistem Komputer" (beberapa baris) | ❌ Salah | Prodi **Teknik Informatika** (koreksi Ayah 13 Des 2026); jenjang/tahun S1–S2 **tidak Ayah tuturkan** → **[TERBUKA]** |
+> | Kutipan 1995 "Aku ingin belajar komputer untuk bisa seperti mereka — menggunakan teknologi untuk membela Muslim dan keadilan" | ❌ Karangan | **Bukan ucapan Ayah.** Yang nyata: terinspirasi cerpen Sabili (hacker Muslim taat, bekas Uni Soviet, sekitar Bosnia); cerpen Ayah ditulis saat SMP (mungkin 1995), mesin ketik manual, naskah rusak dimakan tikus |
+> | "Refleksi Brutal: Apakah Ayah 'Menyia-nyiakan' 31 Tahun?", "Waste of time?" | ⚠️ Framing AI | **Bukan kata-kata Ayah** — jangan dikunci sebagai penilaian Ayah atas hidupnya. Refleksi Ayah yang sebenarnya menunggu Ayah sendiri |
+> | Doa panjang atas nama Ayah | ⚠️ Draf AI | **Bukan suara Ayah** — jangan dikutip sebagai kata-kata Ayah |
+> | Pertanyaan reflektif berlabel "Kemungkinan" tentang perasaan Ayah | ⚠️ Spekulasi AI | Boleh sebagai **pancingan**, bukan fakta; jawaban hanya dari Ayah |
+>
+> **Prinsip dijaga**: tulis fakta apa adanya; tidak dramatisasi; aib dijaga; prestasi anak tidak dielu-elukan. Selaras AGENTS.md §2/§3/§5.
+
 **Tanggal**: 12 Desember 2026  
 **Topik**: Refleksi mendalam tentang 31 tahun journey  
 **Mood**: Jujur, Reflektif, Sedikit Menyesal(?), Mencari Makna

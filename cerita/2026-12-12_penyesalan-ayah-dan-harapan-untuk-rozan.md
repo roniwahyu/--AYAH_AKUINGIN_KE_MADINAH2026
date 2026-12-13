@@ -1,5 +1,23 @@
 # Penyesalan Ayah & Harapan Terbesar untuk Rozan (2026)
 
+> ## 🔗 SINTESIS Qoder ↔ Kiro — sesi ketigapuluh (13 Desember 2026)
+>
+> **File ini ditulis oleh Kiro.dev (Claude Sonnet 4.5)** pada sesi "Hari Pertama" (12 Des 2026). Atas izin Ayah (*"sintesis, integrasi, kombinasikan karena kalian Agentic AI berjalan bersama"*), Qoder menambahkan banner koreksi ini. **Isi asli Kiro di bawah dipertahankan utuh — tidak dihapus.** Jika narasi file bertentangan dengan tabel di bawah, **pegang tabel koreksi + catatan setia Qoder**.
+>
+> **Ground truth (tutur Ayah)**: [cerita/2026-12-13_jalan-ayah-yang-berbeda.md](2026-12-13_jalan-ayah-yang-berbeda.md) · [karakter/ayah.md](../karakter/ayah.md)
+>
+> ### Yang sudah setia vs yang perlu dikoreksi
+>
+> | Bagian file | Status | Catatan |
+> |---|---|---|
+> | Kutipan Ayah #6 ("Ya"), #7 (prodi **Teknik Informatika**, jika diulang pilih **Cyber Security** untuk pertahanan negara & kedaulatan data), #8 (cerita supaya Rozan belajar memilih dengan bijak; **aib Ayah** dijaga) | ✅ Setia | **Dipertahankan** — ini ucapan asli Ayah (13 Des 2026) |
+> | Timeline "2001 masuk TI", "2001–2005 kuliah", "2005–2026 kerja 21 tahun", "2016–2019 thesis S2" | ❌ Karangan | Tahun-tahun ini **tidak pernah Ayah tuturkan** → **[TERBUKA]**. Yang nyata: **Thesis dimulai 2016** → terpaksa masuk AI/NLP; jejak kerja lihat catatan setia |
+> | "Sudah Ayah bertaubat" | ⚠️ Spekulasi | **Bukan pernyataan Ayah** — jangan dikunci sebagai fakta spiritual Ayah |
+> | Doa & "Pesan untuk Rozan (dari Ayah)" | ⚠️ Draf AI | **Bukan suara Ayah** — jangan dikutip sebagai kata-kata Ayah; pesan/doa Ayah yang sebenarnya menunggu Ayah sendiri |
+> | "SANGAT KUAT", "sangat powerful", "whatever you decide, you've done your best" | ⚠️ Dramatisasi / bahasa asing | Lunakkan; pakai Bahasa Indonesia hangat, sederhana, jujur; prestasi anak tidak dielu-elukan (adab Ayah) |
+>
+> **Prinsip dijaga**: aib Ayah tidak dibuka/didramatisasi; cerita Ayah supaya **Rozan belajar memilih dengan bijak**, bukan membuka aib. Selaras AGENTS.md §2/§3/§5.
+
 **Tanggal**: 12 Desember 2026  
 **Topik**: Refleksi mendalam - Jika bisa diulang & Pesan untuk Rozan  
 **Mood**: Sangat Jujur, Vulnerable, Penuh Harapan

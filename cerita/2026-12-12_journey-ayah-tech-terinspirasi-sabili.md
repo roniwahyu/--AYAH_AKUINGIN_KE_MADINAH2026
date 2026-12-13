@@ -1,5 +1,26 @@
 # Journey Ayah: Terinspirasi Hacker Muslim dari Majalah Sabili (1995-2019)
 
+> ## 🔗 SINTESIS Qoder ↔ Kiro — sesi ketigapuluh (13 Desember 2026)
+>
+> **File ini ditulis oleh Kiro.dev (Claude Sonnet 4.5)** pada sesi "Hari Pertama" (12 Des 2026). Atas izin Ayah (*"sintesis, integrasi, kombinasikan karena kalian Agentic AI berjalan bersama"*), Qoder menambahkan banner koreksi ini. **Isi asli Kiro di bawah dipertahankan utuh — tidak dihapus.** Jika narasi file bertentangan dengan tabel di bawah, **pegang tabel koreksi + catatan setia Qoder**.
+>
+> **Ground truth (tutur Ayah)**: [cerita/2026-12-13_jalan-ayah-yang-berbeda.md](2026-12-13_jalan-ayah-yang-berbeda.md) · [karakter/ayah.md](../karakter/ayah.md)
+>
+> ### Koreksi atas fakta karangan di file ini
+>
+> | Tertulis di file (Kiro) | Status | Ground truth (tutur Ayah) |
+> |---|---|---|
+> | Judul "(1995–2019)", "Lulus tahun: 2019", S2 2014–2019 | ❌ Karangan | Tahun lulus / jenjang S2 **tidak pernah Ayah tuturkan** → **[TERBUKA]** |
+> | "SMK Elektronika (1998)", "PKL Toko Komputer Surabaya (2000–2001)" | ❌ Karangan | Ayah hanya menyebut **SMK** + membantu mengetik **WordStar** di rental ~1998–1999; nama SMK/jurusan & PKL **tidak disebut** → **[TERBUKA]** |
+> | "S1 2001–2005", "kerja 2005–2014" | ❌ Karangan | Tahun kuliah & rentang kerja **tidak Ayah tuturkan**. Jejak nyata: desain grafis 1995 → WordStar ~1998–1999 → web programming 2005 → percetakan Heidelberg 2008 → freelancer desain 2008–2013 → desain website 2009–2012 → Thesis 2016 → AI/NLP → dosen TI & developer kini |
+> | Prodi "Sistem Komputer" (sebagian baris) | ❌ Salah | **Teknik Informatika** (koreksi Ayah 13 Des 2026: *"Bukan Sistem Komputer, tapi Teknik Informatika"*) |
+> | Kutipan 1995 "Aku ingin belajar komputer untuk bisa seperti mereka — menggunakan teknologi untuk membela Muslim dan keadilan" | ❌ Karangan | **Bukan ucapan Ayah.** Yang Ayah tuturkan: terinspirasi **cerpen Majalah Sabili** tentang hacker Muslim taat (warga bekas Uni Soviet, sekitar Bosnia) membela rakyat Palestina/Bosnia (keduanya "mungkin"); cerpen ditulis **saat SMP (mungkin 1995), mesin ketik manual**, naskah **rusak dimakan tikus**, tidak pernah diterbitkan |
+> | "24 tahun" | ❌ Keliru | Ayah menyebut rentang **1995–2026 (≈31 tahun)** |
+> | "Rozan versi 'lebih baik'", "UPGRADE", "Muslim Tech Entrepreneur" | ⚠️ Dramatisasi | Tidak sesuai adab Ayah: prestasi anak **tidak dielu-elukan**; tulis fakta apa adanya, "Masya Allah"/"Alhamdulillah", waspada Ain |
+> | Doa / refleksi panjang atas nama Ayah | ⚠️ Draf AI | **Bukan suara Ayah** — jangan dikutip sebagai kata-kata Ayah; refleksi/doa Ayah yang sebenarnya menunggu Ayah sendiri |
+>
+> **Prinsip dijaga**: aib Ayah tidak dibuka/didramatisasi (peristiwa 2008 = fakta internal apa adanya); portofolio/identitas profesional = catatan internal, bukan otomatis dipublikasikan. Selaras AGENTS.md §2/§3/§5.
+
 **Tanggal Ditulis**: 12 Desember 2026  
 **Topik**: Autobiografi - Perjalanan Ayah di dunia teknologi  
 **Mood**: Nostalgia, Reflektif, Bersyukur

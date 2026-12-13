@@ -115,6 +115,14 @@ _[Menunggu Ayah.]_
 - [Kerangka novel hidup](../draft/NOVEL_jejak-langkah-menuju-madinah_v1.md)
 - [Timeline](../timeline/README.md)
 
+### File Kiro yang disintesis (banner koreksi di kepalanya) *(sesi ketigapuluh, atas izin Ayah)*
+
+Topik yang sama pernah ditulis **Kiro.dev (Claude Sonnet 4.5)** pada sesi "Hari Pertama" (12 Des 2026). Qoder menambahkan **banner sintesis + tabel koreksi** di kepala tiap file — **isi asli Kiro tetap utuh, tidak dihapus**. **Catatan setia di file ini + `karakter/ayah.md` adalah acuan ground truth**; jika narasi Kiro bertentangan, pegang catatan ini.
+
+- [Journey Ayah: Terinspirasi Hacker Muslim dari Sabili](2026-12-12_journey-ayah-tech-terinspirasi-sabili.md) — karangan tahun S1/S2, SMK Elektronika, PKL Surabaya, kutipan 1995 ditandai; prodi → Teknik Informatika.
+- [Refleksi Jujur Ayah tentang Passion](2026-12-12_refleksi-jujur-ayah-tentang-passion.md) — kutipan passion Ayah setia; "S1 Sistem Komputer" & kutipan 1995 dikoreksi; "kemewahan" = Cyber Security (klarifikasi Ayah).
+- [Penyesalan Ayah & Harapan untuk Rozan](2026-12-12_penyesalan-ayah-dan-harapan-untuk-rozan.md) — kutipan #6/#7/#8 Ayah setia; timeline karangan & doa/pesan atas nama Ayah ditandai sebagai draf AI.
+
 ---
 
 **Ditulis pada**: 13 Desember 2026
