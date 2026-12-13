@@ -67,6 +67,7 @@ Aturan data nyata: **jangan pernah mengarang fakta keluarga** (usia, sifat, keja
 - **Kesederhanaan adalah kekuatan**: Jangan melebih-lebihkan kisah keluarga biasa menjadi drama heroik yang palsu.
 - **Autentisitas > Perfeksionisme**: Kejujuran dan konsistensi jauh lebih berharga daripada gaya bahasa yang dibuat-buat.
 - **Rendah hati atas prestasi anak** *(dari Ayah, 2026-12-12)*: prestasi anak dicatat sebagai **fakta dan rasa syukur** — "Masya Allah", "Alhamdulillah", anak meraihnya dengan usahanya sendiri. **Tidak** dibanggakan berlebihan, tidak dielu-elukan, dan tidak dijadikan konten media sosial. Prestasi anak adalah peringatan bagi orang tua untuk tidak sombong; waspadai penyakit Ain.
+- **Adab menulis tentang anak** *(dari Ayah, 2026-12-12)*: (1) tulis **faktanya apa adanya**; (2) jangan dibanggakan berlebihan; (3) **selalu ucapkan "Masya Allah"** untuk mengingat Allah jika anak sedang dipuji atau dibanggakan; (4) **"Alhamdulillah"** — bersyukur selalu atas segala karunia dan nikmat-Nya.
 
 ---
 
